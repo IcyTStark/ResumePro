@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c726f2b9d4be466aa7ab505b052f641, type: 3}
+  m_Name: FTUE2
+  m_EditorClassIdentifier: 
+  line:
+    text: Lord Shiva has brought you here not just to seek guidance and hope, but
+      to fulfill a greater purpose. This temple, this last beacon of hope, must grow
+      into a sanctuary for all who remain.
+    voiceOver: {fileID: 8300000, guid: 21c32b25a98b0464db7d80311c29a0fa, type: 3}
+    delayAfter: 1

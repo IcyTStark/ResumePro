@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id">
+  <string name="gcm_defaultSenderId" translatable="false">40424775848</string>
+  <string name="google_storage_bucket" translatable="false">mahadevtemplesandbox.firebasestorage.app</string>
+  <string name="project_id" translatable="false">mahadevtemplesandbox</string>
+  <string name="google_api_key" translatable="false">AIzaSyDyzBt097qgoL7Weg5REN4vr3QXaoJFKLE</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDyzBt097qgoL7Weg5REN4vr3QXaoJFKLE</string>
+  <string name="google_app_id" translatable="false">1:40424775848:android:e3640bee543c78a16f629d</string>
+</resources>

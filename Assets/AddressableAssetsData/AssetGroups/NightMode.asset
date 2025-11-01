@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: NightMode
+  m_EditorClassIdentifier: 
+  m_GroupName: NightMode
+  m_GUID: 4148d34c7e92f4a1f92796664bd20c7b
+  m_SerializeEntries:
+  - m_GUID: 02e60ec8a7bcbb94894093b25c9b9373
+    m_Address: EnvironmentVisuals_Night
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - nightMode
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3537dcd4208e6db4fb76923a5f1749af
+    m_Address: Shiv_Night
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - nightMode
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61cdb595d5991b14f853ce8c3b891541
+    m_Address: Ganesh_Night
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - nightMode
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b54aa40065c9a4e46a7b21fc050f374c
+    m_Address: Temple_Night
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - nightMode
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca29a09fb66f5024eb0b7e17e3397ca6
+    m_Address: HinduTemple_Night
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - nightMode
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: fb6c24e11c89a4242ae1a887d837692c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: d7534a9edcbd1407aa235ade5605547e, type: 2}
+    - {fileID: 11400000, guid: b1861e0c098d04bc2ba09bb146e22ce2, type: 2}

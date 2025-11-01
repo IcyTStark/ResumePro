@@ -1,0 +1,16 @@
+{
+    "recommendations": [
+      "visualstudiotoolsforunity.vstuc",
+      "aaron-bond.better-comments",
+      "ms-dotnettools.csharp",
+      "ms-dotnettools.csdevkit",
+      "streetsidesoftware.code-spell-checker",
+      "sohamkamani.code-eol",
+      "hediet.vscode-drawio",
+      "usernamehw.errorlens",
+      "editorconfig.editorconfig",
+      "mhutchie.git-graph",
+      "ms-dotnettools.vscodeintellicode-csharp",
+      "ptd.vscode-unitymeta"
+    ]
+}

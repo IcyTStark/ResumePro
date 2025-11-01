@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Critical_Remote
+  m_EditorClassIdentifier: 
+  m_GroupName: Critical_Remote
+  m_GUID: 57aa14c07053549eea6dfae719aa2705
+  m_SerializeEntries:
+  - m_GUID: 775c34d9280fc4b44829369095b1e2e2
+    m_Address: Assets/Feature/Astrology/Prefabs/Astrologer.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - astrologer
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94030a515abede8448c7042713fecb72
+    m_Address: Assets/Feature/Astrology/Animation
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - astrologer
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fa2c1e5d514624c2289ffe25b5b8b160
+    m_Address: Assets/Feature/Astrology/Art
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - astrologer
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: fb6c24e11c89a4242ae1a887d837692c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: a63e70233525d4c41bfaaab699280217, type: 2}
+    - {fileID: 11400000, guid: 2e085fa16f0f4441bb480375b64d209e, type: 2}

@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: ebead1d845289f64d85e774bb46dbc6c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Petals_2_0
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1270
+        width: 460
+        height: 247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37ecdba2a7a95ac40ba10b23132756be
+      internalID: 452066964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_2
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1260
+        width: 248
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b23c542e833e1d4291247b2c076fb20
+      internalID: 155731413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_3
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 1264
+        width: 211
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97bd13f9600d3c14ab45a4bb8cdd82bf
+      internalID: 1151516177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_11
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 780
+        width: 367
+        height: 453
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10c620fdfec22084388e955f1f6fd8d4
+      internalID: 1013715284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_16
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 965
+        width: 266
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04d4b456c8c48fb4e9eee811b6c06416
+      internalID: -2076091727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_21
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 860
+        width: 164
+        height: 335
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f91ef51fd2eddf45910e8e4b24b53fc
+      internalID: 1056149533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_22
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 816
+        width: 167
+        height: 381
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af7be5ab69b693c4685d05048df72371
+      internalID: -1956341774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_25
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 894
+        width: 161
+        height: 280
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 498263f5262759e43bb4e0366bbf6197
+      internalID: -320126129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_37
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 604
+        width: 181
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0e6f1dc0ace724439ddc568d94b90c9
+      internalID: -293560039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_41
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 632
+        width: 207
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af3e8409d36a255449ef300781e1f780
+      internalID: -1772167181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_45
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 548
+        width: 212
+        height: 273
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0109a7dacc9ac494cbd26a70787998f0
+      internalID: -1562999785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 466
+        height: 521
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4583e48cd04499041850fcf644b7f661
+      internalID: -461497760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_52
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 401
+        width: 269
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a2ae70bd9edf0d4581d655276e78a3f
+      internalID: -921753646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_54
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 376
+        width: 139
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a59924e625a79d4983dacedb22af398
+      internalID: 1096275660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_55
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 249
+        width: 419
+        height: 307
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2ceb9072ac156e4a88b075ab69c7264
+      internalID: -128169104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_66
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 135
+        width: 277
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd42757b33790214fb71708f135393d4
+      internalID: 746489896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Petals_2_70
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 52
+        width: 153
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ab033629d865274e88af9eb1edea0d5
+      internalID: 272158339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Petals_2_0: 452066964
+      Petals_2_1: 429717949
+      Petals_2_10: -257562446
+      Petals_2_11: 1013715284
+      Petals_2_12: -1322201039
+      Petals_2_13: -1002349215
+      Petals_2_14: -473776477
+      Petals_2_15: -334789234
+      Petals_2_16: -2076091727
+      Petals_2_17: 606505969
+      Petals_2_18: -764827648
+      Petals_2_19: 1798717691
+      Petals_2_2: 155731413
+      Petals_2_20: 630253957
+      Petals_2_21: 1056149533
+      Petals_2_22: -1956341774
+      Petals_2_23: -654065665
+      Petals_2_24: 1954804207
+      Petals_2_25: -320126129
+      Petals_2_26: 1750477984
+      Petals_2_27: -1867412850
+      Petals_2_28: 73899593
+      Petals_2_29: -1042302949
+      Petals_2_3: 1151516177
+      Petals_2_30: 620447614
+      Petals_2_31: -1585516643
+      Petals_2_32: -822986107
+      Petals_2_33: 1451777074
+      Petals_2_34: -1409668378
+      Petals_2_35: -1463248728
+      Petals_2_36: 833934450
+      Petals_2_37: -293560039
+      Petals_2_38: -1998787795
+      Petals_2_39: 961992999
+      Petals_2_4: -1582798828
+      Petals_2_40: -85423066
+      Petals_2_41: -1772167181
+      Petals_2_42: 874718580
+      Petals_2_43: 1622029538
+      Petals_2_44: 1862910022
+      Petals_2_45: -1562999785
+      Petals_2_46: 256818835
+      Petals_2_47: -1771382840
+      Petals_2_48: -1880392995
+      Petals_2_49: -297000430
+      Petals_2_5: -1261869691
+      Petals_2_50: 1652124083
+      Petals_2_51: -461497760
+      Petals_2_52: -921753646
+      Petals_2_53: -1868093484
+      Petals_2_54: 1096275660
+      Petals_2_55: -128169104
+      Petals_2_56: -159663719
+      Petals_2_57: -742262192
+      Petals_2_58: -1758253683
+      Petals_2_59: -422577305
+      Petals_2_6: 1217210367
+      Petals_2_60: 1871206060
+      Petals_2_61: -23491130
+      Petals_2_62: -562203284
+      Petals_2_63: -181343683
+      Petals_2_64: -1189278059
+      Petals_2_65: -963142797
+      Petals_2_66: 746489896
+      Petals_2_67: -363633212
+      Petals_2_68: -1836728437
+      Petals_2_69: -25963109
+      Petals_2_7: -65904593
+      Petals_2_70: 272158339
+      Petals_2_71: -432723354
+      Petals_2_72: -81529079
+      Petals_2_73: -2071651561
+      Petals_2_74: -1791127680
+      Petals_2_75: 1701624859
+      Petals_2_76: -230695347
+      Petals_2_77: -129556567
+      Petals_2_78: -660326472
+      Petals_2_79: 826095810
+      Petals_2_8: -1449509413
+      Petals_2_80: 813227329
+      Petals_2_9: 136158879
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

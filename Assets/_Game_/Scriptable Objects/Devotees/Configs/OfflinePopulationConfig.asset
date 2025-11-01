@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8f22f2e6277d49b5a5f7dc1177e01ad, type: 3}
+  m_Name: OfflinePopulationConfig
+  m_EditorClassIdentifier: 
+  enableOfflinePopulation: 1
+  minimumOfflineTimeForPopulation: 300
+  maxOfflineTimeToConsider: 86400
+  maxDevoteesToPopulate: 50
+  populationMultiplier: 0.8
+  journeyStageWeights:
+  - stageName: Just Starting
+    facilitiesCompleted: 0
+    weight: 14.285714
+  - stageName: Early Journey
+    facilitiesCompleted: 1
+    weight: 14.285714
+  - stageName: Mid Journey
+    facilitiesCompleted: 2
+    weight: 14.285714
+  - stageName: At Temple
+    facilitiesCompleted: 3
+    weight: 14.285714
+  - stageName: Post Temple
+    facilitiesCompleted: 4
+    weight: 14.285714
+  - stageName: Late Journey
+    facilitiesCompleted: 5
+    weight: 14.285714
+  - stageName: Almost Done
+    facilitiesCompleted: 6
+    weight: 14.285714
+  stateDistribution:
+    walkingPercentage: 90
+    processingPercentage: 70
+    waitingPercentage: 30
+  facilityCapacityUsagePercentage: 90

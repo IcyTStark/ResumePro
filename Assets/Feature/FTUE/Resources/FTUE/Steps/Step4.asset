@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b45e8a2ca638f428a90662fae1b65f61, type: 3}
+  m_Name: Step4
+  m_EditorClassIdentifier: 
+  _stepId: ftue4
+  _beforeActions:
+  - {fileID: 11400000, guid: 7401fd00b1062446389b61efee68496c, type: 2}
+  - {fileID: 11400000, guid: 73c5dc81ada48449992a2d27eed334c2, type: 2}
+  _duringActions:
+  - {fileID: 11400000, guid: 15e01b8994a084c9489f1142d253147a, type: 2}
+  - {fileID: 11400000, guid: 73c5dc81ada48449992a2d27eed334c2, type: 2}
+  - {fileID: 11400000, guid: b48c7ad39b59d4d449931c82250ea0f9, type: 2}
+  - {fileID: 11400000, guid: 28fe642f3d6724105b7612cb8d515dfe, type: 2}
+  - {fileID: 11400000, guid: 2be446484040841e8922f7bfb34f7b65, type: 2}
+  - {fileID: 11400000, guid: f81974692f8fe4bacb187a36c9b07421, type: 2}
+  - {fileID: 11400000, guid: 306998e389db44268953b4c9b8029bac, type: 2}
+  _afterActions: []

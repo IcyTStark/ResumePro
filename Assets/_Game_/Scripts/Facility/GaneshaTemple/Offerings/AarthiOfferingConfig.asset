@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6db81e7fec62145e3ad1de36949b9c8f, type: 3}
+  m_Name: AarthiOfferingConfig
+  m_EditorClassIdentifier: 
+  key: AarthiOfferingConfig
+  experimentName: 
+  variantName: 
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  templeName: Ganesh
+  unlockDivinityLevel: 1
+  killSwitch: 0
+  vfxConfigs:
+  - offeringId: 0
+    vfxDuration: 1.3
+  - offeringId: 1
+    vfxDuration: 5
+  - offeringId: 2
+    vfxDuration: 1.3
+  - offeringId: 3
+    vfxDuration: 1.3
+  offeringConfigs:
+  - offeringId: 0
+    offeringName: laddoo
+    requiredDivinityLevel: 1
+    skuId: ganesh_offering_1
+    isIAPOnly: 1
+  - offeringId: 1
+    offeringName: tulsi
+    requiredDivinityLevel: 2
+    skuId: ganesh_offering_2
+    isIAPOnly: 1
+  - offeringId: 2
+    offeringName: sindoor
+    requiredDivinityLevel: 3
+    skuId: ganesh_offering_3
+    isIAPOnly: 1
+  - offeringId: 3
+    offeringName: modak
+    requiredDivinityLevel: 3
+    skuId: ganesh_offering_4
+    isIAPOnly: 1

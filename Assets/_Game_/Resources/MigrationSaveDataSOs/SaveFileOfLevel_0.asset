@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bca103b2277364df69d921e621caaba7, type: 3}
+  m_Name: SaveFileOfLevel_0
+  m_EditorClassIdentifier: 
+  key: SaveFileOfLevel_0
+  experimentName: Exp_SaveFileOfLevel_0
+  variantName: Var_SaveFileOfLevel_0
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  divinityLevel: 4
+  facilitiesDataOverrideString: '{"facilityData":[{"facilityType":0,"facilitySaveData":[{"isFacilityUnlocked":true,"capacityLevel":0,"serveTimeLevel":6,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]},{"facilityType":1,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]},{"facilityType":2,"facilitySaveData":[{"isFacilityUnlocked":true,"capacityLevel":6,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":7,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]},{"facilityType":4,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]},{"facilityType":5,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]},{"facilityType":7,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]},{"facilityType":9,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]},{"facilityType":8,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]},{"facilityType":12,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]},{"facilityType":14,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]},{"facilityType":11,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]},{"facilityType":13,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]},{"facilityType":15,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null}]}],"templeSaveData":{"templeData":{"isFacilityUnlocked":true,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":2,"storageLevel":0,"currentStoredPunya":0,"lastActiveTime":null},"endRenovationTime":"14-10-2025
+    04:25:00","startRenovationTime":"14-10-2025 04:24:57","currentTempleStatus":1,"originalTotalDuration":3.0,"adSkippedTime":0.0},"shivaFacilityLevel":1,"isShivaStatueUnlocked":false,"ganeshaSaveData":{"endRenovationTime":"","startRenovationTime":"","originalTotalDuration":0.0,"adSkippedTime":0.0,"currentRenovatingDivinity":0,"completedRenovations":[],"ganeshaLevel":1,"isGaneshaUnlocked":false}}'
+  missionDataOverrideString: '{"missionProgress":{"M025":213580.0,"M028":213580.0,"M041":213580.0,"M043":213580.0,"M0241":213580.0,"M054":213580.0,"M062":213580.0,"M065":213580.0,"M0373":213580.0,"M023":75.0,"M037":75.0,"M040":75.0,"M045":75.0,"M052":75.0,"M056":75.0,"M063":75.0,"M067":75.0,"M0312":75.0,"M0379":75.0,"M027":6.0,"M039":6.0,"M0185":6.0,"M0188":6.0,"M0195":6.0,"M0208":6.0,"M0216":6.0,"M0227":6.0,"M0234":6.0,"M0270":6.0,"M008":10.0,"M014":10.0,"M038":10.0,"M059":10.0,"M072":10.0,"M0190":10.0,"M0198":10.0,"M0212":10.0,"M0222":10.0,"M0237":10.0},"missionClaimStatus":{"M027_claimed":true,"M008_claimed":true}}'
+  murganDataOverrideString: 
+  donationBoxOverrideString: 

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76d398b3eb25d4845940c3a35419a708, type: 3}
+  m_Name: AartiConfigSO
+  m_EditorClassIdentifier: 
+  key: AartiBoosterCofig
+  experimentName: exp_aarti_booster_cofig_data
+  variantName: var_aarti_booster_cofig_data_default
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  unlockLevel: 1
+  activeTimerInSeconds: 40
+  cooldownTimeInSeconds: 30
+  punyaMultiplier: 2

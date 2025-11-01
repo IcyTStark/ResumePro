@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5f3c20943f9f483599413411f8f3d7e, type: 3}
+  m_Name: HinduTemple_Night
+  m_EditorClassIdentifier: 
+  facilities:
+  - {fileID: 2037691503693704716, guid: 26f41531dd27cd54f8680d713c403d07, type: 3}
+  - {fileID: 8665013197227202417, guid: a97241e0cdba7f849ad1759aa4939fc4, type: 3}
+  - {fileID: 3952111503428712125, guid: a5d4d653e316e664ebe972e004740c5b, type: 3}
+  - {fileID: 1872138121789662502, guid: b54aa40065c9a4e46a7b21fc050f374c, type: 3}
+  - {fileID: 3408372573769849961, guid: d50ab4a66174e2f4f901ea215fa86b5c, type: 3}
+  - {fileID: 7880312775000194429, guid: 62ab2f135f5369a4d9405643f5920ce6, type: 3}
+  - {fileID: 2622039617662196809, guid: 61cdb595d5991b14f853ce8c3b891541, type: 3}
+  - {fileID: 3395116899605964067, guid: 5bd62b82422161e4e999297f99d8b7a9, type: 3}
+  - {fileID: 5510251435333316621, guid: 5b7ceff468b9e8940b39547c5c5e983f, type: 3}
+  - {fileID: 5695831787165765422, guid: 8aab4da4d9f466942b95572f8b3a61f1, type: 3}
+  - {fileID: 2208554773956717363, guid: 3537dcd4208e6db4fb76923a5f1749af, type: 3}
+  - {fileID: 8489356723376240081, guid: e24ae3f270113e9419244df45f4f1973, type: 3}
+  - {fileID: 2473700874102519508, guid: 49d4540134fa0484d9856c431eb15ef3, type: 3}
+  - {fileID: 761554830917669053, guid: 782cd8b5d78efe34b9a43e3f54833649, type: 3}
+  - {fileID: 4594255413878135736, guid: e8bb47ccd44be8549acae3c8bdebfdd6, type: 3}

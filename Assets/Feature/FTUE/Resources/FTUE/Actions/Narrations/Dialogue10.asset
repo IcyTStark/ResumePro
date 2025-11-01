@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a81d705b3c684c499d27b1772b15aed, type: 3}
+  m_Name: Dialogue10
+  m_EditorClassIdentifier: 
+  analyticEventName: ftue_16_dialog
+  _delay: 0
+  _waitForCompletion: 1
+  _localizedText: MandirDuties_FTUE3
+  _narrationAudio: {fileID: 8300000, guid: df4c60b497fa04d4a8898e633a0a951d, type: 3}
+  _narrationHindiAudio: {fileID: 8300000, guid: f7188a4c59d3146879e263222fcbc755, type: 3}
+  _subtitlePanelId: SubtitlePanel
+  _characterImageID: CharacterGameObject
+  isThereHandAction: 0
+  isThereNextNarrationNode: 0
+  needBlackTint: 0
+  saadhuPose: {fileID: 21300000, guid: 9b2e786e0c9973642a6c7081bde22b2c, type: 3}
+  subtitlePanelParent: {fileID: 0}
+  isNonBlockingDialogue: 0
+  autoCloseWithVOTiming: 0
+  additionalCloseDelay: 2
+  showCelebration: 1

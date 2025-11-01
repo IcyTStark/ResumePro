@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef6a60856e4b94d87a5c63998c66edf5, type: 3}
+  m_Name: SaadhuRudraConfig
+  m_EditorClassIdentifier: 
+  aartiConfig: {fileID: 11400000, guid: f40ef143a62fb489ea7202b1f830765d, type: 2}
+  vipDarshanConfig: {fileID: 11400000, guid: 1d44c1369883e4f81b0b904106bad560, type: 2}
+  bhajanConfig: {fileID: 11400000, guid: 8fe53e6be3ff8484a8d76d4648c90fc0, type: 2}
+  rudrasAartiConfig:
+    effectPercentage: 50
+    miracleIcon: {fileID: 21300000, guid: efe77d24acbb14e98aaa4b0402b11915, type: 3}
+    multiplierIcon: {fileID: 21300000, guid: e233514363deb7d4796b0f1408ebfa1d, type: 3}
+    miracleNameKey: Punya_Prakash
+    miracleDescKey: rudras_aarti_desc
+    activationVFX: {fileID: 0}
+    edgeGlowColor: {r: 1, g: 1, b: 1, a: 1}
+  bhakAkarshanConfig:
+    effectPercentage: 50
+    miracleIcon: {fileID: 21300000, guid: 7a0d549f79ca7d34b829e5b033ec78c9, type: 3}
+    multiplierIcon: {fileID: 21300000, guid: 367cbfd05baa4fd4a828d081cd5d6516, type: 3}
+    miracleNameKey: Bhakth_Akarshan
+    miracleDescKey: bhakt_aakarshan_desc
+    activationVFX: {fileID: 0}
+    edgeGlowColor: {r: 1, g: 1, b: 1, a: 1}
+  sevaShaktiConfig:
+    effectPercentage: 50
+    miracleIcon: {fileID: 21300000, guid: f4f8079a062636d47a0b9c5af9b453e5, type: 3}
+    multiplierIcon: {fileID: 21300000, guid: a33c96566024d2b45a94170718199e55, type: 3}
+    miracleNameKey: Seva_Shakthi
+    miracleDescKey: seva_shakti_desc
+    activationVFX: {fileID: 6682856540752267862, guid: 015e7c4142ce9de4696b33e22163b85f, type: 3}
+    edgeGlowColor: {r: 1, g: 1, b: 1, a: 1}
+  uiConfig:
+    headerTextKey: Divinie_Miracles
+    descriptionTextKey: Divinie_Miracles_Desc
+    saadhuPortrait: {fileID: 21300000, guid: 9b2e786e0c9973642a6c7081bde22b2c, type: 3}
+    adButtonNormal: {fileID: 21300000, guid: 2ecfa7473f192c245a4aa7131d7f6a67, type: 3}
+    adButtonDisabled: {fileID: 21300000, guid: b0b69646ecaec7b43bc807be5717dd0a, type: 3}
+    lockIcon: {fileID: 21300000, guid: b0b69646ecaec7b43bc807be5717dd0a, type: 3}
+    sliderBgColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    activeProgressColor: {r: 0, g: 1, b: 0, a: 1}
+    cooldownProgressColor: {r: 1, g: 0, b: 0, a: 1}
+    defaultHeaderText: SAADHU RUDRA
+    defaultDescriptionText: Use Miracles from Saadhu Rudra to Preach Sanatan Dharma
+    defaultUnlockText: UNLOCK AT

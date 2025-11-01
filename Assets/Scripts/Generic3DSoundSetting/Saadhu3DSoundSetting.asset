@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3aa77bf7c41d4417989c772250d7aff4, type: 3}
+  m_Name: Saadhu3DSoundSetting
+  m_EditorClassIdentifier: 
+  dopplerLevel: 0
+  spread: 360
+  minDistance: 53
+  maxDistance: 55
+  rolloffMode: 1

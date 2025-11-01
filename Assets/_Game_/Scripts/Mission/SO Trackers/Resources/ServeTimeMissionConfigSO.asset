@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09ddd25cc284f42e3aba2324a18754b8, type: 3}
+  m_Name: ServeTimeMissionConfigSO
+  m_EditorClassIdentifier: 
+  key: ServeTimeMissionConfigSO
+  experimentName: exp_servetime_mission_config
+  variantName: var_servetime_mission_config
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  facilityMissions:
+  - facilityType: 0
+    missionIds:
+    - M027
+    - M039
+    - M0185
+    - M0188
+    - M0195
+    - M0208
+    - M0216
+    - M0227
+    - M0234
+    - M0270
+  - facilityType: 1
+    missionIds:
+    - M026
+    - M047
+    - M0186
+    - M0189
+    - M0210
+    - M0220
+    - M0238
+    - M0285
+    - M0350
+    - M0400
+  - facilityType: 4
+    missionIds:
+    - M017
+    - M036
+    - M0218
+    - M0223
+    - M0252
+    - M0276
+    - M0317
+    - M0340
+    - M0368
+    - M0415
+  - facilityType: 5
+    missionIds:
+    - M070
+    - M0204
+    - M0209
+    - M0233
+    - M0282
+    - M0289
+    - M0320
+    - M0330
+    - M0353
+    - M0388
+  - facilityType: 11
+    missionIds:
+    - M024
+    - M0169
+    - M0225
+    - M0263
+    - M0279
+    - M0304
+    - M0333
+    - M0357
+    - M0371
+    - M0406
+  - facilityType: 12
+    missionIds:
+    - M006
+    - M019
+    - M0215
+    - M0242
+    - M0296
+    - M0314
+    - M0345
+    - M0352
+    - M0374
+    - M0394
+  - facilityType: 13
+    missionIds:
+    - M029
+    - M046
+    - M0200
+    - M0219
+    - M0286
+    - M0292
+    - M0308
+    - M0328
+    - M0375
+    - M0404
+  - facilityType: 14
+    missionIds:
+    - M058
+    - M0171
+    - M0231
+    - M0250
+    - M0268
+    - M0277
+    - M0306
+    - M0343
+    - M0386
+    - M0398
+  showPreview: 0
+  selectedFacilityType: 14

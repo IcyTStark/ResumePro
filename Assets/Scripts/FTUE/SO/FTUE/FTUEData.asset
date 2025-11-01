@@ -1,0 +1,223 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aea1cdfc0de4d4943a9133c86b3bac40, type: 3}
+  m_Name: FTUEData
+  m_EditorClassIdentifier: 
+  fTUEStepInfos:
+  - ftueID: 1
+    narrationSteps: {fileID: 11400000, guid: 9032331193e2f415da56b075bac726cb, type: 2}
+    highlightItemTag: 
+    handTapPositionOffset: {x: 0, y: 0}
+    highlightItem: 0
+    handTap: 0
+    action: 0
+    actionType: 0
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: 
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 2
+    narrationSteps: {fileID: 11400000, guid: c2b334e38f55f415da5ebd1a6dfd0d7a, type: 2}
+    highlightItemTag: 
+    handTapPositionOffset: {x: 0, y: 0}
+    highlightItem: 0
+    handTap: 0
+    action: 0
+    actionType: 0
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: 
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 3
+    narrationSteps: {fileID: 11400000, guid: fad9a01cfed4f42d287f2acb6cdc6291, type: 2}
+    highlightItemTag: 
+    handTapPositionOffset: {x: 0, y: 0}
+    highlightItem: 0
+    handTap: 0
+    action: 0
+    actionType: 0
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: 
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 4
+    narrationSteps: {fileID: 0}
+    highlightItemTag: 
+    handTapPositionOffset: {x: 0, y: 0}
+    highlightItem: 0
+    handTap: 0
+    action: 1
+    actionType: 1
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: WashArea
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 5
+    narrationSteps: {fileID: 11400000, guid: 36ca3774a22194ffaad4a30a14ab8ec1, type: 2}
+    highlightItemTag: 
+    handTapPositionOffset: {x: 0, y: 0}
+    highlightItem: 0
+    handTap: 0
+    action: 0
+    actionType: 0
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: 
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 6
+    narrationSteps: {fileID: 0}
+    highlightItemTag: WashAreaPlusButton
+    handTapPositionOffset: {x: 115, y: -65}
+    highlightItem: 1
+    handTap: 1
+    action: 1
+    actionType: 1
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: WashArea
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 7
+    narrationSteps: {fileID: 11400000, guid: 6bcb693208cc345cd989996b3b663802, type: 2}
+    highlightItemTag: WashAreaMission
+    handTapPositionOffset: {x: -90, y: 460}
+    highlightItem: 1
+    handTap: 0
+    action: 0
+    actionType: 0
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: 
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 8
+    narrationSteps: {fileID: 0}
+    highlightItemTag: 
+    handTapPositionOffset: {x: 0, y: 0}
+    highlightItem: 0
+    handTap: 0
+    action: 1
+    actionType: 1
+    sortingLayerName: 
+    sortingOrder: 0
+    cameraPanItemTag: ShoeLocker
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 9
+    narrationSteps: {fileID: 11400000, guid: 33584e6f3fc04455bb0c705c521a4c3a, type: 2}
+    highlightItemTag: WashAreaMission
+    handTapPositionOffset: {x: 0, y: 0}
+    highlightItem: 1
+    handTap: 0
+    action: 1
+    actionType: 1
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: ShoeLocker
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 9
+    narrationSteps: {fileID: 11400000, guid: aa69dffba6fa2404db3a36695440de8e, type: 2}
+    highlightItemTag: WashAreaMission
+    handTapPositionOffset: {x: 0, y: 0}
+    highlightItem: 1
+    handTap: 0
+    action: 1
+    actionType: 1
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: ShoeLocker
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 10
+    narrationSteps: {fileID: 0}
+    highlightItemTag: ShoeLockerPlusButton
+    handTapPositionOffset: {x: 0, y: 0}
+    highlightItem: 1
+    handTap: 1
+    action: 1
+    actionType: 1
+    sortingLayerName: UIPopup
+    sortingOrder: 0
+    cameraPanItemTag: ShoeLocker
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 11
+    narrationSteps: {fileID: 0}
+    highlightItemTag: WashAreaMission
+    handTapPositionOffset: {x: 160, y: 460}
+    highlightItem: 1
+    handTap: 1
+    action: 0
+    actionType: 0
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: 
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 12
+    narrationSteps: {fileID: 11400000, guid: f06e875580025416db8405479a117785, type: 2}
+    highlightItemTag: DivinityHUD
+    handTapPositionOffset: {x: -105, y: 670}
+    highlightItem: 1
+    handTap: 1
+    action: 0
+    actionType: 0
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: 
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 13
+    narrationSteps: {fileID: 0}
+    highlightItemTag: BtnRenovate
+    handTapPositionOffset: {x: 114, y: -475.8}
+    highlightItem: 1
+    handTap: 1
+    action: 0
+    actionType: 0
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: 
+    conditionToShow: 0
+    needActionToMoveNext: 0
+  - ftueID: 14
+    narrationSteps: {fileID: 0}
+    highlightItemTag: RenovatePopup
+    handTapPositionOffset: {x: 100, y: -590}
+    highlightItem: 1
+    handTap: 1
+    action: 0
+    actionType: 0
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: 
+    conditionToShow: 0
+    needActionToMoveNext: 1
+  - ftueID: 15
+    narrationSteps: {fileID: 11400000, guid: b441daea67a694a788211ae4df8807a4, type: 2}
+    highlightItemTag: DivinityHUD
+    handTapPositionOffset: {x: 0, y: 0}
+    highlightItem: 1
+    handTap: 0
+    action: 0
+    actionType: 0
+    sortingLayerName: UIPopup
+    sortingOrder: 20000
+    cameraPanItemTag: 
+    conditionToShow: 1
+    needActionToMoveNext: 0

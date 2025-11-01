@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1069278760076",
+    "project_id": "temple-tycoon",
+    "storage_bucket": "temple-tycoon.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069278760076:android:67db268d564148e81cffa9",
+        "android_client_info": {
+          "package_name": "com.nukebox.mandir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBGUiZX2DnZ8YeG000Q9x8_pSCgR4Wz6E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

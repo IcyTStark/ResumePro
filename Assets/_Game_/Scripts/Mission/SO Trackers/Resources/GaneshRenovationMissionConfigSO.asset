@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dce97215faeb9455b8f0bc5983c7fbc2, type: 3}
+  m_Name: GaneshRenovationMissionConfigSO
+  m_EditorClassIdentifier: 
+  key: GaneshRenovationMissionConfigSO
+  experimentName: var_ganesha_renovation_config
+  variantName: exp_ganesha_renovation_config
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  levelMissions:
+  - facilityLevel: 2
+    missionId: M0179
+  - facilityLevel: 3
+    missionId: M0180
+  - facilityLevel: 4
+    missionId: M0181
+  - facilityLevel: 5
+    missionId: M0182
+  showPreview: 0

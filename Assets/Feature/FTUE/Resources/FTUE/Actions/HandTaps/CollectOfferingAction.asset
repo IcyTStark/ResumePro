@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc118cfd4f9784385b5c892f868af752, type: 3}
+  m_Name: CollectOfferingAction
+  m_EditorClassIdentifier: 
+  analyticEventName: rath_ftue_5_tap
+  _delay: 0
+  _waitForCompletion: 1
+  canEnabledBlocker: 1
+  _targetElementId: collectable
+  _waitForUserTap: 1
+  _tapAnimationDuration: 1.5
+  _maxTapRepetitions: 3
+  offsetPostion: {x: -230, y: 120}
+  spawnUnderTargetElement: 0
+  localPosition: 1
+  disableCanvasOverride: 1
+  isUI: 0
+  colliderTag: collectable
+  canSkinIfCompleted: 0
+  stepIndex: 0

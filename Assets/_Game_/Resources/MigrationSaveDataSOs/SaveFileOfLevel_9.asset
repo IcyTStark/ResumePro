@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bca103b2277364df69d921e621caaba7, type: 3}
+  m_Name: SaveFileOfLevel_9
+  m_EditorClassIdentifier: 
+  key: SaveFileOfLevel_9
+  experimentName: Exp_SaveFileOfLevel_9
+  variantName: Var_SaveFileOfLevel_9
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  divinityLevel: 4
+  facilitiesDataOverrideString: '{"facilityData":[{"facilityType":0,"facilitySaveData":[{"isFacilityUnlocked":true,"capacityLevel":9,"serveTimeLevel":18,"volunteerLevel":9,"specialItemLevel":0,"facilityLevel":1}]},{"facilityType":1,"facilitySaveData":[{"isFacilityUnlocked":true,"capacityLevel":6,"serveTimeLevel":12,"volunteerLevel":6,"specialItemLevel":2,"facilityLevel":1}]},{"facilityType":2,"facilitySaveData":[{"isFacilityUnlocked":true,"capacityLevel":13,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":14}]},{"facilityType":4,"facilitySaveData":[{"isFacilityUnlocked":true,"capacityLevel":3,"serveTimeLevel":6,"volunteerLevel":5,"specialItemLevel":2,"facilityLevel":1}]},{"facilityType":5,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1}]},{"facilityType":7,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1}]},{"facilityType":9,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1}]},{"facilityType":8,"facilitySaveData":[{"isFacilityUnlocked":true,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1}]},{"facilityType":12,"facilitySaveData":[{"isFacilityUnlocked":true,"capacityLevel":3,"serveTimeLevel":6,"volunteerLevel":3,"specialItemLevel":0,"facilityLevel":1}]},{"facilityType":14,"facilitySaveData":[{"isFacilityUnlocked":false,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1}]},{"facilityType":11,"facilitySaveData":[{"isFacilityUnlocked":true,"capacityLevel":3,"serveTimeLevel":7,"volunteerLevel":3,"specialItemLevel":2,"facilityLevel":1}]},{"facilityType":13,"facilitySaveData":[{"isFacilityUnlocked":true,"capacityLevel":4,"serveTimeLevel":6,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":1}]}],"templeSaveData":{"templeData":{"isFacilityUnlocked":true,"capacityLevel":0,"serveTimeLevel":0,"volunteerLevel":0,"specialItemLevel":0,"facilityLevel":6},"endRenovationTime":"30-09-2025
+    04:14:41","startRenovationTime":"30-09-2025 04:14:38","currentTempleStatus":0,"originalTotalDuration":600,"adSkippedTime":596.1145},"shivaFacilityLevel":1,"isShivaStatueUnlocked":false,"ganeshaSaveData":{"endRenovationTime":"","startRenovationTime":"","originalTotalDuration":0,"adSkippedTime":0,"currentRenovatingDivinity":0,"completedRenovations":[2,4],"ganeshaLevel":3,"isGaneshaUnlocked":false}}'
+  missionDataOverrideString: "{\n\t\"missionProgress\": {\n\t\t\"M027\": 6,\n\t\t\"M039\":
+    12,\n\t\t\"M0185\": 18,\n\t\t\"M0188\": 24,\n\t\t\"M0195\": 30,\n\t\t\"M0208\":
+    30,\n\t\t\"M0216\": 30,\n\t\t\"M0227\": 30,\n\t\t\"M0234\": 30,\n\t\t\"M0270\":
+    30,\n\t\t\"M008\": 10,\n\t\t\"M014\": 12,\n\t\t\"M038\": 14,\n\t\t\"M059\": 16,\n\t\t\"M072\":
+    20,\n\t\t\"M0190\": 24,\n\t\t\"M0198\": 24,\n\t\t\"M0212\": 24,\n\t\t\"M0222\":
+    24,\n\t\t\"M0237\": 24,\n\t\t\"M025\": 656733,\n\t\t\"M028\": 1010176,\n\t\t\"M041\":
+    10002405400,\n\t\t\"M043\": 10002405400,\n\t\t\"M0241\": 10002405400,\n\t\t\"M054\":
+    10002405400,\n\t\t\"M062\": 10002405400,\n\t\t\"M065\": 10002405400,\n\t\t\"M0373\":
+    10002405400,\n\t\t\"M023\": 1200,\n\t\t\"M037\": 1750,\n\t\t\"M040\": 2250,\n\t\t\"M045\":
+    3000,\n\t\t\"M052\": 3094,\n\t\t\"M056\": 3094,\n\t\t\"M063\": 3094,\n\t\t\"M067\":
+    3094,\n\t\t\"M0312\": 3094,\n\t\t\"M0379\": 3094,\n\t\t\"M0174\": 5,\n\t\t\"M086\":
+    8,\n\t\t\"M104\": 11,\n\t\t\"M116\": 14,\n\t\t\"M0191\": 14,\n\t\t\"M0203\":
+    14,\n\t\t\"M0211\": 14,\n\t\t\"M0229\": 14,\n\t\t\"M0236\": 14,\n\t\t\"M0257\":
+    14,\n\t\t\"M035\": 3,\n\t\t\"M0136\": 5,\n\t\t\"M099\": 8,\n\t\t\"M123\": 11,\n\t\t\"M0187\":
+    14,\n\t\t\"M0193\": 17,\n\t\t\"M0199\": 17,\n\t\t\"M0235\": 17,\n\t\t\"M0254\":
+    17,\n\t\t\"M0271\": 17,\n\t\t\"M0367\": 17,\n\t\t\"M012\": 1,\n\t\t\"M0145\":
+    2,\n\t\t\"M0146\": 4,\n\t\t\"M0147\": 4,\n\t\t\"M0221\": 4,\n\t\t\"M0256\": 4,\n\t\t\"M0356\":
+    4,\n\t\t\"M0376\": 4,\n\t\t\"M0413\": 4,\n\t\t\"M022\": 1,\n\t\t\"M026\": 6,\n\t\t\"M047\":
+    12,\n\t\t\"M0186\": 18,\n\t\t\"M0189\": 24,\n\t\t\"M0210\": 24,\n\t\t\"M0220\":
+    24,\n\t\t\"M0238\": 24,\n\t\t\"M0285\": 24,\n\t\t\"M0350\": 24,\n\t\t\"M0400\":
+    24,\n\t\t\"M0179\": 1,\n\t\t\"M011\": 1,\n\t\t\"M006\": 6,\n\t\t\"M019\": 12,\n\t\t\"M0215\":
+    12,\n\t\t\"M0242\": 12,\n\t\t\"M0296\": 12,\n\t\t\"M0314\": 12,\n\t\t\"M0345\":
+    12,\n\t\t\"M0352\": 12,\n\t\t\"M0374\": 12,\n\t\t\"M0394\": 12,\n\t\t\"M080\":
+    5,\n\t\t\"M094\": 8,\n\t\t\"M0178\": 8,\n\t\t\"M0417\": 8,\n\t\t\"M0302\": 8,\n\t\t\"M0324\":
+    8,\n\t\t\"M0332\": 8,\n\t\t\"M0354\": 8,\n\t\t\"M0385\": 8,\n\t\t\"M0397\": 8,\n\t\t\"M044\":
+    1,\n\t\t\"M0467\": 1,\n\t\t\"M100\": 5,\n\t\t\"M111\": 8,\n\t\t\"M088\": 11,\n\t\t\"M0201\":
+    11,\n\t\t\"M0206\": 11,\n\t\t\"M0245\": 11,\n\t\t\"M0255\": 11,\n\t\t\"M0273\":
+    11,\n\t\t\"M0384\": 11,\n\t\t\"M0395\": 11,\n\t\t\"M004\": 1,\n\t\t\"M0151\":
+    2,\n\t\t\"M0152\": 2,\n\t\t\"M0153\": 2,\n\t\t\"M0303\": 2,\n\t\t\"M0315\": 2,\n\t\t\"M0366\":
+    2,\n\t\t\"M0383\": 2,\n\t\t\"M0393\": 2,\n\t\t\"M0184\": 5,\n\t\t\"M081\": 5,\n\t\t\"M0163\":
+    5,\n\t\t\"M0264\": 5,\n\t\t\"M0301\": 5,\n\t\t\"M0326\": 5,\n\t\t\"M0341\": 5,\n\t\t\"M0349\":
+    5,\n\t\t\"M0387\": 5,\n\t\t\"M0403\": 5,\n\t\t\"M0424\": 1,\n\t\t\"M066\": 1,\n\t\t\"M087\":
+    5,\n\t\t\"M0164\": 8,\n\t\t\"M0194\": 11,\n\t\t\"M0196\": 11,\n\t\t\"M0246\":
+    11,\n\t\t\"M0258\": 11,\n\t\t\"M0272\": 11,\n\t\t\"M0322\": 11,\n\t\t\"M0336\":
+    11,\n\t\t\"M0377\": 11,\n\t\t\"M0468\": 6,\n\t\t\"M0470\": 12,\n\t\t\"M0472\":
+    18,\n\t\t\"M0474\": 18,\n\t\t\"M0476\": 18,\n\t\t\"M0478\": 18,\n\t\t\"M0480\":
+    18,\n\t\t\"M0482\": 18,\n\t\t\"M0485\": 18,\n\t\t\"M0486\": 18,\n\t\t\"M007\":
+    1,\n\t\t\"M084\": 5,\n\t\t\"M098\": 8,\n\t\t\"M112\": 8,\n\t\t\"M0248\": 8,\n\t\t\"M0261\":
+    8,\n\t\t\"M0319\": 8,\n\t\t\"M0331\": 8,\n\t\t\"M0361\": 8,\n\t\t\"M0381\": 8,\n\t\t\"M0414\":
+    8,\n\t\t\"M085\": 5,\n\t\t\"M095\": 8,\n\t\t\"M114\": 8,\n\t\t\"M0243\": 8,\n\t\t\"M0269\":
+    8,\n\t\t\"M0297\": 8,\n\t\t\"M0311\": 8,\n\t\t\"M0346\": 8,\n\t\t\"M0363\": 8,\n\t\t\"M0405\":
+    8,\n\t\t\"M0180\": 1,\n\t\t\"M030\": 1,\n\t\t\"M075\": 1,\n\t\t\"M0142\": 2,\n\t\t\"M0143\":
+    2,\n\t\t\"M0144\": 2,\n\t\t\"M0253\": 2,\n\t\t\"M0278\": 2,\n\t\t\"M0313\": 2,\n\t\t\"M0365\":
+    2,\n\t\t\"M0411\": 2,\n\t\t\"M0469\": 3,\n\t\t\"M0471\": 6,\n\t\t\"M0473\": 6,\n\t\t\"M0475\":
+    6,\n\t\t\"M0477\": 6,\n\t\t\"M0479\": 6,\n\t\t\"M0481\": 6,\n\t\t\"M0483\": 6,\n\t\t\"M0484\":
+    6,\n\t\t\"M0487\": 6,\n\t\t\"M049\": 1,\n\t\t\"M016\": 1,\n\t\t\"M090\": 5,\n\t\t\"M139\":
+    8,\n\t\t\"M126\": 8,\n\t\t\"M0274\": 8,\n\t\t\"M0291\": 8,\n\t\t\"M0325\": 8,\n\t\t\"M0338\":
+    8,\n\t\t\"M0348\": 8,\n\t\t\"M0372\": 8,\n\t\t\"M0392\": 8,\n\t\t\"M024\": 6,\n\t\t\"M0169\":
+    6,\n\t\t\"M0225\": 6,\n\t\t\"M0263\": 6,\n\t\t\"M0279\": 6,\n\t\t\"M0304\": 6,\n\t\t\"M0333\":
+    6,\n\t\t\"M0357\": 6,\n\t\t\"M0371\": 6,\n\t\t\"M0406\": 6,\n\t\t\"M0428\": 1,\n\t\t\"M048\":
+    1,\n\t\t\"M0456\": 1,\n\t\t\"M017\": 6,\n\t\t\"M036\": 12,\n\t\t\"M0218\": 12,\n\t\t\"M0223\":
+    12,\n\t\t\"M0252\": 12,\n\t\t\"M0276\": 12,\n\t\t\"M0317\": 12,\n\t\t\"M0340\":
+    12,\n\t\t\"M0368\": 12,\n\t\t\"M0415\": 12,\n\t\t\"M083\": 5,\n\t\t\"M118\":
+    8,\n\t\t\"M0166\": 8,\n\t\t\"M0226\": 8,\n\t\t\"M0244\": 8,\n\t\t\"M0260\": 8,\n\t\t\"M0295\":
+    8,\n\t\t\"M0305\": 8,\n\t\t\"M0391\": 8,\n\t\t\"M0401\": 8,\n\t\t\"M128\": 1,\n\t\t\"M082\":
+    5,\n\t\t\"M138\": 8,\n\t\t\"M115\": 8,\n\t\t\"M0249\": 8,\n\t\t\"M0307\": 8,\n\t\t\"M0310\":
+    8,\n\t\t\"M0329\": 8,\n\t\t\"M0347\": 8,\n\t\t\"M0369\": 8,\n\t\t\"M0409\": 8,\n\t\t\"M029\":
+    6,\n\t\t\"M046\": 12,\n\t\t\"M0200\": 12,\n\t\t\"M0219\": 12,\n\t\t\"M0286\":
+    12,\n\t\t\"M0292\": 12,\n\t\t\"M0308\": 12,\n\t\t\"M0328\": 12,\n\t\t\"M0375\":
+    12,\n\t\t\"M0404\": 12,\n\t\t\"M060\": 1,\n\t\t\"M032\": 1,\n\t\t\"M0160\": 250,\n\t\t\"M0161\":
+    250,\n\t\t\"M0162\": 250,\n\t\t\"M0213\": 250,\n\t\t\"M0230\": 250,\n\t\t\"M0251\":
+    250,\n\t\t\"M0262\": 250,\n\t\t\"M0275\": 250,\n\t\t\"M0318\": 250,\n\t\t\"M0382\":
+    250,\n\t\t\"M089\": 5,\n\t\t\"M105\": 5,\n\t\t\"M125\": 5,\n\t\t\"M0214\": 5,\n\t\t\"M0224\":
+    5,\n\t\t\"M0239\": 5,\n\t\t\"M0284\": 5,\n\t\t\"M0358\": 5,\n\t\t\"M0370\": 5,\n\t\t\"M0399\":
+    5,\n\t\t\"M0192\": 1,\n\t\t\"M031\": 1,\n\t\t\"M0154\": 2,\n\t\t\"M0155\": 4,\n\t\t\"M0156\":
+    4,\n\t\t\"M0283\": 4,\n\t\t\"M0293\": 4,\n\t\t\"M0321\": 4,\n\t\t\"M0362\": 4,\n\t\t\"M0378\":
+    4,\n\t\t\"M057\": 1,\n\t\t\"M124\": 16,\n\t\t\"M0197\": 18,\n\t\t\"M0217\": 18,\n\t\t\"M0259\":
+    18,\n\t\t\"M0288\": 18,\n\t\t\"M0294\": 18,\n\t\t\"M0339\": 18,\n\t\t\"M0351\":
+    18,\n\t\t\"M0390\": 18,\n\t\t\"M0412\": 18,\n\t\t\"M0457\": 1,\n\t\t\"M0425\":
+    1,\n\t\t\"M070\": 6,\n\t\t\"M0204\": 6,\n\t\t\"M0209\": 6,\n\t\t\"M0233\": 6,\n\t\t\"M0282\":
+    6,\n\t\t\"M0289\": 6,\n\t\t\"M0320\": 6,\n\t\t\"M0330\": 6,\n\t\t\"M0353\": 6,\n\t\t\"M0388\":
+    6,\n\t\t\"M0202\": 1,\n\t\t\"M069\": 1,\n\t\t\"M042\": 1\n\t},\n\t\"missionClaimStatus\":
+    {\n\t\t\"M027_claimed\": true,\n\t\t\"M008_claimed\": true,\n\t\t\"M0174_claimed\":
+    true,\n\t\t\"M0136_claimed\": true,\n\t\t\"M012_claimed\": true,\n\t\t\"M0145_claimed\":
+    true,\n\t\t\"M022_claimed\": true,\n\t\t\"M026_claimed\": true,\n\t\t\"M035_claimed\":
+    true,\n\t\t\"M014_claimed\": true,\n\t\t\"M0179_claimed\": true,\n\t\t\"M011_claimed\":
+    true,\n\t\t\"M006_claimed\": true,\n\t\t\"M080_claimed\": true,\n\t\t\"M044_claimed\":
+    true,\n\t\t\"M039_claimed\": true,\n\t\t\"M0467_claimed\": true,\n\t\t\"M100_claimed\":
+    true,\n\t\t\"M004_claimed\": true,\n\t\t\"M025_claimed\": true,\n\t\t\"M047_claimed\":
+    true,\n\t\t\"M0151_claimed\": true,\n\t\t\"M0184_claimed\": true,\n\t\t\"M0146_claimed\":
+    true,\n\t\t\"M0424_claimed\": true,\n\t\t\"M066_claimed\": true,\n\t\t\"M087_claimed\":
+    true,\n\t\t\"M086_claimed\": true,\n\t\t\"M0468_claimed\": true,\n\t\t\"M007_claimed\":
+    true,\n\t\t\"M084_claimed\": true,\n\t\t\"M085_claimed\": true,\n\t\t\"M0180_claimed\":
+    true,\n\t\t\"M099_claimed\": true,\n\t\t\"M111_claimed\": true,\n\t\t\"M028_claimed\":
+    true,\n\t\t\"M030_claimed\": true,\n\t\t\"M038_claimed\": true,\n\t\t\"M0185_claimed\":
+    true,\n\t\t\"M075_claimed\": true,\n\t\t\"M0142_claimed\": true,\n\t\t\"M0469_claimed\":
+    true,\n\t\t\"M049_claimed\": true,\n\t\t\"M104_claimed\": true,\n\t\t\"M0164_claimed\":
+    true,\n\t\t\"M016_claimed\": true,\n\t\t\"M090_claimed\": true,\n\t\t\"M024_claimed\":
+    true,\n\t\t\"M059_claimed\": true,\n\t\t\"M0428_claimed\": true,\n\t\t\"M048_claimed\":
+    true,\n\t\t\"M0456_claimed\": true,\n\t\t\"M123_claimed\": true,\n\t\t\"M017_claimed\":
+    true,\n\t\t\"M083_claimed\": true,\n\t\t\"M128_claimed\": true,\n\t\t\"M082_claimed\":
+    true,\n\t\t\"M029_claimed\": true,\n\t\t\"M0470_claimed\": true,\n\t\t\"M023_claimed\":
+    true,\n\t\t\"M098_claimed\": true,\n\t\t\"M0186_claimed\": true,\n\t\t\"M060_claimed\":
+    true,\n\t\t\"M0187_claimed\": true,\n\t\t\"M139_claimed\": true,\n\t\t\"M032_claimed\":
+    true,\n\t\t\"M0160_claimed\": true,\n\t\t\"M089_claimed\": true,\n\t\t\"M094_claimed\":
+    true,\n\t\t\"M0192_claimed\": true,\n\t\t\"M072_claimed\": true,\n\t\t\"M0188_claimed\":
+    true,\n\t\t\"M031_claimed\": true,\n\t\t\"M0154_claimed\": true,\n\t\t\"M138_claimed\":
+    true,\n\t\t\"M0471_claimed\": true,\n\t\t\"M057_claimed\": true,\n\t\t\"M088_claimed\":
+    true,\n\t\t\"M124_claimed\": true,\n\t\t\"M116_claimed\": true,\n\t\t\"M037_claimed\":
+    true,\n\t\t\"M046_claimed\": true,\n\t\t\"M0457_claimed\": true,\n\t\t\"M0189_claimed\":
+    true,\n\t\t\"M0425_claimed\": true,\n\t\t\"M0190_claimed\": true,\n\t\t\"M070_claimed\":
+    true,\n\t\t\"M041_claimed\": true,\n\t\t\"M118_claimed\": true,\n\t\t\"M019_claimed\":
+    true,\n\t\t\"M095_claimed\": true,\n\t\t\"M0202_claimed\": true,\n\t\t\"M036_claimed\":
+    true,\n\t\t\"M0155_claimed\": true,\n\t\t\"M069_claimed\": true,\n\t\t\"M0193_claimed\":
+    true,\n\t\t\"M0194_claimed\": true,\n\t\t\"M042_claimed\": true,\n\t\t\"M0195_claimed\":
+    true,\n\t\t\"M0472_claimed\": true\n\t}\n}"
+  murganDataOverrideString: "{\n        \"karthikeyaLevel\": 2,\n        \"isKarthikeyaUnlocked\":
+    false,\n        \"endRenovationTime\": \"\",\n        \"startRenovationTime\":
+    \"\",\n        \"originalTotalDuration\": 0,\n        \"adSkippedTime\": 0,\n       
+    \"mandirRenovationStatus\": 0,\n        \"Level\": 2,\n        \"IsUnlocked\":
+    false\n}"
+  donationBoxOverrideString: '{"donationBoxes":[{"instanceId":1,"isUnlocked":true,"generationLevel":20,"storageLevel":9,"currentStoredPunya":100000,"facilityLevel":21,"starRating":1,"lastActiveTime":"16-10-2025
+    15:49:26"}]}'

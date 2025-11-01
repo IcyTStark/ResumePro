@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9a28acdedd2c4b35a11474dd4f0ba5a, type: 3}
+  m_Name: ComeBackAarthiConfig
+  m_EditorClassIdentifier: 
+  key: ComeBackAarthiConfig
+  experimentName: 
+  variantName: 
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 1
+  isEnabled: 1
+  unlockAtDivinity: 2
+  comeBackAarthiData:
+  - aarthiName: morning
+    aarthiDesckey: MORNING_TEXT
+    startTime:
+      hour: 7
+      min: 0
+    endTime:
+      hour: 9
+      min: 0
+    fullSequence: 1
+  - aarthiName: noon
+    aarthiDesckey: NOON_TEXT
+    startTime:
+      hour: 12
+      min: 0
+    endTime:
+      hour: 15
+      min: 0
+    fullSequence: 0
+  - aarthiName: evening
+    aarthiDesckey: EVENING_TEXT
+    startTime:
+      hour: 1
+      min: 0
+    endTime:
+      hour: 5
+      min: 0
+    fullSequence: 0
+  sequenceWaitTimeInSec: 4
+  sequenceExitTimeInSec: 2
+  autoSequenceWaitTimeInSec: 2
+  thaliRotationCount: 3
+  waitTimeForPreAarthiPopup: 30
+  countDownForPreAarthi: 5
+  potTravelTimeInSec: 2

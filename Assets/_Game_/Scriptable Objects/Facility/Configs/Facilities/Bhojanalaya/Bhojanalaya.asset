@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8acb3e57773749a4a2685369110cb09, type: 3}
+  m_Name: Bhojanalaya
+  m_EditorClassIdentifier: 
+  facilityZoomLevel: 25
+  buildingVariants:
+  - {fileID: 8441994165681065030, guid: 2f54c5a7b881940b8a9e16fbfe7d917b, type: 3}
+  - {fileID: 8441994165681065030, guid: 2f54c5a7b881940b8a9e16fbfe7d917b, type: 3}
+  - {fileID: 8441994165681065030, guid: 2f54c5a7b881940b8a9e16fbfe7d917b, type: 3}
+  - {fileID: 8441994165681065030, guid: 2f54c5a7b881940b8a9e16fbfe7d917b, type: 3}
+  facilityUpgradesByFacings:
+  - facilityDirection: 0
+    facilitySprite:
+    - {fileID: 21300000, guid: be3475ba552130748b02ba884803b0a8, type: 3}
+    - {fileID: 21300000, guid: 9c28ca7f89c39984cb4660721eb015a7, type: 3}
+    - {fileID: 21300000, guid: 7b816bc9440df7549852a9f998e32f4c, type: 3}
+  - facilityDirection: 1
+    facilitySprite:
+    - {fileID: 21300000, guid: be3475ba552130748b02ba884803b0a8, type: 3}
+    - {fileID: 21300000, guid: 9c28ca7f89c39984cb4660721eb015a7, type: 3}
+    - {fileID: 21300000, guid: 7b816bc9440df7549852a9f998e32f4c, type: 3}
+  - facilityDirection: 2
+    facilitySprite:
+    - {fileID: 21300000, guid: be3475ba552130748b02ba884803b0a8, type: 3}
+    - {fileID: 21300000, guid: 9c28ca7f89c39984cb4660721eb015a7, type: 3}
+    - {fileID: 21300000, guid: 7b816bc9440df7549852a9f998e32f4c, type: 3}
+  - facilityDirection: 3
+    facilitySprite:
+    - {fileID: 21300000, guid: be3475ba552130748b02ba884803b0a8, type: 3}
+    - {fileID: 21300000, guid: 9c28ca7f89c39984cb4660721eb015a7, type: 3}
+    - {fileID: 21300000, guid: 7b816bc9440df7549852a9f998e32f4c, type: 3}

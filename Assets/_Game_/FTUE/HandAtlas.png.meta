@@ -1,0 +1,551 @@
+fileFormatVersion: 2
+guid: 33b64a3f6d7345c45831839d8b2b0c6d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Pizza Girl Body
+  - first:
+      213: 21300002
+    second: Pizza Girl eye Ball LT
+  - first:
+      213: 21300004
+    second: Pizza Girl eye Ball RT
+  - first:
+      213: 21300006
+    second: Pizza Girl Upper Lip
+  - first:
+      213: 21300008
+    second: Pizza Girl Lt Palm
+  - first:
+      213: 21300010
+    second: Pizza Girl Legs
+  - first:
+      213: 21300012
+    second: Pizza Girl LOwer Lip
+  - first:
+      213: 21300014
+    second: Pizza Girl Atlas_7
+  - first:
+      213: 21300016
+    second: Pizza Girl LId LT _01
+  - first:
+      213: 21300018
+    second: Pizza Girl Atlas_9
+  - first:
+      213: 21300020
+    second: Pizza Girl Arm RT
+  - first:
+      213: 21300022
+    second: Pizza Girl Hair
+  - first:
+      213: 21300024
+    second: Pizza Girl LId LT _02
+  - first:
+      213: 21300026
+    second: Pizza Girl Atlas_13
+  - first:
+      213: 21300028
+    second: Pizza Girl LId LT _03
+  - first:
+      213: 21300030
+    second: Pizza Girl Eye LT
+  - first:
+      213: 21300032
+    second: Pizza Girl Atlas_16
+  - first:
+      213: 21300034
+    second: Pizza Girl Scarf Up
+  - first:
+      213: 21300036
+    second: Pizza Girl Scarf Low
+  - first:
+      213: 21300038
+    second: Pizza Girl RT Elbo
+  - first:
+      213: 21300040
+    second: Pizza Girl Arm Lt
+  - first:
+      213: 21300042
+    second: Pizza Girl RT Palm
+  - first:
+      213: 21300044
+    second: Pizza Girl Face
+  - first:
+      213: 21300046
+    second: Pizza Girl Elbo Lt
+  - first:
+      213: 21300048
+    second: Pizza Girl Arm LT
+  - first:
+      213: 21300050
+    second: Pizza Girl Palm_01
+  - first:
+      213: 21300052
+    second: Pizza Girl Lip Open
+  - first:
+      213: 21300054
+    second: Pizza Girl Lip Closed
+  - first:
+      213: 21300056
+    second: Pizza Girl Smallest strand
+  - first:
+      213: 21300058
+    second: Pizza Girl big strand
+  - first:
+      213: 21300060
+    second: Pizza Girl medium strand
+  - first:
+      213: 21300062
+    second: Pizza Girl RT ant Palm
+  - first:
+      213: 21300064
+    second: Pizza Girl LT ant Palm
+  - first:
+      213: 21300066
+    second: Pizza Girl shrug Lt Elbo
+  - first:
+      213: 21300068
+    second: Pizza Girl LT ant Elbo
+  - first:
+      213: 21300070
+    second: Pizza Girl RT ant Elbo
+  - first:
+      213: 21300072
+    second: Pizza Girl RT Shrug Palm
+  - first:
+      213: 21300074
+    second: Pizza Girl shrug Rt Elbo
+  - first:
+      213: 21300076
+    second: Pizza Girl finger point  LT Palm
+  - first:
+      213: 21300078
+    second: Tapping Hand_01
+  - first:
+      213: 21300080
+    second: Tapping Hand_02
+  - first:
+      213: 21300082
+    second: Tapping Hand_03
+  - first:
+      213: 21300084
+    second: Tapping Hand_inb 1 and 2
+  - first:
+      213: 21300086
+    second: Tapping Hand_inb2 and 3
+  - first:
+      213: 21300088
+    second: Tapping Hand_T2 and 1 2
+  - first:
+      213: 21300090
+    second: Correct Tap H1
+  - first:
+      213: 21300092
+    second: Correct Tap H2
+  - first:
+      213: 21300094
+    second: Correct Tap H3
+  - first:
+      213: 21300096
+    second: Correct Tap Bet H1 and H3
+  - first:
+      213: 21300098
+    second: Correct Tap H1 and H2
+  - first:
+      213: 21300100
+    second: No no Palm Finger
+  - first:
+      213: 21300102
+    second: No no Palm Base
+  - first:
+      213: 21300104
+    second: Correct Tap Trail
+  - first:
+      213: 21300106
+    second: Tapping Ripple
+  - first:
+      213: 21300108
+    second: Pizza Girl Palm_01B
+  - first:
+      213: 21300110
+    second: Pizza Girl Palm_01A
+  - first:
+      213: 21300112
+    second: Pizza Girl Updated LIp
+  - first:
+      213: 21300114
+    second: Pizza Girl EyeLine_Lt
+  - first:
+      213: 21300116
+    second: Pizza Girl EyeLine_Rt
+  - first:
+      213: 21300118
+    second: Pizza Girl_extraShoulder
+  - first:
+      213: 21300120
+    second: Pizza Girl_YellowScarf
+  - first:
+      213: 21300122
+    second: Pizza Girl_HairBand_Back
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 51
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Correct Tap H1
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 198
+        width: 155
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c3f2943f09a25949babeef9d6017418
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correct Tap H2
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 0
+        width: 141
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6b259f6072cce34d9264494a4d08787
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correct Tap H3
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 3
+        width: 167
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d228e3834a38ebe42bea74e1b3f0fb63
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correct Tap Bet H1 and H3
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 6
+        width: 158
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e994b076f807b774ba277a309529ec6c
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Correct Tap H1 and H2
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 184
+        width: 203
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaaabe4c2a75dc843983d80346b82557
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: No no Palm Finger
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 293
+        width: 42
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98ca043098c136e448b17cd2c605d443
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: No no Palm Base
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 263
+        width: 107
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 094e064f5bf4ae642b82a0074ebe9409
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1eb14c6d9a90aee44a20d850b8f1c7de
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Correct Tap Bet H1 and H3: 21300096
+      Correct Tap H1: 21300090
+      Correct Tap H1 and H2: 21300098
+      Correct Tap H2: 21300092
+      Correct Tap H3: 21300094
+      Correct Tap Trail: 21300104
+      No no Palm Base: 21300102
+      No no Palm Finger: 21300100
+      Pizza Girl Arm LT: 21300048
+      Pizza Girl Arm RT: 21300020
+      Pizza Girl Atlas_13: 21300026
+      Pizza Girl Atlas_16: 21300032
+      Pizza Girl Atlas_7: 21300014
+      Pizza Girl Atlas_9: 21300018
+      Pizza Girl Body: 21300000
+      Pizza Girl Elbo Lt: 21300046
+      Pizza Girl Eye LT: 21300030
+      Pizza Girl EyeLine_Lt: 21300114
+      Pizza Girl EyeLine_Rt: 21300116
+      Pizza Girl Face: 21300044
+      Pizza Girl LId LT _01: 21300016
+      Pizza Girl LId LT _02: 21300024
+      Pizza Girl LId LT _03: 21300028
+      Pizza Girl Lt Palm: 21300008
+      Pizza Girl Palm_01: 21300050
+      Pizza Girl Palm_01A: 21300110
+      Pizza Girl Palm_01B: 21300108
+      Pizza Girl RT Elbo: 21300038
+      Pizza Girl RT Palm: 21300042
+      Pizza Girl RT Shrug Palm: 21300072
+      Pizza Girl Updated LIp: 21300112
+      Pizza Girl big strand: 21300058
+      Pizza Girl eye Ball LT: 21300002
+      Pizza Girl eye Ball RT: 21300004
+      Pizza Girl finger point  LT Palm: 21300076
+      Pizza Girl medium strand: 21300060
+      Pizza Girl shrug Lt Elbo: 21300066
+      Pizza Girl shrug Rt Elbo: 21300074
+      Pizza Girl_HairBand_Back: 21300122
+      Pizza Girl_YellowScarf: 21300120
+      Pizza Girl_extraShoulder: 21300118
+      Tapping Ripple: 21300106
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

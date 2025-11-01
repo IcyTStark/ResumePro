@@ -1,0 +1,231 @@
+# Common attributes used by multiple SDKs
+-keepattributes Signature
+-keepattributes *Annotation*
+-keepattributes SourceFile,LineNumberTable
+-keepattributes JavascriptInterface
+
+# Android general rules
+-keepclassmembers class * implements android.os.Parcelable {
+    public static final android.os.Parcelable$Creator *;
+}
+-keepclassmembers class * { @android.webkit.JavascriptInterface <methods>; }
+-keep class * extends android.app.Activity
+
+# Google Play Services (consolidated)
+-keep public class com.google.android.gms.**
+-keep class com.google.android.gms.internal.** { *; }
+-keep class com.google.android.gms.ads.** {public *;}
+-keep class com.google.android.gms.appset.** { *; }
+-keep class com.google.android.gms.tasks.** { *; }
+-dontwarn com.google.android.gms.**
+-dontwarn com.google.android.gms.ads.identifier.**
+-keep class com.google.android.gms.ads.identifier.AdvertisingIdClient{
+     public *;
+}
+-keep class com.google.android.gms.ads.identifier.AdvertisingIdClient$Info{
+     public *;
+}
+
+# AndroidX support
+-keep class androidx.localbroadcastmanager.content.LocalBroadcastManager { *;}
+-keep class androidx.recyclerview.widget.RecyclerView { *;}
+-keep class androidx.recyclerview.widget.RecyclerView$OnScrollListener { *;}
+-keep class android.support.v4.** { *; }
+-keep public class androidx.viewpager.widget.PagerAdapter{ *; }
+-keep public class androidx.viewpager.widget.ViewPager.OnPageChangeListener{ *; }
+-keep interface androidx.annotation.IntDef{ *; }
+-keep interface androidx.annotation.Nullable{ *; }
+-keep interface androidx.annotation.CheckResult{ *; }
+-keep interface androidx.annotation.NonNull{ *; }
+-keep public class androidx.fragment.app.Fragment{ *; }
+-keep public class androidx.core.content.FileProvider{ *; }
+-keep public class androidx.core.app.NotificationCompat{ *; }
+-keep public class androidx.appcompat.widget.AppCompatImageView { *; }
+-keep public class androidx.recyclerview.*{ *; }
+
+# Unity
+-keep class com.ironsource.unity.androidbridge.** { *;}
+
+# Gson
+-dontwarn sun.misc.**
+-keep class com.google.gson.examples.android.model.** { *; }
+-keep class * implements com.google.gson.TypeAdapterFactory
+-keep class * implements com.google.gson.JsonSerializer
+-keep class * implements com.google.gson.JsonDeserializer
+
+# Google Review
+-keep class com.google.android.play.core.** { *; }
+
+# Nukebox Custom implementation
+-keep class com.nukebox.games.** { *; }
+-keep class com.nukebox.truecaller.** { *; }
+-keep class com.nukebox.truecallerbridge.** { *; }
+
+#===== AD NETWORK SPECIFIC RULES =====
+
+# Okio/Retrofit
+-dontwarn okio.**
+-dontwarn retrofit2.Platform$Java8
+-dontwarn org.codehaus.mojo.animal_sniffer.IgnoreJRERequirement
+-dontwarn com.squareup.okhttp.**
+
+# Moat SDK (used by multiple networks)
+-keep class com.moat.** { *; }
+-dontwarn com.moat.**
+
+# OMID
+-dontwarn com.iab.omid.**
+-keep class com.iab.omid.** {*;}
+
+# AVID classes
+-keep class com.integralads.avid.library.* {*;}
+
+# Picasso
+-keep class com.squareup.picasso.** {*;}
+-dontwarn com.squareup.picasso.**
+
+# IronSource
+-dontwarn com.ironsource.**
+-dontwarn com.ironsource.adapters.**
+-keepclassmembers class com.ironsource.** { public *; }
+-keep public class com.ironsource.**
+-keep class com.ironsource.adapters.** { *; }
+-keep public interface com.ironsource.mediationsdk.sdk** {*; }
+-keep public interface com.ironsource.mediationsdk.impressionData.ImpressionDataListener {*; }
+
+# Amazon APS
+-keep class com.amazon.device.ads.DtbThreadService {
+    static *;
+}
+-keep public interface com.amazon.device.ads** {*; }
+
+# AppLovin
+-keepclassmembers class com.applovin.sdk.AppLovinSdk {
+    static *;
+}
+-keep public interface com.applovin.sdk** {*; }
+-keep public interface com.applovin.adview** {*; }
+-keep public interface com.applovin.mediation** {*; }
+-keep public interface com.applovin.communicator** {*; }
+
+# Bytedance
+-keep public interface com.bytedance.sdk.openadsdk** {*; }
+-keep class com.bytedance.sdk.** { *; }
+
+# Facebook
+-keepclassmembers class com.facebook.ads.internal.AdSdkVersion {
+    static *;
+}
+-keepclassmembers class com.facebook.ads.internal.settings.AdSdkVersion {
+    static *;
+}
+-keepclassmembers class com.facebook.ads.BuildConfig {
+    static *;
+}
+-keepclassmembers class com.facebook.internal** {
+    static *;
+}
+
+-keep public interface com.facebook.ads** {*; }
+-keep public class com.facebook.ads.** {*;}
+-keep public class com.facebook.internal.** {*; }
+-keep public class com.facebook.** {*; }
+-keep public class com.facebook.unity.** {*; }
+
+-dontwarn com.facebook.ads.internal.**
+
+# Fairbid (Fyber)
+-keep public interface com.fyber.fairbid.ads.interstitial** {*; }
+-keep public interface com.fyber.fairbid.ads.rewarded** {*; }
+-keep class com.fyber.offerwall.*
+
+# Fivead
+-keep public interface com.five_corp.ad** {*; }
+
+# Fyber (Inneractive)
+-keep public interface com.fyber.inneractive.sdk.external** {*; }
+-keep public interface com.fyber.inneractive.sdk.activities** {*; }
+-keep public interface com.fyber.inneractive.sdk.ui** {*; }
+
+# HyprMX
+-keepclassmembers class com.hyprmx.android.sdk.utility.HyprMXProperties {
+    static *;
+}
+-keepclassmembers class com.hyprmx.android.BuildConfig {
+    static *;
+}
+-keep public interface com.hyprmx.android.sdk.activity** {*; }
+-keep public interface com.hyprmx.android.sdk.graphics** {*; }
+
+# InMobi
+-keep class com.inmobi.** { *; }
+-keep public interface com.inmobi.ads.listeners** {*; }
+-keep public interface com.inmobi.ads.InMobiInterstitial** {*; }
+-keep public interface com.inmobi.ads.InMobiBanner** {*; }
+-dontwarn com.inmobi.**
+
+# Maio
+-keep public interface jp.maio.sdk.android.MaioAdsListenerInterface {*; }
+
+# Mintegral (Mintergral)
+-keep public interface com.mbridge.msdk.out** {*; }
+-keep public interface com.mbridge.msdk.videocommon.listener** {*; }
+-keep public interface com.mbridge.msdk.interstitialvideo.out** {*; }
+-keep public interface com.mintegral.msdk.out** {*; }
+-keep public interface com.mintegral.msdk.videocommon.listener** {*; }
+-keep public interface com.mintegral.msdk.interstitialvideo.out** {*; }
+-keep class com.mbridge.** {*; }
+-keep interface com.mbridge.** {*; }
+-dontwarn com.mbridge.**
+-keep class **.R$* { public static final int mbridge*; }
+-keep public class com.mbridge.* extends androidx.** { *; }
+
+# MyTarget
+-keep class com.my.target.** {*;}
+
+# Ogury
+-keep public interface io.presage.interstitial** {*; }
+-keep public interface io.presage.interstitial.PresageInterstitialCallback {*; }
+
+# Pubnative
+-keep public interface net.pubnative.lite.sdk.interstitial.HyBidInterstitialAd** {*; }
+-keep public interface net.pubnative.lite.sdk.rewarded.HyBidRewardedAd** {*; }
+-keep public interface net.pubnative.lite.sdk.views.HyBidAdView** {*; }
+
+# Smaato
+-keep public interface com.smaato.sdk.interstitial** {*; }
+-keep public interface com.smaato.sdk.video.vast** {*; }
+-keep public interface com.smaato.sdk.banner.widget** {*; }
+-keep public interface com.smaato.sdk.core.util** {*; }
+
+# Tapjoy
+-keep public interface com.tapjoy.** {*; }
+
+# Tencent
+-keep public interface com.qq.e.ads.interstitial2** {*; }
+-keep public interface com.qq.e.ads.interstitial3** {*; }
+-keep public interface com.qq.e.ads.rewardvideo** {*; }
+-keep public interface com.qq.e.ads.rewardvideo2** {*; }
+-keep public interface com.qq.e.ads.banner2** {*; }
+-keep public interface com.qq.e.comm.adevent** {*; }
+
+# Verizon
+-keepclassmembers class com.verizon.ads.edition.BuildConfig {
+    static *;
+}
+-keep public interface com.verizon.ads.interstitialplacement** {*; }
+-keep public interface com.verizon.ads.inlineplacement** {*; }
+-keep public interface com.verizon.ads.vastcontroller** {*; }
+-keep public interface com.verizon.ads.webcontroller** {*; }
+
+# Vungle
+-keep public interface com.vungle.warren.PlayAdCallback {*; }
+-keep public interface com.vungle.warren.ui.contract** {*; }
+-keep public interface com.vungle.warren.ui.view** {*; }
+-keep class com.vungle.warren.** { *; }
+-dontwarn com.vungle.warren.error.VungleError$ErrorCode
+
+# Singular
+-keep class com.singular.sdk.** { *; }
+-keep public class com.android.installreferrer.** { *; }
+-keep public class com.singular.unitybridge.** { *; }

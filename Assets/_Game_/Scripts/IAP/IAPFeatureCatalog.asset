@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e9603bdca9b94d628ff92b53425b9a1, type: 3}
+  m_Name: IAPFeatureCatalog
+  m_EditorClassIdentifier: 
+  key: IAPFeatureCatalog
+  experimentName: 
+  variantName: 
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 1
+  features:
+  - featureName: No Ads
+    products:
+    - androidId: no_ads_1
+      iosId: No_ads_1
+      productType: 0
+  - featureName: Ganesh Offerings
+    products:
+    - androidId: ganesh_offering_1
+      iosId: 
+      productType: 0
+    - androidId: ganesh_offering_2
+      iosId: 
+      productType: 0
+    - androidId: ganesh_offering_3
+      iosId: 
+      productType: 0
+    - androidId: ganesh_offering_4
+      iosId: 
+      productType: 0
+  - featureName: AaratiDakshina
+    products:
+    - androidId: dakshina_1
+      iosId: 
+      productType: 0
+    - androidId: dakshina_2
+      iosId: 
+      productType: 0
+    - androidId: dakshina_3
+      iosId: 
+      productType: 0
+  - featureName: Shiva Offerings
+    products:
+    - androidId: shiva_offering_1
+      iosId: 
+      productType: 0
+    - androidId: shiva_offering_2
+      iosId: 
+      productType: 0
+    - androidId: shiva_offering_3
+      iosId: 
+      productType: 0
+    - androidId: shiva_offering_4
+      iosId: 
+      productType: 0
+  - featureName: Kartikayan Offerings
+    products:
+    - androidId: murgan_offering_1
+      iosId: 
+      productType: 0
+    - androidId: murgan_offering_2
+      iosId: 
+      productType: 0
+    - androidId: murgan_offering_3
+      iosId: 
+      productType: 0
+    - androidId: murgan_offering_4
+      iosId: 
+      productType: 0

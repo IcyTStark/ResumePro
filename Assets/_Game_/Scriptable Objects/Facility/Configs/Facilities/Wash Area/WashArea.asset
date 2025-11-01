@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8acb3e57773749a4a2685369110cb09, type: 3}
+  m_Name: WashArea
+  m_EditorClassIdentifier: 
+  facilityZoomLevel: 21
+  buildingVariants:
+  - {fileID: 4523002145306778601, guid: eba8ddefb0c734b33b6dd11436ea96e4, type: 3}
+  - {fileID: 4523002145306778601, guid: eba8ddefb0c734b33b6dd11436ea96e4, type: 3}
+  - {fileID: 4523002145306778601, guid: eba8ddefb0c734b33b6dd11436ea96e4, type: 3}
+  - {fileID: 4523002145306778601, guid: eba8ddefb0c734b33b6dd11436ea96e4, type: 3}
+  facilityUpgradesByFacings:
+  - facilityDirection: 3
+    facilitySprite:
+    - {fileID: 21300000, guid: d2090e3ac5427074e8f5d69666bc70e0, type: 3}
+    - {fileID: 21300000, guid: d2090e3ac5427074e8f5d69666bc70e0, type: 3}
+    - {fileID: 21300000, guid: d2090e3ac5427074e8f5d69666bc70e0, type: 3}
+  - facilityDirection: 0
+    facilitySprite:
+    - {fileID: 21300000, guid: d2090e3ac5427074e8f5d69666bc70e0, type: 3}
+    - {fileID: 21300000, guid: d2090e3ac5427074e8f5d69666bc70e0, type: 3}
+    - {fileID: 21300000, guid: d2090e3ac5427074e8f5d69666bc70e0, type: 3}
+  - facilityDirection: 1
+    facilitySprite:
+    - {fileID: 21300000, guid: d2090e3ac5427074e8f5d69666bc70e0, type: 3}
+    - {fileID: 21300000, guid: d2090e3ac5427074e8f5d69666bc70e0, type: 3}
+    - {fileID: 21300000, guid: d2090e3ac5427074e8f5d69666bc70e0, type: 3}
+  - facilityDirection: 2
+    facilitySprite:
+    - {fileID: 21300000, guid: d2090e3ac5427074e8f5d69666bc70e0, type: 3}
+    - {fileID: 21300000, guid: d2090e3ac5427074e8f5d69666bc70e0, type: 3}
+    - {fileID: 21300000, guid: d2090e3ac5427074e8f5d69666bc70e0, type: 3}

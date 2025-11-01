@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2249756380364110680
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 934962139328500626, guid: edd69b77a63cd45469a9f37b223c0dc4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 934962139328500626, guid: edd69b77a63cd45469a9f37b223c0dc4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 934962139328500626, guid: edd69b77a63cd45469a9f37b223c0dc4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2788143348806082329, guid: edd69b77a63cd45469a9f37b223c0dc4, type: 3}
+      propertyPath: m_Name
+      value: Prasad Counter_Up
+      objectReference: {fileID: 0}
+    - target: {fileID: 6245585654908460285, guid: edd69b77a63cd45469a9f37b223c0dc4, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6245585654908460285, guid: edd69b77a63cd45469a9f37b223c0dc4, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010317052522629605, guid: edd69b77a63cd45469a9f37b223c0dc4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.95
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010317052522629605, guid: edd69b77a63cd45469a9f37b223c0dc4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.4
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: edd69b77a63cd45469a9f37b223c0dc4, type: 3}

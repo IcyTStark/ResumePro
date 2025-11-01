@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a3f329bcd999424ea1af449a194f7fb, type: 3}
+  m_Name: ForceUpdateConfig
+  m_EditorClassIdentifier: 
+  key: ForceUpdateConfig
+  experimentName: 
+  variantName: 
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 1
+  versionStr: 0.2.4
+  platformToStores:
+  - platform: 11
+    url: https://play.google.com/store/apps/details?id=com.nukebox.mandir
+  - platform: 20
+    url: https://apps.apple.com/us/app/sanatan-mahadev-mandir-builder/id6751705924

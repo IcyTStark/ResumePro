@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: LocalAddressables
+  m_EditorClassIdentifier: 
+  m_GroupName: LocalAddressables
+  m_GUID: ab3abef3d657b4536b69b333817f3edf
+  m_SerializeEntries:
+  - m_GUID: 472492907a415430381ca63ce10529e8
+    m_Address: Shiv
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - local
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d5eed4a720ff4ee1a02503edaf3b8ee
+    m_Address: HinduTemple
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - local
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ace65c8acc63602459c33eb55ce2c433
+    m_Address: Ganesh
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - local
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4880e5d3ddf2cd4faa95bf9c605f42b
+    m_Address: EnvironmentVisuals
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - local
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef4f3354e171249429c7038b0bf76a01
+    m_Address: Temple
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - local
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: fb6c24e11c89a4242ae1a887d837692c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: dbb004e44dc2f49229fc7e1a90925d22, type: 2}
+    - {fileID: 11400000, guid: dd186004f74824826a6029983bebcc51, type: 2}

@@ -1,0 +1,385 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92ae0c98760c143d79daf029dfa9a8f6, type: 3}
+  m_Name: DonationBoxUpgrades
+  m_EditorClassIdentifier: 
+  key: DonationBoxUpgradesConfig
+  experimentName: 
+  variantName: 
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  generationUpgrades:
+  - level: 1
+    punyaPerMinute: 1000
+    upgradeCost: 6393
+    description: Level 1
+  - level: 2
+    punyaPerMinute: 2000
+    upgradeCost: 12787
+    description: Level 2
+  - level: 3
+    punyaPerMinute: 3000
+    upgradeCost: 19180
+    description: Level 3
+  - level: 4
+    punyaPerMinute: 4000
+    upgradeCost: 25573
+    description: Level 4
+  - level: 5
+    punyaPerMinute: 5000
+    upgradeCost: 31967
+    description: Level 5
+  - level: 6
+    punyaPerMinute: 6000
+    upgradeCost: 38360
+    description: Level 6
+  - level: 7
+    punyaPerMinute: 7000
+    upgradeCost: 16207
+    description: Level 7
+  - level: 8
+    punyaPerMinute: 8000
+    upgradeCost: 32414
+    description: Level 8
+  - level: 9
+    punyaPerMinute: 9000
+    upgradeCost: 48621
+    description: Level 9
+  - level: 10
+    punyaPerMinute: 10000
+    upgradeCost: 64828
+    description: Level 10
+  - level: 11
+    punyaPerMinute: 11000
+    upgradeCost: 81035
+    description: Level 11
+  - level: 12
+    punyaPerMinute: 12000
+    upgradeCost: 97243
+    description: Level 12
+  - level: 13
+    punyaPerMinute: 13000
+    upgradeCost: 54327
+    description: Level 13
+  - level: 14
+    punyaPerMinute: 14000
+    upgradeCost: 108654
+    description: Level 14
+  - level: 15
+    punyaPerMinute: 15000
+    upgradeCost: 162981
+    description: Level 15
+  - level: 16
+    punyaPerMinute: 16000
+    upgradeCost: 217308
+    description: Level 16
+  - level: 17
+    punyaPerMinute: 17000
+    upgradeCost: 271635
+    description: Level 17
+  - level: 18
+    punyaPerMinute: 18000
+    upgradeCost: 325963
+    description: Level 18
+  - level: 19
+    punyaPerMinute: 19000
+    upgradeCost: 134769
+    description: Level 19
+  - level: 20
+    punyaPerMinute: 20000
+    upgradeCost: 269538
+    description: Level 20
+  - level: 21
+    punyaPerMinute: 21000
+    upgradeCost: 404306
+    description: Level 21
+  - level: 22
+    punyaPerMinute: 22000
+    upgradeCost: 539075
+    description: Level 22
+  - level: 23
+    punyaPerMinute: 23000
+    upgradeCost: 673844
+    description: Level 23
+  - level: 24
+    punyaPerMinute: 24000
+    upgradeCost: 808613
+    description: Level 24
+  - level: 25
+    punyaPerMinute: 25000
+    upgradeCost: 236498
+    description: Level 25
+  - level: 26
+    punyaPerMinute: 26000
+    upgradeCost: 472997
+    description: Level 26
+  - level: 27
+    punyaPerMinute: 27000
+    upgradeCost: 709495
+    description: Level 27
+  - level: 28
+    punyaPerMinute: 28000
+    upgradeCost: 945993
+    description: Level 28
+  - level: 29
+    punyaPerMinute: 29000
+    upgradeCost: 1182492
+    description: Level 29
+  - level: 30
+    punyaPerMinute: 30000
+    upgradeCost: 1418990
+    description: Level 30
+  - level: 31
+    punyaPerMinute: 31000
+    upgradeCost: 448629
+    description: Level 31
+  - level: 32
+    punyaPerMinute: 32000
+    upgradeCost: 897257
+    description: Level 32
+  - level: 33
+    punyaPerMinute: 33000
+    upgradeCost: 1345886
+    description: Level 33
+  - level: 34
+    punyaPerMinute: 34000
+    upgradeCost: 1794514
+    description: Level 34
+  - level: 35
+    punyaPerMinute: 35000
+    upgradeCost: 2243143
+    description: Level 35
+  - level: 36
+    punyaPerMinute: 36000
+    upgradeCost: 2691771
+    description: Level 36
+  - level: 37
+    punyaPerMinute: 37000
+    upgradeCost: 801271
+    description: Level 37
+  - level: 38
+    punyaPerMinute: 38000
+    upgradeCost: 1602542
+    description: Level 38
+  - level: 39
+    punyaPerMinute: 39000
+    upgradeCost: 2403814
+    description: Level 39
+  - level: 40
+    punyaPerMinute: 40000
+    upgradeCost: 3205085
+    description: Level 40
+  - level: 41
+    punyaPerMinute: 41000
+    upgradeCost: 4006356
+    description: Level 41
+  - level: 42
+    punyaPerMinute: 42000
+    upgradeCost: 4807627
+    description: Level 42
+  - level: 43
+    punyaPerMinute: 43000
+    upgradeCost: 1323669
+    description: Level 43
+  - level: 44
+    punyaPerMinute: 44000
+    upgradeCost: 2647338
+    description: Level 44
+  - level: 45
+    punyaPerMinute: 45000
+    upgradeCost: 3971007
+    description: Level 45
+  - level: 46
+    punyaPerMinute: 46000
+    upgradeCost: 5294676
+    description: Level 46
+  - level: 47
+    punyaPerMinute: 47000
+    upgradeCost: 6618345
+    description: Level 47
+  - level: 48
+    punyaPerMinute: 48000
+    upgradeCost: 7942015
+    description: Level 48
+  - level: 49
+    punyaPerMinute: 49000
+    upgradeCost: 2183105
+    description: Level 49
+  - level: 50
+    punyaPerMinute: 50000
+    upgradeCost: 4366211
+    description: Level 50
+  - level: 51
+    punyaPerMinute: 51000
+    upgradeCost: 6549316
+    description: Level 51
+  - level: 52
+    punyaPerMinute: 52000
+    upgradeCost: 8732421
+    description: Level 52
+  - level: 53
+    punyaPerMinute: 53000
+    upgradeCost: 10915526
+    description: Level 53
+  - level: 54
+    punyaPerMinute: 54000
+    upgradeCost: 13098632
+    description: Level 54
+  - level: 55
+    punyaPerMinute: 55000
+    upgradeCost: 2511540
+    description: Level 55
+  - level: 56
+    punyaPerMinute: 56000
+    upgradeCost: 5023080
+    description: Level 56
+  - level: 57
+    punyaPerMinute: 57000
+    upgradeCost: 7534620
+    description: Level 57
+  - level: 58
+    punyaPerMinute: 58000
+    upgradeCost: 10046160
+    description: Level 58
+  - level: 59
+    punyaPerMinute: 59000
+    upgradeCost: 12557700
+    description: Level 59
+  - level: 60
+    punyaPerMinute: 60000
+    upgradeCost: 15069241
+    description: Level 60
+  milestoneCycles: 10
+  storageUpgrades:
+  - level: 1
+    capacity: 10000
+    upgradeCost: 36061
+    description: Level 1
+  - level: 2
+    capacity: 20000
+    upgradeCost: 72121
+    description: Level 2
+  - level: 3
+    capacity: 30000
+    upgradeCost: 108182
+    description: Level 3
+  - level: 4
+    capacity: 40000
+    upgradeCost: 83087
+    description: Level 4
+  - level: 5
+    capacity: 50000
+    upgradeCost: 166173
+    description: Level 5
+  - level: 6
+    capacity: 60000
+    upgradeCost: 249260
+    description: Level 6
+  - level: 7
+    capacity: 70000
+    upgradeCost: 320778
+    description: Level 7
+  - level: 8
+    capacity: 80000
+    upgradeCost: 641556
+    description: Level 8
+  - level: 9
+    capacity: 90000
+    upgradeCost: 962335
+    description: Level 9
+  - level: 10
+    capacity: 100000
+    upgradeCost: 641605
+    description: Level 10
+  - level: 11
+    capacity: 110000
+    upgradeCost: 1283211
+    description: Level 11
+  - level: 12
+    capacity: 120000
+    upgradeCost: 1924816
+    description: Level 12
+  - level: 13
+    capacity: 130000
+    upgradeCost: 1180925
+    description: Level 13
+  - level: 14
+    capacity: 140000
+    upgradeCost: 2361850
+    description: Level 14
+  - level: 15
+    capacity: 150000
+    upgradeCost: 3542775
+    description: Level 15
+  - level: 16
+    capacity: 160000
+    upgradeCost: 1994722
+    description: Level 16
+  - level: 17
+    capacity: 170000
+    upgradeCost: 3989443
+    description: Level 17
+  - level: 18
+    capacity: 180000
+    upgradeCost: 5984165
+    description: Level 18
+  - level: 19
+    capacity: 190000
+    upgradeCost: 3679126
+    description: Level 19
+  - level: 20
+    capacity: 200000
+    upgradeCost: 7358253
+    description: Level 20
+  - level: 21
+    capacity: 210000
+    upgradeCost: 11037379
+    description: Level 21
+  - level: 22
+    capacity: 220000
+    upgradeCost: 6479251
+    description: Level 22
+  - level: 23
+    capacity: 230000
+    upgradeCost: 12958503
+    description: Level 23
+  - level: 24
+    capacity: 240000
+    upgradeCost: 19437754
+    description: Level 24
+  - level: 25
+    capacity: 250000
+    upgradeCost: 7585073
+    description: Level 25
+  - level: 26
+    capacity: 260000
+    upgradeCost: 15170146
+    description: Level 26
+  - level: 27
+    capacity: 270000
+    upgradeCost: 22755219
+    description: Level 27
+  - level: 28
+    capacity: 280000
+    upgradeCost: 8867263
+    description: Level 28
+  - level: 29
+    capacity: 290000
+    upgradeCost: 17734526
+    description: Level 29
+  - level: 30
+    capacity: 300000
+    upgradeCost: 26601789
+    description: Level 30
+  storageSprites: []
+  enableCollectOnlyWhenFull: 1

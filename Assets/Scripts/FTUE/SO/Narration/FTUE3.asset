@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c726f2b9d4be466aa7ab505b052f641, type: 3}
+  m_Name: FTUE3
+  m_EditorClassIdentifier: 
+  line:
+    text: "Your journey begins now\u2014expand this holy ground, guide the lost,
+      and shape a thriving community under the gaze of Lord Shiva. Through your devotion
+      and leadership, this temple will become the beacon of a new era."
+    voiceOver: {fileID: 8300000, guid: a09889c7819364bb79e34cd9f8df3091, type: 3}
+    delayAfter: 1

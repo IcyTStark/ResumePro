@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "40424775848",
+    "project_id": "mahadevtemplesandbox",
+    "storage_bucket": "mahadevtemplesandbox.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40424775848:android:e3640bee543c78a16f629d",
+        "android_client_info": {
+          "package_name": "com.nukebox.mandir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyzBt097qgoL7Weg5REN4vr3QXaoJFKLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

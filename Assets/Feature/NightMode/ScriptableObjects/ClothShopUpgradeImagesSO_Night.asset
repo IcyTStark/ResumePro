@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8acb3e57773749a4a2685369110cb09, type: 3}
+  m_Name: ClothShopUpgradeImagesSO_Night
+  m_EditorClassIdentifier: 
+  facilityZoomLevel: 18
+  buildingVariants:
+  - {fileID: 5374255941019109753, guid: 782cd8b5d78efe34b9a43e3f54833649, type: 3}
+  - {fileID: 5374255941019109753, guid: 782cd8b5d78efe34b9a43e3f54833649, type: 3}
+  - {fileID: 5374255941019109753, guid: 782cd8b5d78efe34b9a43e3f54833649, type: 3}
+  - {fileID: 5374255941019109753, guid: 782cd8b5d78efe34b9a43e3f54833649, type: 3}
+  facilityUpgradesByFacings:
+  - facilityDirection: 3
+    facilitySprite:
+    - {fileID: 21300000, guid: 13b33b779c7be384faa3683e33c55d34, type: 3}
+    - {fileID: 21300000, guid: daa3d36087de07144a074d2df3424a59, type: 3}
+    - {fileID: 21300000, guid: 411e883c3510d9648b1f820eb7d81f25, type: 3}
+  - facilityDirection: 2
+    facilitySprite:
+    - {fileID: 21300000, guid: 13b33b779c7be384faa3683e33c55d34, type: 3}
+    - {fileID: 21300000, guid: daa3d36087de07144a074d2df3424a59, type: 3}
+    - {fileID: 21300000, guid: 411e883c3510d9648b1f820eb7d81f25, type: 3}
+  - facilityDirection: 0
+    facilitySprite:
+    - {fileID: 21300000, guid: 13b33b779c7be384faa3683e33c55d34, type: 3}
+    - {fileID: 21300000, guid: daa3d36087de07144a074d2df3424a59, type: 3}
+    - {fileID: 21300000, guid: 411e883c3510d9648b1f820eb7d81f25, type: 3}
+  - facilityDirection: 1
+    facilitySprite:
+    - {fileID: 21300000, guid: 13b33b779c7be384faa3683e33c55d34, type: 3}
+    - {fileID: 21300000, guid: daa3d36087de07144a074d2df3424a59, type: 3}
+    - {fileID: 21300000, guid: 411e883c3510d9648b1f820eb7d81f25, type: 3}

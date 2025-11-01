@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62446429e302048bb87b5edd9ba50778, type: 3}
+  m_Name: Ganesha_Night
+  m_EditorClassIdentifier: 
+  facilityZoomLevel: 30
+  buildingVariants:
+  - {fileID: 8495250208992870200, guid: 61cdb595d5991b14f853ce8c3b891541, type: 3}
+  - {fileID: 8495250208992870200, guid: 61cdb595d5991b14f853ce8c3b891541, type: 3}
+  - {fileID: 8495250208992870200, guid: 61cdb595d5991b14f853ce8c3b891541, type: 3}
+  - {fileID: 8495250208992870200, guid: 61cdb595d5991b14f853ce8c3b891541, type: 3}
+  facilityUpgradesByFacings:
+  - facilityDirection: 2
+    facilitySprite:
+    - {fileID: 21300000, guid: 95a94e1a309522a4fafb70d89d7d1442, type: 3}
+    - {fileID: 21300000, guid: c5d2b71077bdb7c4d9b95c36cf3e4144, type: 3}
+    - {fileID: 21300000, guid: 85807a0c97ab5ea45a2e43df1df4a4b8, type: 3}
+    - {fileID: 21300000, guid: 171ff67c21fbc1b4f9d64bd84438fbfa, type: 3}
+    - {fileID: 21300000, guid: f9049641831e57d4caad3da6db289968, type: 3}
+  - facilityDirection: 3
+    facilitySprite:
+    - {fileID: 21300000, guid: 95a94e1a309522a4fafb70d89d7d1442, type: 3}
+    - {fileID: 21300000, guid: c5d2b71077bdb7c4d9b95c36cf3e4144, type: 3}
+    - {fileID: 21300000, guid: 85807a0c97ab5ea45a2e43df1df4a4b8, type: 3}
+    - {fileID: 21300000, guid: 171ff67c21fbc1b4f9d64bd84438fbfa, type: 3}
+    - {fileID: 21300000, guid: f9049641831e57d4caad3da6db289968, type: 3}
+  - facilityDirection: 0
+    facilitySprite:
+    - {fileID: 21300000, guid: 95a94e1a309522a4fafb70d89d7d1442, type: 3}
+    - {fileID: 21300000, guid: c5d2b71077bdb7c4d9b95c36cf3e4144, type: 3}
+    - {fileID: 21300000, guid: 85807a0c97ab5ea45a2e43df1df4a4b8, type: 3}
+    - {fileID: 21300000, guid: 171ff67c21fbc1b4f9d64bd84438fbfa, type: 3}
+    - {fileID: 21300000, guid: f9049641831e57d4caad3da6db289968, type: 3}
+  - facilityDirection: 1
+    facilitySprite:
+    - {fileID: 21300000, guid: 95a94e1a309522a4fafb70d89d7d1442, type: 3}
+    - {fileID: 21300000, guid: c5d2b71077bdb7c4d9b95c36cf3e4144, type: 3}
+    - {fileID: 21300000, guid: 85807a0c97ab5ea45a2e43df1df4a4b8, type: 3}
+    - {fileID: 21300000, guid: 171ff67c21fbc1b4f9d64bd84438fbfa, type: 3}
+    - {fileID: 21300000, guid: f9049641831e57d4caad3da6db289968, type: 3}
+  templeZoomLevel:
+  - 20
+  - 20
+  - 25
+  - 25
+  - 25
+  entryExitPositions:
+  - facilityDirection: 2
+    templeEntryExitPositions:
+    - entryPosition: {x: -0.8, y: -0.21, z: 0}
+      exitPosition: {x: -0.8, y: -0.21, z: 0}
+    - entryPosition: {x: -1.65, y: -0.44, z: 0}
+      exitPosition: {x: -1.65, y: -0.44, z: 0}
+    - entryPosition: {x: -1.02, y: -0.29, z: 0}
+      exitPosition: {x: -1.02, y: -0.29, z: 0}
+    - entryPosition: {x: -3.71, y: -1.16, z: 0}
+      exitPosition: {x: -3.71, y: -1.16, z: 0}
+    - entryPosition: {x: -4.21, y: 0.12, z: 0}
+      exitPosition: {x: -4.21, y: 0.12, z: 0}
+    - entryPosition: {x: -8.36, y: -1.44, z: 0}
+      exitPosition: {x: -8.36, y: -1.44, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+  - facilityDirection: 3
+    templeEntryExitPositions:
+    - entryPosition: {x: -0.8, y: -0.21, z: 0}
+      exitPosition: {x: -0.8, y: -0.21, z: 0}
+    - entryPosition: {x: -1.65, y: -0.44, z: 0}
+      exitPosition: {x: -1.65, y: -0.44, z: 0}
+    - entryPosition: {x: -1.02, y: -0.29, z: 0}
+      exitPosition: {x: -1.02, y: -0.29, z: 0}
+    - entryPosition: {x: -3.71, y: -1.16, z: 0}
+      exitPosition: {x: -3.71, y: -1.16, z: 0}
+    - entryPosition: {x: -4.21, y: 0.12, z: 0}
+      exitPosition: {x: -4.21, y: 0.12, z: 0}
+    - entryPosition: {x: -8.36, y: -1.44, z: 0}
+      exitPosition: {x: -8.36, y: -1.44, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+  - facilityDirection: 0
+    templeEntryExitPositions:
+    - entryPosition: {x: -0.8, y: -0.21, z: 0}
+      exitPosition: {x: -0.8, y: -0.21, z: 0}
+    - entryPosition: {x: -1.65, y: -0.44, z: 0}
+      exitPosition: {x: -1.65, y: -0.44, z: 0}
+    - entryPosition: {x: -1.02, y: -0.29, z: 0}
+      exitPosition: {x: -1.02, y: -0.29, z: 0}
+    - entryPosition: {x: -3.71, y: -1.16, z: 0}
+      exitPosition: {x: -3.71, y: -1.16, z: 0}
+    - entryPosition: {x: -4.21, y: 0.12, z: 0}
+      exitPosition: {x: -4.21, y: 0.12, z: 0}
+    - entryPosition: {x: -8.36, y: -1.44, z: 0}
+      exitPosition: {x: -8.36, y: -1.44, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+  - facilityDirection: 1
+    templeEntryExitPositions:
+    - entryPosition: {x: -0.8, y: -0.21, z: 0}
+      exitPosition: {x: -0.8, y: -0.21, z: 0}
+    - entryPosition: {x: -1.65, y: -0.44, z: 0}
+      exitPosition: {x: -1.65, y: -0.44, z: 0}
+    - entryPosition: {x: -1.02, y: -0.29, z: 0}
+      exitPosition: {x: -1.02, y: -0.29, z: 0}
+    - entryPosition: {x: -3.71, y: -1.16, z: 0}
+      exitPosition: {x: -3.71, y: -1.16, z: 0}
+    - entryPosition: {x: -4.21, y: 0.12, z: 0}
+      exitPosition: {x: -4.21, y: 0.12, z: 0}
+    - entryPosition: {x: -8.36, y: -1.44, z: 0}
+      exitPosition: {x: -8.36, y: -1.44, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}
+    - entryPosition: {x: -11.86, y: -3.99, z: 0}
+      exitPosition: {x: -11.86, y: -3.99, z: 0}

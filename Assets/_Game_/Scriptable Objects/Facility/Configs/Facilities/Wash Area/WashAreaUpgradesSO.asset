@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 165d578c2f84247c79efa7bb6266252e, type: 3}
+  m_Name: WashAreaUpgradesSO
+  m_EditorClassIdentifier: 
+  key: WashAreaUpgradesData
+  experimentName: exp_wash_area_upgrade_data
+  variantName: var_wash_area_upgrade_data_default
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 1
+  defaultPunyaAwardedPerServe: 200
+  instanceConfigurations:
+  - instanceId: 0
+    instanceName: 
+    punyaAwardedPerServe: 200
+    defaultCapacity: 4
+    capacity:
+    - value: 5
+      punyaCost: 2400
+    - value: 6
+      punyaCost: 4800
+    - value: 7
+      punyaCost: 7200
+    - value: 8
+      punyaCost: 9600
+    - value: 9
+      punyaCost: 19772
+    - value: 10
+      punyaCost: 39544
+    - value: 11
+      punyaCost: 59316
+    - value: 12
+      punyaCost: 79088
+    - value: 13
+      punyaCost: 31218
+    - value: 14
+      punyaCost: 62436
+    - value: 15
+      punyaCost: 93653
+    - value: 16
+      punyaCost: 124871
+    - value: 17
+      punyaCost: 48064
+    - value: 18
+      punyaCost: 96127
+    - value: 19
+      punyaCost: 144191
+    - value: 20
+      punyaCost: 192254
+    - value: 21
+      punyaCost: 106519
+    - value: 22
+      punyaCost: 213037
+    - value: 23
+      punyaCost: 319556
+    - value: 24
+      punyaCost: 426075
+    - value: 25
+      punyaCost: 183530
+    - value: 26
+      punyaCost: 367059
+    - value: 27
+      punyaCost: 550589
+    - value: 28
+      punyaCost: 734118
+    - value: 29
+      punyaCost: 280201
+    - value: 30
+      punyaCost: 560402
+    - value: 31
+      punyaCost: 840603
+    - value: 32
+      punyaCost: 1120805
+    - value: 33
+      punyaCost: 473132
+    - value: 34
+      punyaCost: 946264
+    - value: 35
+      punyaCost: 1419396
+    - value: 36
+      punyaCost: 1892529
+    - value: 37
+      punyaCost: 679443
+    - value: 38
+      punyaCost: 1358886
+    - value: 39
+      punyaCost: 2038329
+    - value: 40
+      punyaCost: 2717772
+    defaultServeTime: 10
+    serveTime: []
+    serveTimeCycles: 0
+    defaultVolunteers: 100
+    volunteers: []
+    defaultSpecialItem: 0
+    specialItem: []
+  selectedInstanceForEditing: 1

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShivNightOverride
+  m_Controller: {fileID: 9100000, guid: 2422b245db5dfb749a364bfa9c704ae3, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 24fcf74d0b54632458143f7d63e65f17, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7a42fe1d1bbac1a4ca11b791120d4001, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d6c8ea0b1d09c764ebf27549095f42f9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 0b0d14581263ee742bfbe33ef17fc722, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1d0c6f45e145c864d84a93da72cf9af9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9b23944aba6af9449ac69aa2073ecf5b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 65439d41b05130b44895dc92333ea89b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d4030105052e85646bea08665fcf719f, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4b19b0451a81c4f4b983fb44479d899a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 77ef96f1d86d5ce419ab69c38a305b2f, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 23e7483717fe6a04394448fd7b7d7241, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 291b0076ffb50cb43804acfce36da0c7, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d12d68f860a96f243830bf02cda50389, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: bae1053387046504dad6477d33f8c6d7, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 9099b9ad0624d2a46a4daebc037b636a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8f1c5fc6fe67de444b03eacc4c9382a7, type: 2}

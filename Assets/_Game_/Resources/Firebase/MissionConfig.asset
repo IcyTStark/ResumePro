@@ -1,0 +1,6248 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0733c33441431463d8ad846dcdf3e422, type: 3}
+  m_Name: MissionConfig
+  m_EditorClassIdentifier: 
+  key: mission_config
+  experimentName: exp_mission_config
+  variantName: var_mission_config_default
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 1
+  divinityToShowHandTapFtue: 8
+  Missions:
+  - Id: M027
+    GroupName: 
+    Name: Upgrade the Shoe Locker_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 3000
+    titleLocalizationKey: Mission_Shoe_4
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M008
+    GroupName: 
+    Name: Upgrade Wash Area_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 10
+    isMissionSpecial: 0
+    rewardAmount: 5000
+    titleLocalizationKey: Mission_Wash_2
+    facilityType: WASHAREA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0174
+    GroupName: 
+    Name: Upgrade Capacity of Shoe Locker_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 6000
+    titleLocalizationKey: Mission_Shoe_12
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0136
+    GroupName: 
+    Name: Add Sevaks in Shoe Locker_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 12000
+    titleLocalizationKey: Mission_Shoe_9
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M012
+    GroupName: 
+    Name: Build Flower Shop
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 16000
+    titleLocalizationKey: Mission_Flower_1
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M0145
+    GroupName: 
+    Name: Add Flowers in Flower Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 2
+    isMissionSpecial: 0
+    rewardAmount: 20000
+    titleLocalizationKey: Add_Flowers_A
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M022
+    GroupName: 
+    Name: Perform Aarti_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M026
+    GroupName: 
+    Name: Upgrade the Flower Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 27000
+    titleLocalizationKey: Mission_Flower_15
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M014
+    GroupName: 
+    Name: Upgrade Wash Area_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 12
+    isMissionSpecial: 0
+    rewardAmount: 33000
+    titleLocalizationKey: Mission_Wash_2
+    facilityType: WASHAREA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0179
+    GroupName: 
+    Name: Renovate Ganesh Temple_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000
+    titleLocalizationKey: Ganesh_Temple
+    facilityType: GANESHTEMPLE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M011
+    GroupName: 
+    Name: Build Souvenir Shop
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 38000
+    titleLocalizationKey: Mission_Souvenir_0
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M006
+    GroupName: 
+    Name: Upgrade the Souvenir Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 41000
+    titleLocalizationKey: Mission_Souvenir_1
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M080
+    GroupName: 
+    Name: Upgrade Capacity of Souvenir Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 43000
+    titleLocalizationKey: Mission_Souvenir_2
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M035
+    GroupName: 
+    Name: Add Sevaks_1
+    SpecialMissionTitle: Special_Mission_Objective_5
+    Description: Special_Mission_Text_2
+    SuccessDescription: Special_Mission_Text_2
+    Type: 0
+    TargetValue: 3
+    isMissionSpecial: 1
+    rewardAmount: 1000
+    titleLocalizationKey: Special_Mission_Objective_5
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 3
+  - Id: M044
+    GroupName: 
+    Name: Complete VIP Darshan_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M039
+    GroupName: 
+    Name: Upgrade the Shoe Locker_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 12
+    isMissionSpecial: 0
+    rewardAmount: 47000
+    titleLocalizationKey: Mission_Shoe_4
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0467
+    GroupName: 
+    Name: Build Donation Box_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 49000
+    titleLocalizationKey: Mission_DontaionBox_1
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 0
+  - Id: M100
+    GroupName: 
+    Name: Upgrade Capacity of Flower Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 51873
+    titleLocalizationKey: Mission_Flower_12
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M004
+    GroupName: 
+    Name: Build Prasad Shop
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 53738
+    titleLocalizationKey: Mission_Prasad_Shop_1
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M025
+    GroupName: 
+    Name: Earn Punya_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 650000
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_Punya
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M047
+    GroupName: 
+    Name: Upgrade the Flower Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 12
+    isMissionSpecial: 0
+    rewardAmount: 57198
+    titleLocalizationKey: Mission_Flower_15
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0151
+    GroupName: 
+    Name: Add Prasad in Prasad Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 2
+    isMissionSpecial: 0
+    rewardAmount: 58811
+    titleLocalizationKey: Add_Prasad_Shop_2
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0184
+    GroupName: 
+    Name: Add Sevaks in Souvenir Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 61835
+    titleLocalizationKey: Mission_Souvenir_3
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0146
+    GroupName: 
+    Name: Add Flowers in Flower Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 4
+    isMissionSpecial: 0
+    rewardAmount: 63258
+    titleLocalizationKey: Add_Flowers_A
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0424
+    GroupName: 
+    Name: Visit Ganesh Temple_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_Ganesha_Temple
+    facilityType: GANESHTEMPLE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M066
+    GroupName: 
+    Name: Perform Bhajan_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M087
+    GroupName: 
+    Name: Add Sevaks in Flower Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 65947
+    titleLocalizationKey: Mission_Flower_9
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M086
+    GroupName: 
+    Name: Upgrade Capacity of Shoe Locker_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 67222
+    titleLocalizationKey: Mission_Shoe_12
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0468
+    GroupName: 
+    Name: Upgrade Donation Box_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 69647
+    titleLocalizationKey: Mission_DontaionBox_2
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 9
+  - Id: M007
+    GroupName: 
+    Name: Build Book Shop
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 82921
+    titleLocalizationKey: Mission_Book_1
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M084
+    GroupName: 
+    Name: Upgrade Capacity of Prasad Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 84366
+    titleLocalizationKey: Mission_Prasad_Shop_3
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M085
+    GroupName: 
+    Name: Add Sevaks in Book Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 85767
+    titleLocalizationKey: Mission_Book_3
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0180
+    GroupName: 
+    Name: Renovate Ganesh Temple_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Ganesh_Temple
+    facilityType: GANESHTEMPLE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M099
+    GroupName: 
+    Name: Add Sevaks in Shoe Locker_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 88444
+    titleLocalizationKey: Mission_Shoe_9
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M111
+    GroupName: 
+    Name: Upgrade Capacity of Flower Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 89726
+    titleLocalizationKey: Mission_Flower_12
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M049
+    GroupName: 
+    Name: Build Orphanage
+    SpecialMissionTitle: Special_Mission_Objective_3
+    Description: Special_Mission_Text_3
+    SuccessDescription: Special_Mission_Completed_3
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 1
+    rewardAmount: 90973
+    titleLocalizationKey: Special_Mission_Objective_3
+    facilityType: ORPHANGE
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M028
+    GroupName: 
+    Name: Earn Punya_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1000000
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_Punya
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M030
+    GroupName: 
+    Name: Perform Aarti_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M038
+    GroupName: 
+    Name: Upgrade Wash Area_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 93370
+    titleLocalizationKey: Mission_Wash_2
+    facilityType: WASHAREA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0185
+    GroupName: 
+    Name: Upgrade the Shoe Locker_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 18
+    isMissionSpecial: 0
+    rewardAmount: 94524
+    titleLocalizationKey: Mission_Shoe_4
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M075
+    GroupName: 
+    Name: Perform Bhajan_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0142
+    GroupName: 
+    Name: Add Books in Book Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 2
+    isMissionSpecial: 0
+    rewardAmount: 96749
+    titleLocalizationKey: Add_Book_2
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0469
+    GroupName: 
+    Name: Upgrade Capacity of Donation Box_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 3
+    isMissionSpecial: 0
+    rewardAmount: 99899
+    titleLocalizationKey: Mission_DontaionBox_3
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 10
+  - Id: M104
+    GroupName: 
+    Name: Upgrade Capacity of Shoe Locker_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 126267
+    titleLocalizationKey: Mission_Shoe_12
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0164
+    GroupName: 
+    Name: Add Sevaks in Flower Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 127622
+    titleLocalizationKey: Mission_Flower_9
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M023
+    GroupName: 
+    Name: Serve Devotees_2
+    SpecialMissionTitle: Special_Mission_Objective_1
+    Description: Special_Mission_Text_1
+    SuccessDescription: Special_Mission_Completed_1
+    Type: 0
+    TargetValue: 1200
+    isMissionSpecial: 1
+    rewardAmount: 100000
+    titleLocalizationKey: Special_Mission_Objective_1
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M016
+    GroupName: 
+    Name: Build Cloth Shop
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 130245
+    titleLocalizationKey: Mission_Cloth_1
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M090
+    GroupName: 
+    Name: Upgrade Capacity of Cloth Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 131514
+    titleLocalizationKey: Mission_Cloth_3
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M024
+    GroupName: 
+    Name: Upgrade the Book Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 132758
+    titleLocalizationKey: Mission_Book_6
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M059
+    GroupName: 
+    Name: Upgrade Wash Area_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 16
+    isMissionSpecial: 0
+    rewardAmount: 133977
+    titleLocalizationKey: Mission_Wash_2
+    facilityType: WASHAREA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0428
+    GroupName: 
+    Name: Visit Shiv Temple_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Shiva_Temple
+    facilityType: TEMPLE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M048
+    GroupName: 
+    Name: Complete VIP Darshan_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0456
+    GroupName: 
+    Name: Build Murgan Stage_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 68454
+    titleLocalizationKey: Mission_Murgan_1
+    facilityType: KARTHIKEYA
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M123
+    GroupName: 
+    Name: Add Sevaks in Shoe Locker_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 136344
+    titleLocalizationKey: Mission_Shoe_9
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M017
+    GroupName: 
+    Name: Upgrade the Prasad Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 137496
+    titleLocalizationKey: Mission_Prasad_Shop_9
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M083
+    GroupName: 
+    Name: Add Sevaks in Prasad Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 138625
+    titleLocalizationKey: Mission_Prasad_Shop_7
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M128
+    GroupName: 
+    Name: Perform Bhajan_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M082
+    GroupName: 
+    Name: Upgrade Capacity of Book Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 140823
+    titleLocalizationKey: Mission_Book_4
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M029
+    GroupName: 
+    Name: Upgrade the Cloth Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 141894
+    titleLocalizationKey: Mission_Cloth_7
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0470
+    GroupName: 
+    Name: Upgrade Donation Box_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 12
+    isMissionSpecial: 0
+    rewardAmount: 142946
+    titleLocalizationKey: Mission_DontaionBox_2
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 9
+  - Id: M098
+    GroupName: 
+    Name: Upgrade Capacity of Prasad Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 172792
+    titleLocalizationKey: Mission_Prasad_Shop_3
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0186
+    GroupName: 
+    Name: Upgrade the Flower Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 18
+    isMissionSpecial: 0
+    rewardAmount: 174043
+    titleLocalizationKey: Mission_Flower_15
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M057
+    GroupName: 
+    Name: Build Satsang
+    SpecialMissionTitle: Special_Mission_Objective_4
+    Description: Special_Mission_Text_4
+    SuccessDescription: Special_Mission_Completed_4
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 1
+    rewardAmount: 175273
+    titleLocalizationKey: Special_Mission_Objective_4
+    facilityType: SATSANGAREA
+    facilityInstance: -1
+    missionButtonType: 0
+  - Id: M060
+    GroupName: 
+    Name: Complete VIP Darshan_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0187
+    GroupName: 
+    Name: Add Sevaks in Shoe Locker_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 177676
+    titleLocalizationKey: Mission_Shoe_9
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M139
+    GroupName: 
+    Name: Upgrade Capacity of Cloth Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 178849
+    titleLocalizationKey: Mission_Cloth_3
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M032
+    GroupName: 
+    Name: Build Bhojnalaya
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 180004
+    titleLocalizationKey: Mission_Bhojnalya_1
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M0160
+    GroupName: 
+    Name: Add Food in Bhojnalaya_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 250
+    isMissionSpecial: 0
+    rewardAmount: 181142
+    titleLocalizationKey: Add_FoodItems
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M089
+    GroupName: 
+    Name: Add Sevaks in Cloth Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 182263
+    titleLocalizationKey: Mission_Cloth_11
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M094
+    GroupName: 
+    Name: Upgrade Capacity of Souvenir Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 183368
+    titleLocalizationKey: Mission_Souvenir_2
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0192
+    GroupName: 
+    Name: Perform Bhajan_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M072
+    GroupName: 
+    Name: Upgrade Wash Area_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 185531
+    titleLocalizationKey: Mission_Wash_2
+    facilityType: WASHAREA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0188
+    GroupName: 
+    Name: Upgrade the Shoe Locker_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 24
+    isMissionSpecial: 0
+    rewardAmount: 186590
+    titleLocalizationKey: Mission_Shoe_4
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M031
+    GroupName: 
+    Name: Perform Aarti_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0154
+    GroupName: 
+    Name: Add Clothes in Cloth Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 2
+    isMissionSpecial: 0
+    rewardAmount: 188664
+    titleLocalizationKey: Add_Cloth_2
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M138
+    GroupName: 
+    Name: Upgrade Capacity of Book Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 189681
+    titleLocalizationKey: Mission_Book_4
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0471
+    GroupName: 
+    Name: Upgrade Capacity of Donation Box_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 190685
+    titleLocalizationKey: Mission_DontaionBox_3
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 10
+  - Id: M088
+    GroupName: 
+    Name: Upgrade Capacity of Flower Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 368368
+    titleLocalizationKey: Mission_Flower_12
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M124
+    GroupName: 
+    Name: Upgrade Capacity of Bhojnalaya_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 16
+    isMissionSpecial: 0
+    rewardAmount: 370281
+    titleLocalizationKey: Mission_Bhojnalya_3
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M116
+    GroupName: 
+    Name: Upgrade Capacity of Shoe Locker_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 372170
+    titleLocalizationKey: Mission_Shoe_12
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M037
+    GroupName: 
+    Name: Serve Devotees_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1750
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_Devotee
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M046
+    GroupName: 
+    Name: Upgrade the Cloth Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 12
+    isMissionSpecial: 0
+    rewardAmount: 375878
+    titleLocalizationKey: Mission_Cloth_7
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0457
+    GroupName: 
+    Name: Build Murgan Stage_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 142946
+    titleLocalizationKey: Mission_Murgan_2
+    facilityType: KARTHIKEYA
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M0189
+    GroupName: 
+    Name: Upgrade the Flower Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 24
+    isMissionSpecial: 0
+    rewardAmount: 377698
+    titleLocalizationKey: Mission_Flower_15
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0425
+    GroupName: 
+    Name: Visit Ganesh Temple_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_Ganesha_Temple
+    facilityType: GANESHTEMPLE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0190
+    GroupName: 
+    Name: Upgrade Wash Area_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 24
+    isMissionSpecial: 0
+    rewardAmount: 379496
+    titleLocalizationKey: Mission_Wash_2
+    facilityType: WASHAREA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M070
+    GroupName: 
+    Name: Upgrade the Bhojnalaya_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 381273
+    titleLocalizationKey: Mission_Bhojnalya_2
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M041
+    GroupName: 
+    Name: Earn Punya_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5000000
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_Punya
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M118
+    GroupName: 
+    Name: Add Sevaks in Prasad Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 384764
+    titleLocalizationKey: Mission_Prasad_Shop_7
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M019
+    GroupName: 
+    Name: Upgrade the Souvenir Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 12
+    isMissionSpecial: 0
+    rewardAmount: 386480
+    titleLocalizationKey: Mission_Souvenir_1
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M095
+    GroupName: 
+    Name: Add Sevaks in Book Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 388176
+    titleLocalizationKey: Mission_Book_3
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0202
+    GroupName: 
+    Name: Perform Bhajan_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M036
+    GroupName: 
+    Name: Upgrade the Prasad Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 12
+    isMissionSpecial: 0
+    rewardAmount: 389853
+    titleLocalizationKey: Mission_Prasad_Shop_9
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0155
+    GroupName: 
+    Name: Add Clothes in Cloth Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 4
+    isMissionSpecial: 0
+    rewardAmount: 391513
+    titleLocalizationKey: Add_Cloth_2
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M069
+    GroupName: 
+    Name: Complete VIP Darshan_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0193
+    GroupName: 
+    Name: Add Sevaks in Shoe Locker_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 394777
+    titleLocalizationKey: Mission_Shoe_9
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0194
+    GroupName: 
+    Name: Add Sevaks in Flower Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 396383
+    titleLocalizationKey: Mission_Flower_9
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M042
+    GroupName: 
+    Name: Perform Aarti_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0195
+    GroupName: 
+    Name: Upgrade the Shoe Locker_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 30
+    isMissionSpecial: 0
+    rewardAmount: 397972
+    titleLocalizationKey: Mission_Shoe_4
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0472
+    GroupName: 
+    Name: Upgrade Donation Box_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 18
+    isMissionSpecial: 0
+    rewardAmount: 399544
+    titleLocalizationKey: Mission_DontaionBox_2
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 9
+  - Id: M0196
+    GroupName: 
+    Name: Add Sevaks in Flower Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 578164
+    titleLocalizationKey: Mission_Flower_9
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0156
+    GroupName: 
+    Name: Add Clothes in Cloth Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 580417
+    titleLocalizationKey: Add_Cloth_2
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0191
+    GroupName: 
+    Name: Upgrade Capacity of Shoe Locker_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 582646
+    titleLocalizationKey: Mission_Shoe_12
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M077
+    GroupName: 
+    Name: Build Community School
+    SpecialMissionTitle: Special_Mission_Objective_6
+    Description: Special_Mission_Text_6
+    SuccessDescription: Special_Mission_Completed_6
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 1
+    rewardAmount: 584853
+    titleLocalizationKey: Special_Mission_Objective_6
+    facilityType: PUBLICSCHOOL
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M0197
+    GroupName: 
+    Name: Upgrade Capacity of Bhojnalaya_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 587038
+    titleLocalizationKey: Mission_Bhojnalya_3
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M043
+    GroupName: 
+    Name: Earn Punya_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5500000
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Punya
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M081
+    GroupName: 
+    Name: Add Sevaks in Souvenir Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 591345
+    titleLocalizationKey: Mission_Souvenir_3
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M034
+    GroupName: 
+    Name: Build Diya Shop
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 593467
+    titleLocalizationKey: Mission_Diya_1
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M058
+    GroupName: 
+    Name: Upgrade the Diya Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 595568
+    titleLocalizationKey: Mission_Diya_5
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0198
+    GroupName: 
+    Name: Upgrade Wash Area_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 28
+    isMissionSpecial: 0
+    rewardAmount: 597650
+    titleLocalizationKey: Mission_Wash_2
+    facilityType: WASHAREA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0199
+    GroupName: 
+    Name: Add Sevaks in Shoe Locker_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 599713
+    titleLocalizationKey: Mission_Shoe_9
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0200
+    GroupName: 
+    Name: Upgrade the Cloth Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 18
+    isMissionSpecial: 0
+    rewardAmount: 601756
+    titleLocalizationKey: Mission_Cloth_7
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0161
+    GroupName: 
+    Name: Add Food in Bhojnalaya_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 500
+    isMissionSpecial: 0
+    rewardAmount: 603781
+    titleLocalizationKey: Add_FoodItems
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M040
+    GroupName: 
+    Name: Serve Devotees_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 2250
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Devotee
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M096
+    GroupName: 
+    Name: Upgrade Capacity of Diya Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 607776
+    titleLocalizationKey: Mission_Diya_4
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M105
+    GroupName: 
+    Name: Add Sevaks in Cloth Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 609747
+    titleLocalizationKey: Mission_Cloth_11
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M053
+    GroupName: 
+    Name: Perform Aarti_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0201
+    GroupName: 
+    Name: Upgrade Capacity of Flower Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 611700
+    titleLocalizationKey: Mission_Flower_12
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0205
+    GroupName: 
+    Name: Perform Bhajan_6
+    SpecialMissionTitle: Mission_Bhajan
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 1
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0166
+    GroupName: 
+    Name: Add Sevaks in Prasad Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 615557
+    titleLocalizationKey: Mission_Prasad_Shop_7
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M092
+    GroupName: 
+    Name: Add Sevaks in Diya Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5
+    isMissionSpecial: 0
+    rewardAmount: 617461
+    titleLocalizationKey: Mission_Diya_2
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M122
+    GroupName: 
+    Name: Complete VIP Darshan_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0473
+    GroupName: 
+    Name: Upgrade Capacity of Donation Box_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 9
+    isMissionSpecial: 0
+    rewardAmount: 619348
+    titleLocalizationKey: Mission_DontaionBox_3
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 10
+  - Id: M0203
+    GroupName: 
+    Name: Upgrade Capacity of Shoe Locker_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 795585
+    titleLocalizationKey: Mission_Shoe_12
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0204
+    GroupName: 
+    Name: Upgrade the Bhojnalaya_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 12
+    isMissionSpecial: 0
+    rewardAmount: 797989
+    titleLocalizationKey: Mission_Bhojnalya_2
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0152
+    GroupName: 
+    Name: Add Prasad in Prasad Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 4
+    isMissionSpecial: 0
+    rewardAmount: 800373
+    titleLocalizationKey: Add_Prasad_Shop_2
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0458
+    GroupName: 
+    Name: Build Murgan Stage_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 190685
+    titleLocalizationKey: Mission_Murgan_3
+    facilityType: KARTHIKEYA
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M0169
+    GroupName: 
+    Name: Upgrade the Book Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 12
+    isMissionSpecial: 0
+    rewardAmount: 802737
+    titleLocalizationKey: Mission_Book_6
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0148
+    GroupName: 
+    Name: Add Diya in Diya Shop_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 2
+    isMissionSpecial: 0
+    rewardAmount: 805083
+    titleLocalizationKey: Add_Diya_3
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0247
+    GroupName: 
+    Name: Perform Aarti_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0206
+    GroupName: 
+    Name: Upgrade Capacity of Flower Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 809716
+    titleLocalizationKey: Mission_Flower_12
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0163
+    GroupName: 
+    Name: Add Sevaks in Souvenir Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 812005
+    titleLocalizationKey: Mission_Souvenir_3
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0162
+    GroupName: 
+    Name: Add Food in Bhojnalaya_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 750
+    isMissionSpecial: 0
+    rewardAmount: 814277
+    titleLocalizationKey: Add_FoodItems
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M112
+    GroupName: 
+    Name: Upgrade Capacity of Prasad Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 816530
+    titleLocalizationKey: Mission_Prasad_Shop_3
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M132
+    GroupName: 
+    Name: Complete VIP Darshan_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0429
+    GroupName: 
+    Name: Visit Shiv Temple_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Shiva_Temple
+    facilityType: TEMPLE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0207
+    GroupName: 
+    Name: Upgrade Capacity of Diya Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 820985
+    titleLocalizationKey: Mission_Diya_4
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M109
+    GroupName: 
+    Name: Add Sevaks in Diya Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 823186
+    titleLocalizationKey: Mission_Diya_2
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0143
+    GroupName: 
+    Name: Add Books in Book Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 4
+    isMissionSpecial: 0
+    rewardAmount: 825371
+    titleLocalizationKey: Add_Book_2
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M126
+    GroupName: 
+    Name: Upgrade Capacity of Cloth Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 827540
+    titleLocalizationKey: Mission_Cloth_3
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M045
+    GroupName: 
+    Name: Serve Devotees_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 3000
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Devotee
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M0208
+    GroupName: 
+    Name: Upgrade the Shoe Locker_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 36
+    isMissionSpecial: 0
+    rewardAmount: 831830
+    titleLocalizationKey: Mission_Shoe_4
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0212
+    GroupName: 
+    Name: Upgrade Wash Area_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 833951
+    titleLocalizationKey: Mission_Wash_2
+    facilityType: WASHAREA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0210
+    GroupName: 
+    Name: Upgrade the Flower Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 30
+    isMissionSpecial: 0
+    rewardAmount: 836057
+    titleLocalizationKey: Mission_Flower_15
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0416
+    GroupName: 
+    Name: Perform Bhajan_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M125
+    GroupName: 
+    Name: Add Sevaks in Cloth Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 838147
+    titleLocalizationKey: Mission_Cloth_11
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0474
+    GroupName: 
+    Name: Upgrade Donation Box_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 24
+    isMissionSpecial: 0
+    rewardAmount: 840223
+    titleLocalizationKey: Mission_DontaionBox_2
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 9
+  - Id: M0211
+    GroupName: 
+    Name: Upgrade Capacity of Shoe Locker_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 10103
+    titleLocalizationKey: Mission_Shoe_12
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0149
+    GroupName: 
+    Name: Add Diya in Diya Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 4
+    isMissionSpecial: 0
+    rewardAmount: 1012
+    titleLocalizationKey: Add_Diya_3
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0209
+    GroupName: 
+    Name: Upgrade the Bhojnalaya_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 18
+    isMissionSpecial: 0
+    rewardAmount: 10153
+    titleLocalizationKey: Mission_Bhojnalya_2
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M115
+    GroupName: 
+    Name: Upgrade Capacity of Book Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 10177
+    titleLocalizationKey: Mission_Book_4
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0153
+    GroupName: 
+    Name: Add Prasad in Prasad Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 10202
+    titleLocalizationKey: Add_Prasad_Shop_2
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M052
+    GroupName: 
+    Name: Serve Devotees_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 3500
+    isMissionSpecial: 0
+    rewardAmount: 1000
+    titleLocalizationKey: Mission_Devotee
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M0213
+    GroupName: 
+    Name: Add Food in Bhojnalaya_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1000
+    isMissionSpecial: 0
+    rewardAmount: 10250
+    titleLocalizationKey: Add_FoodItems
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0214
+    GroupName: 
+    Name: Add Sevaks in Cloth Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 10273
+    titleLocalizationKey: Mission_Cloth_11
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0215
+    GroupName: 
+    Name: Upgrade the Souvenir Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 18
+    isMissionSpecial: 0
+    rewardAmount: 10297
+    titleLocalizationKey: Mission_Souvenir_1
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0171
+    GroupName: 
+    Name: Upgrade the Diya Shop_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 12
+    isMissionSpecial: 0
+    rewardAmount: 10320
+    titleLocalizationKey: Mission_Diya_5
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M127
+    GroupName: 
+    Name: Add Sevaks in Diya Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 10344
+    titleLocalizationKey: Mission_Diya_2
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0281
+    GroupName: 
+    Name: Perform Aarti_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0216
+    GroupName: 
+    Name: Upgrade the Shoe Locker_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 42
+    isMissionSpecial: 0
+    rewardAmount: 10390
+    titleLocalizationKey: Mission_Shoe_4
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0147
+    GroupName: 
+    Name: Add Flowers in Flower Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 10413
+    titleLocalizationKey: Add_Flowers_A
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0217
+    GroupName: 
+    Name: Upgrade Capacity of Bhojnalaya_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 25
+    isMissionSpecial: 0
+    rewardAmount: 10435
+    titleLocalizationKey: Mission_Bhojnalya_3
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0316
+    GroupName: 
+    Name: Complete VIP Darshan_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 10000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0218
+    GroupName: 
+    Name: Upgrade the Prasad Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 18
+    isMissionSpecial: 0
+    rewardAmount: 10458
+    titleLocalizationKey: Mission_Prasad_Shop_9
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0219
+    GroupName: 
+    Name: Upgrade the Cloth Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 24
+    isMissionSpecial: 0
+    rewardAmount: 10503
+    titleLocalizationKey: Mission_Cloth_7
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0178
+    GroupName: 
+    Name: Upgrade Capacity of Souvenir Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 10525
+    titleLocalizationKey: Mission_Souvenir_2
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0228
+    GroupName: 
+    Name: Perform Bhajan_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0220
+    GroupName: 
+    Name: Upgrade the Flower Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 36
+    isMissionSpecial: 0
+    rewardAmount: 10547
+    titleLocalizationKey: Mission_Flower_15
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0475
+    GroupName: 
+    Name: Upgrade Capacity of Donation Box_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 12
+    isMissionSpecial: 0
+    rewardAmount: 10569
+    titleLocalizationKey: Mission_DontaionBox_3
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 10
+  - Id: M0221
+    GroupName: 
+    Name: Add Flowers in Flower Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 12157
+    titleLocalizationKey: Add_Flowers_A
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0222
+    GroupName: 
+    Name: Upgrade Wash Area_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 36
+    isMissionSpecial: 0
+    rewardAmount: 12182
+    titleLocalizationKey: Mission_Wash_2
+    facilityType: WASHAREA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0223
+    GroupName: 
+    Name: Upgrade the Prasad Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 24
+    isMissionSpecial: 0
+    rewardAmount: 122073
+    titleLocalizationKey: Mission_Prasad_Shop_9
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0224
+    GroupName: 
+    Name: Add Sevaks in Cloth Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 12232
+    titleLocalizationKey: Mission_Cloth_11
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M056
+    GroupName: 
+    Name: Serve Devotees_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 4000
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Devotee
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M0150
+    GroupName: 
+    Name: Add Diya in Diya Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 12281
+    titleLocalizationKey: Add_Diya_3
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0225
+    GroupName: 
+    Name: Upgrade the Book Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 18
+    isMissionSpecial: 0
+    rewardAmount: 123059
+    titleLocalizationKey: Mission_Book_6
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0226
+    GroupName: 
+    Name: Add Sevaks in Prasad Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 123302
+    titleLocalizationKey: Mission_Prasad_Shop_7
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0227
+    GroupName: 
+    Name: Upgrade the Shoe Locker_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 48
+    isMissionSpecial: 0
+    rewardAmount: 12354
+    titleLocalizationKey: Mission_Shoe_4
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0299
+    GroupName: 
+    Name: Perform Aarti_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0229
+    GroupName: 
+    Name: Upgrade Capacity of Shoe Locker_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 1240231
+    titleLocalizationKey: Mission_Shoe_12
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0230
+    GroupName: 
+    Name: Add Food in Bhojnalaya_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1500
+    isMissionSpecial: 0
+    rewardAmount: 1242604
+    titleLocalizationKey: Add_FoodItems
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M114
+    GroupName: 
+    Name: Add Sevaks in Book Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 1244963
+    titleLocalizationKey: Mission_Book_3
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0231
+    GroupName: 
+    Name: Upgrade the Diya Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 18
+    isMissionSpecial: 0
+    rewardAmount: 1247309
+    titleLocalizationKey: Mission_Diya_5
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0337
+    GroupName: 
+    Name: Complete VIP Darshan_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0232
+    GroupName: 
+    Name: Add Sevaks in Diya Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 1251960
+    titleLocalizationKey: Mission_Diya_2
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0144
+    GroupName: 
+    Name: Add Books in Book Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6
+    isMissionSpecial: 0
+    rewardAmount: 1254266
+    titleLocalizationKey: Add_Book_2
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0233
+    GroupName: 
+    Name: Upgrade the Bhojnalaya_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 24
+    isMissionSpecial: 0
+    rewardAmount: 1256560
+    titleLocalizationKey: Mission_Bhojnalya_2
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0267
+    GroupName: 
+    Name: Perform Bhajan_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0238
+    GroupName: 
+    Name: Upgrade the Flower Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 42
+    isMissionSpecial: 0
+    rewardAmount: 1258840
+    titleLocalizationKey: Mission_Flower_15
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0235
+    GroupName: 
+    Name: Add Sevaks in Shoe Locker_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 1261108
+    titleLocalizationKey: Mission_Shoe_9
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0476
+    GroupName: 
+    Name: Upgrade Donation Box_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 30
+    isMissionSpecial: 0
+    rewardAmount: 1263364
+    titleLocalizationKey: Mission_DontaionBox_2
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 9
+  - Id: M0236
+    GroupName: 
+    Name: Upgrade Capacity of Shoe Locker_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 1615260
+    titleLocalizationKey: Mission_Shoe_12
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0237
+    GroupName: 
+    Name: Upgrade Wash Area_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 40
+    isMissionSpecial: 0
+    rewardAmount: 1618128
+    titleLocalizationKey: Mission_Wash_2
+    facilityType: WASHAREA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0234
+    GroupName: 
+    Name: Upgrade the Shoe Locker_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 54
+    isMissionSpecial: 0
+    rewardAmount: 1620980
+    titleLocalizationKey: Mission_Shoe_4
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0239
+    GroupName: 
+    Name: Add Sevaks in Cloth Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 1623817
+    titleLocalizationKey: Mission_Cloth_11
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0240
+    GroupName: 
+    Name: Add Diya in Diya Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 1626639
+    titleLocalizationKey: Add_Diya_3
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0241
+    GroupName: 
+    Name: Earn Punya_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 10000000
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Punya
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M0242
+    GroupName: 
+    Name: Upgrade the Souvenir Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 24
+    isMissionSpecial: 0
+    rewardAmount: 1632238
+    titleLocalizationKey: Mission_Souvenir_1
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0243
+    GroupName: 
+    Name: Add Sevaks in Book Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 1635015
+    titleLocalizationKey: Mission_Book_3
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M121
+    GroupName: 
+    Name: Upgrade Capacity of Diya Shop_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 1637778
+    titleLocalizationKey: Mission_Diya_4
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0244
+    GroupName: 
+    Name: Add Sevaks in Prasad Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 1640527
+    titleLocalizationKey: Mission_Prasad_Shop_7
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0323
+    GroupName: 
+    Name: Perform Aarti_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0245
+    GroupName: 
+    Name: Upgrade Capacity of Flower Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 1643261
+    titleLocalizationKey: Mission_Flower_12
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0246
+    GroupName: 
+    Name: Add Sevaks in Flower Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 1645981
+    titleLocalizationKey: Mission_Flower_9
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0459
+    GroupName: 
+    Name: Build Murgan Stage_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 619348
+    titleLocalizationKey: Mission_Murgan_4
+    facilityType: KARTHIKEYA
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M0248
+    GroupName: 
+    Name: Upgrade Capacity of Prasad Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 1651380
+    titleLocalizationKey: Mission_Prasad_Shop_3
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0364
+    GroupName: 
+    Name: Complete VIP Darshan_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0249
+    GroupName: 
+    Name: Upgrade Capacity of Book Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 1654059
+    titleLocalizationKey: Mission_Book_4
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0250
+    GroupName: 
+    Name: Upgrade the Diya Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 24
+    isMissionSpecial: 0
+    rewardAmount: 1656724
+    titleLocalizationKey: Mission_Diya_5
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0251
+    GroupName: 
+    Name: Add Food in Bhojnalaya_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 2000
+    isMissionSpecial: 0
+    rewardAmount: 1662014
+    titleLocalizationKey: Add_FoodItems
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0287
+    GroupName: 
+    Name: Perform Bhajan_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0252
+    GroupName: 
+    Name: Upgrade the Prasad Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 30
+    isMissionSpecial: 0
+    rewardAmount: 1664640
+    titleLocalizationKey: Mission_Prasad_Shop_9
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0253
+    GroupName: 
+    Name: Add Books in Book Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 1667253
+    titleLocalizationKey: Add_Book_2
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0477
+    GroupName: 
+    Name: Upgrade Capacity of Donation Box_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 15
+    isMissionSpecial: 0
+    rewardAmount: 1669853
+    titleLocalizationKey: Mission_DontaionBox_3
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 10
+  - Id: M0254
+    GroupName: 
+    Name: Add Sevaks in Shoe Locker_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 1997860
+    titleLocalizationKey: Mission_Shoe_9
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0255
+    GroupName: 
+    Name: Upgrade Capacity of Flower Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 2000955
+    titleLocalizationKey: Mission_Flower_12
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0256
+    GroupName: 
+    Name: Add Flowers in Flower Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 2004036
+    titleLocalizationKey: Add_Flowers_A
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0257
+    GroupName: 
+    Name: Upgrade Capacity of Shoe Locker_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 2007101
+    titleLocalizationKey: Mission_Shoe_12
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M063
+    GroupName: 
+    Name: Serve Devotees_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5000
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Devotee
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M0258
+    GroupName: 
+    Name: Add Sevaks in Flower Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 2013189
+    titleLocalizationKey: Mission_Flower_9
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0426
+    GroupName: 
+    Name: Visit Ganesh Temple_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Ganesha_Temple
+    facilityType: GANESHTEMPLE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0259
+    GroupName: 
+    Name: Upgrade Capacity of Bhojnalaya_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 30
+    isMissionSpecial: 0
+    rewardAmount: 2016210
+    titleLocalizationKey: Mission_Bhojnalya_3
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0260
+    GroupName: 
+    Name: Add Sevaks in Prasad Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 2019218
+    titleLocalizationKey: Mission_Prasad_Shop_7
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0261
+    GroupName: 
+    Name: Upgrade Capacity of Prasad Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 2022211
+    titleLocalizationKey: Mission_Prasad_Shop_3
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M054
+    GroupName: 
+    Name: Earn Punya_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 12000000
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Punya
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M0262
+    GroupName: 
+    Name: Add Food in Bhojnalaya_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 2500
+    isMissionSpecial: 0
+    rewardAmount: 2028156
+    titleLocalizationKey: Add_FoodItems
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0417
+    GroupName: 
+    Name: Upgrade Capacity of Souvenir Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 2031108
+    titleLocalizationKey: Mission_Souvenir_2
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0263
+    GroupName: 
+    Name: Upgrade the Book Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 24
+    isMissionSpecial: 0
+    rewardAmount: 2034046
+    titleLocalizationKey: Mission_Book_6
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0342
+    GroupName: 
+    Name: Perform Aarti_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0264
+    GroupName: 
+    Name: Add Sevaks in Souvenir Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 2036971
+    titleLocalizationKey: Mission_Souvenir_3
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0265
+    GroupName: 
+    Name: Upgrade Capacity of Diya Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 2039883
+    titleLocalizationKey: Mission_Diya_4
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0408
+    GroupName: 
+    Name: Complete VIP Darshan_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0266
+    GroupName: 
+    Name: Add Diya in Diya Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 2042781
+    titleLocalizationKey: Add_Diya_3
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0268
+    GroupName: 
+    Name: Upgrade the Diya Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 30
+    isMissionSpecial: 0
+    rewardAmount: 2048538
+    titleLocalizationKey: Mission_Diya_5
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0269
+    GroupName: 
+    Name: Add Sevaks in Book Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 2051397
+    titleLocalizationKey: Mission_Book_3
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0402
+    GroupName: 
+    Name: Perform Bhajan_11
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0270
+    GroupName: 
+    Name: Upgrade the Shoe Locker_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 60
+    isMissionSpecial: 0
+    rewardAmount: 2054244
+    titleLocalizationKey: Mission_Shoe_4
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0478
+    GroupName: 
+    Name: Upgrade Donation Box_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 36
+    isMissionSpecial: 0
+    rewardAmount: 2057078
+    titleLocalizationKey: Mission_DontaionBox_2
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 9
+  - Id: M0271
+    GroupName: 
+    Name: Add Sevaks in Shoe Locker_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 2357964
+    titleLocalizationKey: Mission_Shoe_9
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0272
+    GroupName: 
+    Name: Add Sevaks in Flower Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 2361198
+    titleLocalizationKey: Mission_Flower_9
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0273
+    GroupName: 
+    Name: Upgrade Capacity of Flower Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 2364418
+    titleLocalizationKey: Mission_Flower_12
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0274
+    GroupName: 
+    Name: Upgrade Capacity of Cloth Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 2367624
+    titleLocalizationKey: Mission_Cloth_3
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M067
+    GroupName: 
+    Name: Serve Devotees_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5500
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Devotee
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M0275
+    GroupName: 
+    Name: Add Food in Bhojnalaya_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 3000
+    isMissionSpecial: 0
+    rewardAmount: 2373994
+    titleLocalizationKey: Add_FoodItems
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0276
+    GroupName: 
+    Name: Upgrade the Prasad Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 36
+    isMissionSpecial: 0
+    rewardAmount: 2377158
+    titleLocalizationKey: Mission_Prasad_Shop_9
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0277
+    GroupName: 
+    Name: Upgrade the Diya Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 36
+    isMissionSpecial: 0
+    rewardAmount: 2380309
+    titleLocalizationKey: Mission_Diya_5
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0278
+    GroupName: 
+    Name: Add Books in Book Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 2383446
+    titleLocalizationKey: Add_Book_2
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0279
+    GroupName: 
+    Name: Upgrade the Book Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 30
+    isMissionSpecial: 0
+    rewardAmount: 2386571
+    titleLocalizationKey: Mission_Book_6
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0430
+    GroupName: 
+    Name: Visit Shiv Temple_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Shiva_Temple
+    facilityType: TEMPLE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0280
+    GroupName: 
+    Name: Upgrade Capacity of Diya Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 2389682
+    titleLocalizationKey: Mission_Diya_4
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0360
+    GroupName: 
+    Name: Perform Aarti_11
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0282
+    GroupName: 
+    Name: Upgrade the Bhojnalaya_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 30
+    isMissionSpecial: 0
+    rewardAmount: 2395864
+    titleLocalizationKey: Mission_Bhojnalya_2
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0283
+    GroupName: 
+    Name: Add Clothes in Cloth Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 2398936
+    titleLocalizationKey: Add_Cloth_2
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0284
+    GroupName: 
+    Name: Add Sevaks in Cloth Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 2401996
+    titleLocalizationKey: Mission_Cloth_11
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0448
+    GroupName: 
+    Name: Complete VIP Darshan_11
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0285
+    GroupName: 
+    Name: Upgrade the Flower Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 48
+    isMissionSpecial: 0
+    rewardAmount: 2405042
+    titleLocalizationKey: Mission_Flower_15
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0286
+    GroupName: 
+    Name: Upgrade the Cloth Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 30
+    isMissionSpecial: 0
+    rewardAmount: 2408076
+    titleLocalizationKey: Mission_Cloth_7
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0442
+    GroupName: 
+    Name: Perform Bhajan_12
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 100000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0288
+    GroupName: 
+    Name: Upgrade Capacity of Bhojnalaya_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 35
+    isMissionSpecial: 0
+    rewardAmount: 2414107
+    titleLocalizationKey: Mission_Bhojnalya_3
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0290
+    GroupName: 
+    Name: Add Sevaks in Diya Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 2417104
+    titleLocalizationKey: Mission_Diya_2
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0479
+    GroupName: 
+    Name: Upgrade Capacity of Donation Box_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 18
+    isMissionSpecial: 0
+    rewardAmount: 2420089
+    titleLocalizationKey: Mission_DontaionBox_3
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 10
+  - Id: M0289
+    GroupName: 
+    Name: Upgrade the Bhojnalaya_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 36
+    isMissionSpecial: 0
+    rewardAmount: 3075530
+    titleLocalizationKey: Mission_Bhojnalya_2
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0291
+    GroupName: 
+    Name: Upgrade Capacity of Cloth Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 3079307
+    titleLocalizationKey: Mission_Cloth_3
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0292
+    GroupName: 
+    Name: Upgrade the Cloth Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 36
+    isMissionSpecial: 0
+    rewardAmount: 3083071
+    titleLocalizationKey: Mission_Cloth_7
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0293
+    GroupName: 
+    Name: Add Clothes in Cloth Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 3086818
+    titleLocalizationKey: Add_Cloth_2
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M062
+    GroupName: 
+    Name: Earn Punya_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 15000000
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Punya
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M0294
+    GroupName: 
+    Name: Upgrade Capacity of Bhojnalaya_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 40
+    isMissionSpecial: 0
+    rewardAmount: 3094270
+    titleLocalizationKey: Mission_Bhojnalya_3
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0295
+    GroupName: 
+    Name: Add Sevaks in Prasad Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 3097973
+    titleLocalizationKey: Mission_Prasad_Shop_7
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0296
+    GroupName: 
+    Name: Upgrade the Souvenir Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 30
+    isMissionSpecial: 0
+    rewardAmount: 3101662
+    titleLocalizationKey: Mission_Souvenir_1
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0297
+    GroupName: 
+    Name: Add Sevaks in Book Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 3105337
+    titleLocalizationKey: Mission_Book_3
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0396
+    GroupName: 
+    Name: Perform Aarti_12
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0298
+    GroupName: 
+    Name: Upgrade Capacity of Diya Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 3108997
+    titleLocalizationKey: Mission_Diya_4
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0300
+    GroupName: 
+    Name: Add Diya in Diya Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 3116275
+    titleLocalizationKey: Add_Diya_3
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0301
+    GroupName: 
+    Name: Add Sevaks in Souvenir Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 3119893
+    titleLocalizationKey: Mission_Souvenir_3
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0302
+    GroupName: 
+    Name: Upgrade Capacity of Souvenir Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 3123498
+    titleLocalizationKey: Mission_Souvenir_2
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0449
+    GroupName: 
+    Name: Complete VIP Darshan_12
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0303
+    GroupName: 
+    Name: Add Prasad in Prasad Shop_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 8
+    isMissionSpecial: 0
+    rewardAmount: 3127088
+    titleLocalizationKey: Add_Prasad_Shop_2
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0304
+    GroupName: 
+    Name: Upgrade the Book Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 36
+    isMissionSpecial: 0
+    rewardAmount: 3130665
+    titleLocalizationKey: Mission_Book_6
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0322
+    GroupName: 
+    Name: Add Sevaks in Flower Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 3134229
+    titleLocalizationKey: Mission_Flower_9
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0443
+    GroupName: 
+    Name: Perform Bhajan_13
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0460
+    GroupName: 
+    Name: Build Murgan Stage_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 840223
+    titleLocalizationKey: Mission_Murgan_5
+    facilityType: KARTHIKEYA
+    facilityInstance: 0
+    missionButtonType: 0
+  - Id: M0306
+    GroupName: 
+    Name: Upgrade the Diya Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 42
+    isMissionSpecial: 0
+    rewardAmount: 3141315
+    titleLocalizationKey: Mission_Diya_5
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0307
+    GroupName: 
+    Name: Upgrade Capacity of Book Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 3144839
+    titleLocalizationKey: Mission_Book_4
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0480
+    GroupName: 
+    Name: Upgrade Donation Box_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 42
+    isMissionSpecial: 0
+    rewardAmount: 3148349
+    titleLocalizationKey: Mission_DontaionBox_2
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 9
+  - Id: M0308
+    GroupName: 
+    Name: Upgrade the Cloth Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 42
+    isMissionSpecial: 0
+    rewardAmount: 3741890
+    titleLocalizationKey: Mission_Cloth_7
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0309
+    GroupName: 
+    Name: Add Diya in Diya Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 3746047
+    titleLocalizationKey: Add_Diya_3
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0310
+    GroupName: 
+    Name: Upgrade Capacity of Book Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 3750188
+    titleLocalizationKey: Mission_Book_4
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0311
+    GroupName: 
+    Name: Add Sevaks in Book Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 3754314
+    titleLocalizationKey: Mission_Book_3
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0312
+    GroupName: 
+    Name: Serve Devotees_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 6000
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Devotee
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M0313
+    GroupName: 
+    Name: Add Books in Book Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 3758426
+    titleLocalizationKey: Add_Book_2
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0314
+    GroupName: 
+    Name: Upgrade the Souvenir Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 36
+    isMissionSpecial: 0
+    rewardAmount: 3762521
+    titleLocalizationKey: Mission_Souvenir_1
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0315
+    GroupName: 
+    Name: Add Prasad in Prasad Shop_5
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 11
+    isMissionSpecial: 0
+    rewardAmount: 3766603
+    titleLocalizationKey: Add_Prasad_Shop_2
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0439
+    GroupName: 
+    Name: Perform Aarti_13
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0317
+    GroupName: 
+    Name: Upgrade the Prasad Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 42
+    isMissionSpecial: 0
+    rewardAmount: 3774721
+    titleLocalizationKey: Mission_Prasad_Shop_9
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0318
+    GroupName: 
+    Name: Add Food in Bhojnalaya_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 4000
+    isMissionSpecial: 0
+    rewardAmount: 3778758
+    titleLocalizationKey: Add_FoodItems
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0319
+    GroupName: 
+    Name: Upgrade Capacity of Prasad Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 3782781
+    titleLocalizationKey: Mission_Prasad_Shop_3
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0320
+    GroupName: 
+    Name: Upgrade the Bhojnalaya_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 42
+    isMissionSpecial: 0
+    rewardAmount: 3786789
+    titleLocalizationKey: Mission_Bhojnalya_2
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0321
+    GroupName: 
+    Name: Add Clothes in Cloth Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 3790784
+    titleLocalizationKey: Add_Cloth_2
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0305
+    GroupName: 
+    Name: Add Sevaks in Prasad Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 3794764
+    titleLocalizationKey: Mission_Prasad_Shop_7
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0444
+    GroupName: 
+    Name: Perform Bhajan_14
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0324
+    GroupName: 
+    Name: Upgrade Capacity of Souvenir Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 3802682
+    titleLocalizationKey: Mission_Souvenir_2
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0325
+    GroupName: 
+    Name: Upgrade Capacity of Cloth Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 3806621
+    titleLocalizationKey: Mission_Cloth_3
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0450
+    GroupName: 
+    Name: Complete VIP Darshan_13
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0326
+    GroupName: 
+    Name: Add Sevaks in Souvenir Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 3810545
+    titleLocalizationKey: Mission_Souvenir_3
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0327
+    GroupName: 
+    Name: Add Sevaks in Diya Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 3814456
+    titleLocalizationKey: Mission_Diya_2
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0481
+    GroupName: 
+    Name: Upgrade Capacity of Donation Box_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 21
+    isMissionSpecial: 0
+    rewardAmount: 3818354
+    titleLocalizationKey: Mission_DontaionBox_3
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 10
+  - Id: M0328
+    GroupName: 
+    Name: Upgrade the Cloth Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 48
+    isMissionSpecial: 0
+    rewardAmount: 4349443
+    titleLocalizationKey: Mission_Cloth_7
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0329
+    GroupName: 
+    Name: Upgrade Capacity of Book Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 4353848
+    titleLocalizationKey: Mission_Book_4
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0330
+    GroupName: 
+    Name: Upgrade the Bhojnalaya_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 48
+    isMissionSpecial: 0
+    rewardAmount: 4358238
+    titleLocalizationKey: Mission_Bhojnalya_2
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0331
+    GroupName: 
+    Name: Upgrade Capacity of Prasad Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 4362613
+    titleLocalizationKey: Mission_Prasad_Shop_3
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0181
+    GroupName: 
+    Name: Renovate Ganesh Temple_3
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Ganesh_Temple
+    facilityType: GANESHTEMPLE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0332
+    GroupName: 
+    Name: Upgrade Capacity of Souvenir Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 4371318
+    titleLocalizationKey: Mission_Souvenir_2
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0333
+    GroupName: 
+    Name: Upgrade the Book Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 42
+    isMissionSpecial: 0
+    rewardAmount: 4375648
+    titleLocalizationKey: Mission_Book_6
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0334
+    GroupName: 
+    Name: Add Diya in Diya Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 4379965
+    titleLocalizationKey: Add_Diya_3
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0335
+    GroupName: 
+    Name: Add Sevaks in Diya Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 4384266
+    titleLocalizationKey: Mission_Diya_2
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0336
+    GroupName: 
+    Name: Add Sevaks in Flower Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 4388553
+    titleLocalizationKey: Mission_Flower_9
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0440
+    GroupName: 
+    Name: Perform Aarti_14
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0338
+    GroupName: 
+    Name: Upgrade Capacity of Cloth Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 4397085
+    titleLocalizationKey: Mission_Cloth_3
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0432
+    GroupName: 
+    Name: Visit Murgan Temple_1
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Visit_Murugan_Temple
+    facilityType: KARTHIKEYA
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0339
+    GroupName: 
+    Name: Upgrade Capacity of Bhojnalaya_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 46
+    isMissionSpecial: 0
+    rewardAmount: 4401330
+    titleLocalizationKey: Mission_Bhojnalya_3
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0340
+    GroupName: 
+    Name: Upgrade the Prasad Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 48
+    isMissionSpecial: 0
+    rewardAmount: 4405561
+    titleLocalizationKey: Mission_Prasad_Shop_9
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0341
+    GroupName: 
+    Name: Add Sevaks in Souvenir Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 4409778
+    titleLocalizationKey: Mission_Souvenir_3
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0451
+    GroupName: 
+    Name: Complete VIP Darshan_14
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0343
+    GroupName: 
+    Name: Upgrade the Diya Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 48
+    isMissionSpecial: 0
+    rewardAmount: 4418171
+    titleLocalizationKey: Mission_Diya_5
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0344
+    GroupName: 
+    Name: Upgrade Capacity of Diya Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 23
+    isMissionSpecial: 0
+    rewardAmount: 4422347
+    titleLocalizationKey: Mission_Diya_4
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0345
+    GroupName: 
+    Name: Upgrade the Souvenir Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 42
+    isMissionSpecial: 0
+    rewardAmount: 4426510
+    titleLocalizationKey: Mission_Souvenir_1
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0445
+    GroupName: 
+    Name: Perform Bhajan_15
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0346
+    GroupName: 
+    Name: Add Sevaks in Book Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 4430659
+    titleLocalizationKey: Mission_Book_3
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0482
+    GroupName: 
+    Name: Upgrade Donation Box_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 48
+    isMissionSpecial: 0
+    rewardAmount: 4434795
+    titleLocalizationKey: Mission_DontaionBox_2
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 9
+  - Id: M0347
+    GroupName: 
+    Name: Upgrade Capacity of Book Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 5590529
+    titleLocalizationKey: Mission_Book_4
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0348
+    GroupName: 
+    Name: Upgrade Capacity of Cloth Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 5600907
+    titleLocalizationKey: Mission_Cloth_3
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0349
+    GroupName: 
+    Name: Add Sevaks in Souvenir Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 5606072
+    titleLocalizationKey: Mission_Souvenir_3
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0350
+    GroupName: 
+    Name: Upgrade the Flower Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 54
+    isMissionSpecial: 0
+    rewardAmount: 5611219
+    titleLocalizationKey: Mission_Flower_15
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0351
+    GroupName: 
+    Name: Upgrade Capacity of Bhojnalaya_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 50
+    isMissionSpecial: 0
+    rewardAmount: 5616351
+    titleLocalizationKey: Mission_Bhojnalya_3
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0352
+    GroupName: 
+    Name: Upgrade the Souvenir Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 48
+    isMissionSpecial: 0
+    rewardAmount: 5621466
+    titleLocalizationKey: Mission_Souvenir_1
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M065
+    GroupName: 
+    Name: Earn Punya_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17500000
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Punya
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M0353
+    GroupName: 
+    Name: Upgrade the Bhojnalaya_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 54
+    isMissionSpecial: 0
+    rewardAmount: 5631650
+    titleLocalizationKey: Mission_Bhojnalya_2
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0354
+    GroupName: 
+    Name: Upgrade Capacity of Souvenir Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 5636717
+    titleLocalizationKey: Mission_Souvenir_2
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0355
+    GroupName: 
+    Name: Add Sevaks in Diya Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 5641770
+    titleLocalizationKey: Mission_Diya_2
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0356
+    GroupName: 
+    Name: Add Flowers in Flower Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 5646806
+    titleLocalizationKey: Add_Flowers_A
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0357
+    GroupName: 
+    Name: Upgrade the Book Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 48
+    isMissionSpecial: 0
+    rewardAmount: 5651827
+    titleLocalizationKey: Mission_Book_6
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0358
+    GroupName: 
+    Name: Add Sevaks in Cloth Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 5656833
+    titleLocalizationKey: Mission_Cloth_11
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0359
+    GroupName: 
+    Name: Upgrade Capacity of Diya Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 5661823
+    titleLocalizationKey: Mission_Diya_4
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0441
+    GroupName: 
+    Name: Perform Aarti_15
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0361
+    GroupName: 
+    Name: Upgrade Capacity of Prasad Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 26
+    isMissionSpecial: 0
+    rewardAmount: 5671759
+    titleLocalizationKey: Mission_Prasad_Shop_3
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0362
+    GroupName: 
+    Name: Add Clothes in Cloth Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 5676703
+    titleLocalizationKey: Add_Cloth_2
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0363
+    GroupName: 
+    Name: Add Sevaks in Book Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 5681633
+    titleLocalizationKey: Mission_Book_3
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0452
+    GroupName: 
+    Name: Complete VIP Darshan_15
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0365
+    GroupName: 
+    Name: Add Books in Book Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 5691449
+    titleLocalizationKey: Add_Book_2
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0366
+    GroupName: 
+    Name: Add Prasad in Prasad Shop_6
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 14
+    isMissionSpecial: 0
+    rewardAmount: 5696335
+    titleLocalizationKey: Add_Prasad_Shop_2
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0427
+    GroupName: 
+    Name: Visit Ganesh Temple_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Ganesha_Temple
+    facilityType: GANESHTEMPLE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0367
+    GroupName: 
+    Name: Add Sevaks in Shoe Locker_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 5701207
+    titleLocalizationKey: Mission_Shoe_9
+    facilityType: SHOELOCKER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0446
+    GroupName: 
+    Name: Perform Bhajan_16
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0368
+    GroupName: 
+    Name: Upgrade the Prasad Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 54
+    isMissionSpecial: 0
+    rewardAmount: 5701207
+    titleLocalizationKey: Mission_Prasad_Shop_9
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0483
+    GroupName: 
+    Name: Upgrade Capacity of Donation Box_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 24
+    isMissionSpecial: 0
+    rewardAmount: 5706063
+    titleLocalizationKey: Mission_DontaionBox_3
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 10
+  - Id: M0369
+    GroupName: 
+    Name: Upgrade Capacity of Book Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 6048976
+    titleLocalizationKey: Mission_Book_4
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0370
+    GroupName: 
+    Name: Add Sevaks in Cloth Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 6054110
+    titleLocalizationKey: Mission_Cloth_11
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0371
+    GroupName: 
+    Name: Upgrade the Book Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 54
+    isMissionSpecial: 0
+    rewardAmount: 6059228
+    titleLocalizationKey: Mission_Book_6
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0372
+    GroupName: 
+    Name: Upgrade Capacity of Cloth Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 6064331
+    titleLocalizationKey: Mission_Cloth_3
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0373
+    GroupName: 
+    Name: Earn Punya_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20000000
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Punya
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M0374
+    GroupName: 
+    Name: Upgrade the Souvenir Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 54
+    isMissionSpecial: 0
+    rewardAmount: 6074493
+    titleLocalizationKey: Mission_Souvenir_1
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0375
+    GroupName: 
+    Name: Upgrade the Cloth Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 54
+    isMissionSpecial: 0
+    rewardAmount: 6079552
+    titleLocalizationKey: Mission_Cloth_7
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0376
+    GroupName: 
+    Name: Add Flowers in Flower Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 6084596
+    titleLocalizationKey: Add_Flowers_A
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0466
+    GroupName: 
+    Name: Perform Aarti_16
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0377
+    GroupName: 
+    Name: Add Sevaks in Flower Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 6089625
+    titleLocalizationKey: Mission_Flower_9
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0378
+    GroupName: 
+    Name: Add Clothes in Cloth Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 6094641
+    titleLocalizationKey: Add_Cloth_2
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0379
+    GroupName: 
+    Name: Serve Devotees_11
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 7500
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Devotee
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 8
+  - Id: M0380
+    GroupName: 
+    Name: Add Sevaks in Diya Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 6104627
+    titleLocalizationKey: Mission_Diya_2
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0381
+    GroupName: 
+    Name: Upgrade Capacity of Prasad Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 6109599
+    titleLocalizationKey: Mission_Prasad_Shop_3
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0382
+    GroupName: 
+    Name: Add Food in Bhojnalaya_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 5000
+    isMissionSpecial: 0
+    rewardAmount: 6114557
+    titleLocalizationKey: Add_FoodItems
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0447
+    GroupName: 
+    Name: Perform Bhajan_17
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0383
+    GroupName: 
+    Name: Add Prasad in Prasad Shop_7
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 17
+    isMissionSpecial: 0
+    rewardAmount: 6119501
+    titleLocalizationKey: Add_Prasad_Shop_2
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0182
+    GroupName: 
+    Name: Renovate Ganesh Temple_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Ganesh_Temple
+    facilityType: GANESHTEMPLE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0384
+    GroupName: 
+    Name: Upgrade Capacity of Flower Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 6129346
+    titleLocalizationKey: Mission_Flower_12
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0385
+    GroupName: 
+    Name: Upgrade Capacity of Souvenir Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 6134248
+    titleLocalizationKey: Mission_Souvenir_2
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0484
+    GroupName: 
+    Name: Upgrade Capacity of Donation Box_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 27
+    isMissionSpecial: 0
+    rewardAmount: 6139136
+    titleLocalizationKey: Mission_DontaionBox_3
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 10
+  - Id: M0453
+    GroupName: 
+    Name: Complete VIP Darshan_16
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0386
+    GroupName: 
+    Name: Upgrade the Diya Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 54
+    isMissionSpecial: 0
+    rewardAmount: 6139136
+    titleLocalizationKey: Mission_Diya_5
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0433
+    GroupName: 
+    Name: Visit Murgan Temple_2
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Visit_Murugan_Temple
+    facilityType: KARTHIKEYA
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0387
+    GroupName: 
+    Name: Add Sevaks in Souvenir Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 6144011
+    titleLocalizationKey: Mission_Souvenir_3
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0388
+    GroupName: 
+    Name: Upgrade the Bhojnalaya_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 60
+    isMissionSpecial: 0
+    rewardAmount: 6148871
+    titleLocalizationKey: Mission_Bhojnalya_2
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0389
+    GroupName: 
+    Name: Upgrade Capacity of Diya Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 6153719
+    titleLocalizationKey: Mission_Diya_4
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0390
+    GroupName: 
+    Name: Upgrade Capacity of Bhojnalaya_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 56
+    isMissionSpecial: 0
+    rewardAmount: 6158553
+    titleLocalizationKey: Mission_Bhojnalya_3
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0391
+    GroupName: 
+    Name: Add Sevaks in Prasad Shop_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 29
+    isMissionSpecial: 0
+    rewardAmount: 6163373
+    titleLocalizationKey: Mission_Prasad_Shop_7
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0485
+    GroupName: 
+    Name: Upgrade Donation Box_9
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 54
+    isMissionSpecial: 0
+    rewardAmount: 6172974
+    titleLocalizationKey: Mission_DontaionBox_2
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 9
+  - Id: M0392
+    GroupName: 
+    Name: Upgrade Capacity of Cloth Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 6433930
+    titleLocalizationKey: Mission_Cloth_3
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0393
+    GroupName: 
+    Name: Add Prasad in Prasad Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 6438931
+    titleLocalizationKey: Add_Prasad_Shop_2
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0394
+    GroupName: 
+    Name: Upgrade the Souvenir Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 60
+    isMissionSpecial: 0
+    rewardAmount: 6443917
+    titleLocalizationKey: Mission_Souvenir_1
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0395
+    GroupName: 
+    Name: Upgrade Capacity of Flower Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 6448890
+    titleLocalizationKey: Mission_Flower_12
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0455
+    GroupName: 
+    Name: Perform Aarti_17
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_aarti
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 5
+  - Id: M0397
+    GroupName: 
+    Name: Upgrade Capacity of Souvenir Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 6458797
+    titleLocalizationKey: Mission_Souvenir_2
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0398
+    GroupName: 
+    Name: Upgrade the Diya Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 60
+    isMissionSpecial: 0
+    rewardAmount: 6463729
+    titleLocalizationKey: Mission_Diya_5
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0399
+    GroupName: 
+    Name: Add Sevaks in Cloth Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 6468649
+    titleLocalizationKey: Mission_Cloth_11
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0400
+    GroupName: 
+    Name: Upgrade the Flower Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 60
+    isMissionSpecial: 0
+    rewardAmount: 6473555
+    titleLocalizationKey: Mission_Flower_15
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0431
+    GroupName: 
+    Name: Visit Shiv Temple_4
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Shiva_Temple
+    facilityType: TEMPLE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0401
+    GroupName: 
+    Name: Add Sevaks in Prasad Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 6478448
+    titleLocalizationKey: Mission_Prasad_Shop_7
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0454
+    GroupName: 
+    Name: Complete VIP Darshan_17
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_VIP
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 6
+  - Id: M0403
+    GroupName: 
+    Name: Add Sevaks in Souvenir Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 6488195
+    titleLocalizationKey: Mission_Souvenir_3
+    facilityType: SOUVENIRSHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0404
+    GroupName: 
+    Name: Upgrade the Cloth Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 60
+    isMissionSpecial: 0
+    rewardAmount: 6493049
+    titleLocalizationKey: Mission_Cloth_7
+    facilityType: CLOTHSHOP
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0405
+    GroupName: 
+    Name: Add Sevaks in Book Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 6497890
+    titleLocalizationKey: Mission_Book_3
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0406
+    GroupName: 
+    Name: Upgrade the Book Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 60
+    isMissionSpecial: 0
+    rewardAmount: 6502718
+    titleLocalizationKey: Mission_Book_6
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0407
+    GroupName: 
+    Name: Upgrade Capacity of Diya Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 6507534
+    titleLocalizationKey: Mission_Diya_4
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0465
+    GroupName: 
+    Name: Perform Bhajan_18
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 1
+    isMissionSpecial: 0
+    rewardAmount: 1000000
+    titleLocalizationKey: Mission_Bhajan
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 7
+  - Id: M0486
+    GroupName: 
+    Name: Upgrade Donation Box_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 60
+    isMissionSpecial: 0
+    rewardAmount: 6512337
+    titleLocalizationKey: Mission_DontaionBox_2
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 9
+  - Id: M0409
+    GroupName: 
+    Name: Upgrade Capacity of Book Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 6517127
+    titleLocalizationKey: Mission_Book_4
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0410
+    GroupName: 
+    Name: Add Sevaks in Diya Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 6521905
+    titleLocalizationKey: Mission_Diya_2
+    facilityType: DIYASHOP
+    facilityInstance: 0
+    missionButtonType: 3
+  - Id: M0411
+    GroupName: 
+    Name: Add Books in Book Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 6526670
+    titleLocalizationKey: Add_Book_2
+    facilityType: BOOKSTORE
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0412
+    GroupName: 
+    Name: Upgrade Capacity of Bhojnalaya_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 60
+    isMissionSpecial: 0
+    rewardAmount: 6531423
+    titleLocalizationKey: Mission_Bhojnalya_3
+    facilityType: BHOJANALAYA
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0413
+    GroupName: 
+    Name: Add Flowers in Flower Shop_8
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 20
+    isMissionSpecial: 0
+    rewardAmount: 6536163
+    titleLocalizationKey: Add_Flowers_A
+    facilityType: FLOWERSHOP
+    facilityInstance: 0
+    missionButtonType: 8
+  - Id: M0414
+    GroupName: 
+    Name: Upgrade Capacity of Prasad Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 32
+    isMissionSpecial: 0
+    rewardAmount: 6540892
+    titleLocalizationKey: Mission_Prasad_Shop_3
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 1
+  - Id: M0415
+    GroupName: 
+    Name: Upgrade the Prasad Shop_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 60
+    isMissionSpecial: 0
+    rewardAmount: 6545608
+    titleLocalizationKey: Mission_Prasad_Shop_9
+    facilityType: PRASADCOUNTER
+    facilityInstance: 0
+    missionButtonType: 2
+  - Id: M0487
+    GroupName: 
+    Name: Upgrade Capacity of Donation Box_10
+    SpecialMissionTitle: 
+    Description: 
+    SuccessDescription: 
+    Type: 0
+    TargetValue: 30
+    isMissionSpecial: 0
+    rewardAmount: 6555003
+    titleLocalizationKey: Mission_DontaionBox_3
+    facilityType: 
+    facilityInstance: -1
+    missionButtonType: 10
+  divinityMissionMapping:
+  - divinityLevel: 0
+    missionIds:
+    - M027
+    - M008
+  - divinityLevel: 1
+    missionIds:
+    - M0174
+    - M0136
+    - M012
+    - M0145
+    - M022
+    - M026
+  - divinityLevel: 2
+    missionIds:
+    - M014
+    - M0179
+    - M011
+    - M006
+    - M080
+    - M035
+    - M044
+    - M039
+    - M0467
+  - divinityLevel: 3
+    missionIds:
+    - M100
+    - M004
+    - M025
+    - M047
+    - M0151
+    - M0184
+    - M0146
+    - M0424
+    - M066
+    - M087
+    - M086
+    - M0468
+  - divinityLevel: 4
+    missionIds:
+    - M007
+    - M084
+    - M085
+    - M0180
+    - M099
+    - M111
+    - M049
+    - M028
+    - M030
+    - M038
+    - M0185
+    - M075
+    - M0142
+    - M0469
+  - divinityLevel: 5
+    missionIds:
+    - M104
+    - M0164
+    - M023
+    - M016
+    - M090
+    - M024
+    - M059
+    - M0428
+    - M048
+    - M0456
+    - M123
+    - M017
+    - M083
+    - M128
+    - M082
+    - M029
+    - M0470
+  - divinityLevel: 6
+    missionIds:
+    - M098
+    - M0186
+    - M057
+    - M060
+    - M0187
+    - M139
+    - M032
+    - M0160
+    - M089
+    - M094
+    - M0192
+    - M072
+    - M0188
+    - M031
+    - M0154
+    - M138
+    - M0471
+  - divinityLevel: 7
+    missionIds:
+    - M088
+    - M124
+    - M116
+    - M037
+    - M046
+    - M0457
+    - M0189
+    - M0425
+    - M0190
+    - M070
+    - M041
+    - M118
+    - M019
+    - M095
+    - M0202
+    - M036
+    - M0155
+    - M069
+    - M0193
+    - M0194
+    - M042
+    - M0195
+    - M0472
+  - divinityLevel: 8
+    missionIds:
+    - M0196
+    - M0156
+    - M0191
+    - M077
+    - M0197
+    - M043
+    - M081
+    - M034
+    - M058
+    - M0198
+    - M0199
+    - M0200
+    - M0161
+    - M040
+    - M096
+    - M105
+    - M053
+    - M0201
+    - M0205
+    - M0166
+    - M092
+    - M122
+    - M0473
+  - divinityLevel: 9
+    missionIds:
+    - M0203
+    - M0204
+    - M0152
+    - M0458
+    - M0169
+    - M0148
+    - M0247
+    - M0206
+    - M0163
+    - M0162
+    - M112
+    - M132
+    - M0429
+    - M0207
+    - M109
+    - M0143
+    - M126
+    - M045
+    - M0208
+    - M0212
+    - M0210
+    - M0416
+    - M125
+    - M0474
+  - divinityLevel: 10
+    missionIds:
+    - M0211
+    - M0149
+    - M0209
+    - M115
+    - M0153
+    - M052
+    - M0213
+    - M0214
+    - M0215
+    - M0171
+    - M127
+    - M0281
+    - M0216
+    - M0147
+    - M0217
+    - M0316
+    - M0218
+    - M0219
+    - M0178
+    - M0228
+    - M0220
+    - M0475
+  - divinityLevel: 11
+    missionIds:
+    - M0221
+    - M0222
+    - M0223
+    - M0224
+    - M056
+    - M0150
+    - M0225
+    - M0226
+    - M0227
+    - M0299
+    - M0229
+    - M0230
+    - M114
+    - M0231
+    - M0337
+    - M0232
+    - M0144
+    - M0233
+    - M0267
+    - M0238
+    - M0235
+    - M0476
+  - divinityLevel: 12
+    missionIds:
+    - M0236
+    - M0237
+    - M0234
+    - M0239
+    - M0240
+    - M0241
+    - M0242
+    - M0243
+    - M121
+    - M0244
+    - M0323
+    - M0245
+    - M0246
+    - M0459
+    - M0248
+    - M0364
+    - M0249
+    - M0250
+    - M0251
+    - M0287
+    - M0252
+    - M0253
+    - M0477
+  - divinityLevel: 13
+    missionIds:
+    - M0254
+    - M0255
+    - M0256
+    - M0257
+    - M063
+    - M0258
+    - M0426
+    - M0259
+    - M0260
+    - M0261
+    - M054
+    - M0262
+    - M0417
+    - M0263
+    - M0342
+    - M0264
+    - M0265
+    - M0408
+    - M0266
+    - M0268
+    - M0269
+    - M0402
+    - M0270
+    - M0478
+  - divinityLevel: 14
+    missionIds:
+    - M0271
+    - M0272
+    - M0273
+    - M0274
+    - M067
+    - M0275
+    - M0276
+    - M0277
+    - M0278
+    - M0279
+    - M0430
+    - M0280
+    - M0360
+    - M0282
+    - M0283
+    - M0284
+    - M0448
+    - M0285
+    - M0286
+    - M0442
+    - M0288
+    - M0290
+    - M0479
+  - divinityLevel: 15
+    missionIds:
+    - M0289
+    - M0291
+    - M0292
+    - M0293
+    - M062
+    - M0294
+    - M0295
+    - M0296
+    - M0297
+    - M0396
+    - M0298
+    - M0300
+    - M0301
+    - M0302
+    - M0449
+    - M0303
+    - M0304
+    - M0322
+    - M0443
+    - M0460
+    - M0306
+    - M0307
+    - M0480
+  - divinityLevel: 16
+    missionIds:
+    - M0308
+    - M0309
+    - M0310
+    - M0311
+    - M0312
+    - M0313
+    - M0314
+    - M0315
+    - M0439
+    - M0317
+    - M0318
+    - M0319
+    - M0320
+    - M0321
+    - M0305
+    - M0444
+    - M0324
+    - M0325
+    - M0450
+    - M0326
+    - M0327
+    - M0481
+  - divinityLevel: 17
+    missionIds:
+    - M0328
+    - M0329
+    - M0330
+    - M0331
+    - M0181
+    - M0332
+    - M0333
+    - M0334
+    - M0335
+    - M0336
+    - M0440
+    - M0338
+    - M0432
+    - M0339
+    - M0340
+    - M0341
+    - M0451
+    - M0343
+    - M0344
+    - M0345
+    - M0445
+    - M0346
+    - M0482
+  - divinityLevel: 18
+    missionIds:
+    - M0347
+    - M0348
+    - M0349
+    - M0350
+    - M0351
+    - M0352
+    - M065
+    - M0353
+    - M0354
+    - M0355
+    - M0356
+    - M0357
+    - M0358
+    - M0359
+    - M0441
+    - M0361
+    - M0362
+    - M0363
+    - M0452
+    - M0365
+    - M0366
+    - M0427
+    - M0367
+    - M0446
+    - M0368
+    - M0483
+  - divinityLevel: 19
+    missionIds:
+    - M0369
+    - M0370
+    - M0371
+    - M0372
+    - M0373
+    - M0374
+    - M0375
+    - M0376
+    - M0466
+    - M0377
+    - M0378
+    - M0379
+    - M0380
+    - M0381
+    - M0382
+    - M0447
+    - M0383
+    - M0182
+    - M0384
+    - M0385
+    - M0484
+    - M0453
+    - M0386
+    - M0433
+    - M0387
+    - M0388
+    - M0389
+    - M0390
+    - M0391
+    - M0485
+  - divinityLevel: 20
+    missionIds:
+    - M0392
+    - M0393
+    - M0394
+    - M0395
+    - M0455
+    - M0397
+    - M0398
+    - M0399
+    - M0400
+    - M0431
+    - M0401
+    - M0454
+    - M0403
+    - M0404
+    - M0405
+    - M0406
+    - M0407
+    - M0465
+    - M0486
+    - M0409
+    - M0410
+    - M0411
+    - M0412
+    - M0413
+    - M0414
+    - M0415
+    - M0487
+  convertingJson: 0
+  jsonInput: 
+  missionName: M001

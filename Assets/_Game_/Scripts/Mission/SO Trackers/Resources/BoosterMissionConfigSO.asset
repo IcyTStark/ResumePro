@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adcf59a4790df4ad583980f82618ca6a, type: 3}
+  m_Name: BoosterMissionConfigSO
+  m_EditorClassIdentifier: 
+  key: BoosterMissionConfigSO
+  experimentName: exp_booster_mission_config_so
+  variantName: var_booster_mission_config_so
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  boosterMissions:
+  - boosterType: 0
+    levelMissions:
+    - divinityLevel: 1
+      missionId: M022
+    - divinityLevel: 4
+      missionId: M030
+    - divinityLevel: 6
+      missionId: M031
+    - divinityLevel: 7
+      missionId: M042
+    - divinityLevel: 8
+      missionId: M053
+    - divinityLevel: 9
+      missionId: M0247
+    - divinityLevel: 10
+      missionId: M0281
+    - divinityLevel: 11
+      missionId: M0299
+    - divinityLevel: 12
+      missionId: M0323
+    - divinityLevel: 13
+      missionId: M0342
+    - divinityLevel: 14
+      missionId: M0360
+    - divinityLevel: 15
+      missionId: M0396
+    - divinityLevel: 16
+      missionId: M0439
+    - divinityLevel: 17
+      missionId: M0440
+    - divinityLevel: 18
+      missionId: M0441
+    - divinityLevel: 19
+      missionId: M0466
+    - divinityLevel: 20
+      missionId: M0455
+  - boosterType: 2
+    levelMissions:
+    - divinityLevel: 3
+      missionId: M066
+    - divinityLevel: 4
+      missionId: M075
+    - divinityLevel: 5
+      missionId: M128
+    - divinityLevel: 6
+      missionId: M0192
+    - divinityLevel: 7
+      missionId: M0202
+    - divinityLevel: 8
+      missionId: M0205
+    - divinityLevel: 9
+      missionId: M0416
+    - divinityLevel: 10
+      missionId: M0228
+    - divinityLevel: 11
+      missionId: M0267
+    - divinityLevel: 12
+      missionId: M0287
+    - divinityLevel: 13
+      missionId: M0402
+    - divinityLevel: 14
+      missionId: M0442
+    - divinityLevel: 15
+      missionId: M0443
+    - divinityLevel: 16
+      missionId: M0444
+    - divinityLevel: 17
+      missionId: M0445
+    - divinityLevel: 18
+      missionId: M0446
+    - divinityLevel: 19
+      missionId: M0447
+    - divinityLevel: 20
+      missionId: M0465
+  - boosterType: 1
+    levelMissions:
+    - divinityLevel: 2
+      missionId: M044
+    - divinityLevel: 5
+      missionId: M048
+    - divinityLevel: 6
+      missionId: M060
+    - divinityLevel: 7
+      missionId: M069
+    - divinityLevel: 8
+      missionId: M122
+    - divinityLevel: 9
+      missionId: M132
+    - divinityLevel: 10
+      missionId: M0316
+    - divinityLevel: 11
+      missionId: M0337
+    - divinityLevel: 12
+      missionId: M0364
+    - divinityLevel: 13
+      missionId: M0408
+    - divinityLevel: 14
+      missionId: M0448
+    - divinityLevel: 15
+      missionId: M0449
+    - divinityLevel: 16
+      missionId: M0450
+    - divinityLevel: 17
+      missionId: M0451
+    - divinityLevel: 18
+      missionId: M0452
+    - divinityLevel: 19
+      missionId: M0453
+    - divinityLevel: 20
+      missionId: M0454
+  showPreview: 0

@@ -1,0 +1,296 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cebae5f0a9f54aa09bbbbfd5b7b2c4f, type: 3}
+  m_Name: FacilityOtherUpgradesMissionConfigSO
+  m_EditorClassIdentifier: 
+  key: FacilityOtherUpgradesMissionConfigSO
+  experimentName: exp_facility_other_upgrades_config
+  variantName: var_facility_other_upgrades_config
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  facilityMissions:
+  - facilityType: 0
+    actions:
+    - upgradeActionTypeName: 1
+      missionIds:
+      - M0174
+      - M086
+      - M104
+      - M116
+      - M0191
+      - M0203
+      - M0211
+      - M0229
+      - M0236
+      - M0257
+    - upgradeActionTypeName: 0
+      missionIds:
+      - M0136
+      - M099
+      - M123
+      - M0187
+      - M0193
+      - M0199
+      - M0235
+      - M0254
+      - M0271
+      - M0367
+  - facilityType: 2
+    actions:
+    - upgradeActionTypeName: 1
+      missionIds:
+      - M008
+      - M014
+      - M038
+      - M059
+      - M072
+      - M0190
+      - M0198
+      - M0212
+      - M0222
+      - M0237
+  - facilityType: 1
+    actions:
+    - upgradeActionTypeName: 1
+      missionIds:
+      - M100
+      - M111
+      - M088
+      - M0201
+      - M0206
+      - M0245
+      - M0255
+      - M0273
+      - M0384
+      - M0395
+    - upgradeActionTypeName: 0
+      missionIds:
+      - M087
+      - M0164
+      - M0194
+      - M0196
+      - M0246
+      - M0258
+      - M0272
+      - M0322
+      - M0336
+      - M0377
+    - upgradeActionTypeName: 2
+      missionIds:
+      - M0145
+      - M0146
+      - M0147
+      - M0221
+      - M0256
+      - M0356
+      - M0376
+      - M0413
+  - facilityType: 13
+    actions:
+    - upgradeActionTypeName: 1
+      missionIds:
+      - M090
+      - M139
+      - M126
+      - M0274
+      - M0291
+      - M0325
+      - M0338
+      - M0348
+      - M0372
+      - M0392
+    - upgradeActionTypeName: 0
+      missionIds:
+      - M089
+      - M105
+      - M125
+      - M0214
+      - M0224
+      - M0239
+      - M0284
+      - M0358
+      - M0370
+      - M0399
+    - upgradeActionTypeName: 2
+      missionIds:
+      - M0154
+      - M0155
+      - M0156
+      - M0283
+      - M0293
+      - M0321
+      - M0362
+      - M0378
+  - facilityType: 5
+    actions:
+    - upgradeActionTypeName: 1
+      missionIds:
+      - M124
+      - M0197
+      - M0217
+      - M0259
+      - M0288
+      - M0294
+      - M0339
+      - M0351
+      - M0390
+      - M0412
+    - upgradeActionTypeName: 2
+      missionIds:
+      - M0160
+      - M0161
+      - M0162
+      - M0213
+      - M0230
+      - M0251
+      - M0262
+      - M0275
+      - M0318
+      - M0382
+  - facilityType: 4
+    actions:
+    - upgradeActionTypeName: 1
+      missionIds:
+      - M084
+      - M098
+      - M112
+      - M0248
+      - M0261
+      - M0319
+      - M0331
+      - M0361
+      - M0381
+      - M0414
+    - upgradeActionTypeName: 0
+      missionIds:
+      - M083
+      - M118
+      - M0166
+      - M0226
+      - M0244
+      - M0260
+      - M0295
+      - M0305
+      - M0391
+      - M0401
+    - upgradeActionTypeName: 2
+      missionIds:
+      - M0151
+      - M0152
+      - M0153
+      - M0303
+      - M0315
+      - M0366
+      - M0383
+      - M0393
+  - facilityType: 12
+    actions:
+    - upgradeActionTypeName: 1
+      missionIds:
+      - M080
+      - M094
+      - M0178
+      - M0417
+      - M0302
+      - M0324
+      - M0332
+      - M0354
+      - M0385
+      - M0397
+    - upgradeActionTypeName: 0
+      missionIds:
+      - M0184
+      - M081
+      - M0163
+      - M0264
+      - M0301
+      - M0326
+      - M0341
+      - M0349
+      - M0387
+      - M0403
+  - facilityType: 11
+    actions:
+    - upgradeActionTypeName: 1
+      missionIds:
+      - M082
+      - M138
+      - M115
+      - M0249
+      - M0307
+      - M0310
+      - M0329
+      - M0347
+      - M0369
+      - M0409
+    - upgradeActionTypeName: 0
+      missionIds:
+      - M085
+      - M095
+      - M114
+      - M0243
+      - M0269
+      - M0297
+      - M0311
+      - M0346
+      - M0363
+      - M0405
+    - upgradeActionTypeName: 2
+      missionIds:
+      - M0142
+      - M0143
+      - M0144
+      - M0253
+      - M0278
+      - M0313
+      - M0365
+      - M0411
+  - facilityType: 14
+    actions:
+    - upgradeActionTypeName: 1
+      missionIds:
+      - M096
+      - M0207
+      - M121
+      - M0265
+      - M0280
+      - M0298
+      - M0344
+      - M0359
+      - M0389
+      - M0407
+    - upgradeActionTypeName: 0
+      missionIds:
+      - M092
+      - M109
+      - M127
+      - M0232
+      - M0290
+      - M0327
+      - M0335
+      - M0355
+      - M0380
+      - M0410
+    - upgradeActionTypeName: 2
+      missionIds:
+      - M0148
+      - M0149
+      - M0150
+      - M0240
+      - M0266
+      - M0300
+      - M0309
+      - M0334
+  selectedFacilityType: 12
+  selectedUpgradeType: 1
+  showPreview: 0

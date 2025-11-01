@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc085408acc24407a9b8929305b27a17, type: 3}
+  m_Name: GaneshUnlockConfigSO
+  m_EditorClassIdentifier: 
+  key: ganesha_unlock_config
+  experimentName: exp_ganesha_unlock_config
+  variantName: var_ganesha_unlock_config
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 1
+  renovationData:
+  - divinityLevel: 2
+    renovationTimeInSeconds: 10
+  - divinityLevel: 4
+    renovationTimeInSeconds: 300
+  - divinityLevel: 17
+    renovationTimeInSeconds: 600
+  - divinityLevel: 19
+    renovationTimeInSeconds: 1200
+  speedUpTimeInSeconds: 300

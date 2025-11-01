@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2265ca041ac514628b4d3290891dc619, type: 3}
+  m_Name: AdPopUpConfig
+  m_EditorClassIdentifier: 
+  key: interstitial_popup_config
+  experimentName: interstitial_popup_config_exp
+  variantName: interstitial_popup_config_var
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 1
+  countDownTimer: 7
+  interstitialRewardData:
+    rewardType: 0
+    rewardName: Punya
+    iconPath: GenericRewardIcons/PunyaIcon
+    amount: 1000
+  rewardedRewardsData:
+  - rewardType: 0
+    rewardName: Punya
+    iconPath: GenericRewardIcons/PunyaIcon
+    amount: 2000
+  - rewardType: 1
+    rewardName: x2 Multiplier
+    iconPath: GenericRewardIcons/PunyaIcon
+    amount: 30

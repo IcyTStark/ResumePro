@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: RathYatraMissionHUD
+  m_Controller: {fileID: 9100000, guid: b233ecfcda70d574ead31b5504c3b321, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: b1381b05a979c9e4d961bf4cba190e2f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f3ae6a5a4f76de14ea6848ef743e455a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: be69469a592ce5f4093f61bd56d474b4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: bca318bbfb5f7084294174b22a53f968, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 95a4a60a15c4a044aa8111fe205926fa, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e28e7d12794f7c74ca58efd4102a3447, type: 2}

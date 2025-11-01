@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f01c26b17e3f444ab36d00692c15cf8, type: 3}
+  m_Name: EventTimerConfig
+  m_EditorClassIdentifier: 
+  key: event_timer_config
+  experimentName: exp_event_timer_config
+  variantName: var_event_timer_config
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 1
+  globalStartTime: 2025-06-19 6:20:00
+  globalEndTime: 2025-07-4 22:00:00
+  userParticipationHours: 0.2
+  useUserTimer: 1
+  showDays: 1
+  showSeconds: 0
+  expiredMessage: Rath_Yathra_Ended

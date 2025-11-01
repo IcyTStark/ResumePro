@@ -1,0 +1,19 @@
+public enum FacilityTypes
+{
+    SHOELOCKER = 0,
+    FLOWERSHOP = 1,
+    WASHAREA = 2,
+    TEMPLE = 3,
+    PRASADCOUNTER = 4,
+    BHOJANALAYA = 5,
+    GANESHTEMPLE = 6,
+    SATSANGAREA = 7,
+    ORPHANGE = 8,
+    PUBLICSCHOOL = 9,
+    SHIVASTATUE = 10,
+    BOOKSTORE = 11,
+    SOUVENIRSHOP = 12,
+    CLOTHSHOP = 13,
+    DIYASHOP = 14,
+    KARTHIKEYA = 15
+}

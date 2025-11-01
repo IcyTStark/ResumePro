@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8acb3e57773749a4a2685369110cb09, type: 3}
+  m_Name: DiyaShopUpgradeImagesSO
+  m_EditorClassIdentifier: 
+  facilityZoomLevel: 18
+  buildingVariants:
+  - {fileID: 3856633657080267706, guid: fe12257914514e14d90c38adbdca73fb, type: 3}
+  - {fileID: 3856633657080267706, guid: fe12257914514e14d90c38adbdca73fb, type: 3}
+  - {fileID: 3856633657080267706, guid: fe12257914514e14d90c38adbdca73fb, type: 3}
+  - {fileID: 3856633657080267706, guid: fe12257914514e14d90c38adbdca73fb, type: 3}
+  facilityUpgradesByFacings:
+  - facilityDirection: 3
+    facilitySprite:
+    - {fileID: 21300000, guid: 82fec61ed9f534440b42fe81800af2e6, type: 3}
+    - {fileID: 21300000, guid: e4b907e045812264b8ca29193d965bb4, type: 3}
+    - {fileID: 21300000, guid: 5ff584c896e196a48a0f3d7fe967e51e, type: 3}
+  - facilityDirection: 2
+    facilitySprite:
+    - {fileID: 21300000, guid: 82fec61ed9f534440b42fe81800af2e6, type: 3}
+    - {fileID: 21300000, guid: e4b907e045812264b8ca29193d965bb4, type: 3}
+    - {fileID: 21300000, guid: 5ff584c896e196a48a0f3d7fe967e51e, type: 3}
+  - facilityDirection: 0
+    facilitySprite:
+    - {fileID: 21300000, guid: 82fec61ed9f534440b42fe81800af2e6, type: 3}
+    - {fileID: 21300000, guid: e4b907e045812264b8ca29193d965bb4, type: 3}
+    - {fileID: 21300000, guid: 5ff584c896e196a48a0f3d7fe967e51e, type: 3}
+  - facilityDirection: 1
+    facilitySprite:
+    - {fileID: 21300000, guid: 82fec61ed9f534440b42fe81800af2e6, type: 3}
+    - {fileID: 21300000, guid: e4b907e045812264b8ca29193d965bb4, type: 3}
+    - {fileID: 21300000, guid: 5ff584c896e196a48a0f3d7fe967e51e, type: 3}

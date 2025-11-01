@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 741c7eeac0eca4117bca428794d0b3e2, type: 3}
+  m_Name: KarthikeyaUpgradeConfigSO
+  m_EditorClassIdentifier: Assembly-CSharp::KarthikeyaUpgradeConfigSO
+  key: KarthikeyaUpgradeConfigSO
+  experimentName: exp_karthikeya_upgrade_config
+  variantName: var_karthikeya_upgrade_config
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  karthikeyaUpgradeMissions:
+  - divinityLevel: 1
+    missionId: M0456
+  - divinityLevel: 2
+    missionId: M0457
+  - divinityLevel: 3
+    missionId: M0458
+  - divinityLevel: 4
+    missionId: M0459
+  - divinityLevel: 5
+    missionId: M0460
+  showPreview: 0

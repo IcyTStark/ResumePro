@@ -1,0 +1,435 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63cf44831378846c5a2c6f07d441550b, type: 3}
+  m_Name: ShivAartiImageConfig
+  m_EditorClassIdentifier: 
+  divinityConfigs:
+  - divinityLevel: 0
+    imageSet:
+      backgroundImage: {fileID: 21300000, guid: 5beaf05cd2ed7704ab52a4226986068a, type: 3}
+      kalashImages: {fileID: 21300000, guid: 5047cc3c4ceccb447a32d0cd33dcb621, type: 3}
+      tableImages: {fileID: 21300000, guid: 84804296fc7d9c94a96b7730e1fafe14, type: 3}
+      objectTransforms:
+      - enableObject: 1
+        id: shiv_small_diya_right
+        position: {x: -0.3000488, y: 29.70001, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.687119, y: 0.56}
+        anchorMax: {x: 0.687119, y: 0.56}
+      - enableObject: 1
+        id: shiv_small_diya_left
+        position: {x: 0, y: 29.59998, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.2932378, y: 0.5543158}
+        anchorMax: {x: 0.2932378, y: 0.5543158}
+      - enableObject: 1
+        id: shiv_big_diya_right
+        position: {x: 0, y: 45, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.7870001, y: 0.5391228}
+        anchorMax: {x: 0.7870001, y: 0.5391228}
+      - enableObject: 1
+        id: shiv_big_diya_left
+        position: {x: 0, y: 49.34, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.2005595, y: 0.537}
+        anchorMax: {x: 0.2005595, y: 0.537}
+  - divinityLevel: 1
+    imageSet:
+      backgroundImage: {fileID: 21300000, guid: 2f0f0da4d75261c4c9fd6e63c8cb1232, type: 3}
+      kalashImages: {fileID: 21300000, guid: 15c7023439cb21045af6bb5f5a20cd2d, type: 3}
+      tableImages: {fileID: 21300000, guid: b64920d10694a574894cf8dbae35403a, type: 3}
+      objectTransforms:
+      - enableObject: 1
+        id: shiv_small_diya_right
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.717823, y: 0.578463}
+        anchorMax: {x: 0.717823, y: 0.578463}
+      - enableObject: 1
+        id: shiv_small_diya_left
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.2298231, y: 0.5751666}
+        anchorMax: {x: 0.2298231, y: 0.5751666}
+      - enableObject: 1
+        id: shiv_big_diya_right
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.9152922, y: 0.6602224}
+        anchorMax: {x: 0.9152922, y: 0.6602224}
+      - enableObject: 1
+        id: shiv_big_diya_left
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.066, y: 0.67}
+        anchorMax: {x: 0.066, y: 0.67}
+  - divinityLevel: 2
+    imageSet:
+      backgroundImage: {fileID: 21300000, guid: 9cd502b96f2188049a33f84123d7e989, type: 3}
+      kalashImages: {fileID: 21300000, guid: ff7f9e9189286814b96f980e6fcf1ede, type: 3}
+      tableImages: {fileID: 21300000, guid: d502d5c9d7c410445b73b0021e57024f, type: 3}
+      objectTransforms:
+      - enableObject: 1
+        id: shiv_small_diya_right
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.7005309, y: 0.58}
+        anchorMax: {x: 0.7005309, y: 0.58}
+      - enableObject: 1
+        id: shiv_small_diya_left
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.2931688, y: 0.5783148}
+        anchorMax: {x: 0.2931688, y: 0.5783148}
+      - enableObject: 1
+        id: shiv_big_diya_right
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.908708, y: 0.7488519}
+        anchorMax: {x: 0.908708, y: 0.7488519}
+      - enableObject: 1
+        id: shiv_big_diya_left
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.06770783, y: 0.747}
+        anchorMax: {x: 0.06770783, y: 0.747}
+  - divinityLevel: 3
+    imageSet:
+      backgroundImage: {fileID: 21300000, guid: 5eb2bf980ebcb2243801a460ad724599, type: 3}
+      kalashImages: {fileID: 21300000, guid: fc13ac07fbc1efd48a8a9870b563b880, type: 3}
+      tableImages: {fileID: 21300000, guid: b7238b0e6e63f31498df21507ff68706, type: 3}
+      objectTransforms:
+      - enableObject: 1
+        id: shiv_small_diya_right
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.7344691, y: 0.6141666}
+        anchorMax: {x: 0.7344691, y: 0.6141666}
+      - enableObject: 1
+        id: shiv_small_diya_left
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.2916461, y: 0.6115371}
+        anchorMax: {x: 0.2916461, y: 0.6115371}
+      - enableObject: 1
+        id: shiv_big_diya_right
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.892823, y: 0.7002801}
+        anchorMax: {x: 0.892823, y: 0.7002801}
+      - enableObject: 1
+        id: shiv_big_diya_left
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.08764609, y: 0.7002801}
+        anchorMax: {x: 0.08764609, y: 0.7002801}
+  - divinityLevel: 4
+    imageSet:
+      backgroundImage: {fileID: 21300000, guid: f9872a87c66e68440b717001176010c7, type: 3}
+      kalashImages: {fileID: 21300000, guid: 2dbe89c26d41fa14daca6356ad9a6481, type: 3}
+      tableImages: {fileID: 21300000, guid: 6a77beb81888d7a43b456a1eeece170e, type: 3}
+      objectTransforms:
+      - enableObject: 1
+        id: shiv_small_diya_right
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.7028849, y: 0.5865371}
+        anchorMax: {x: 0.7028849, y: 0.5865371}
+      - enableObject: 1
+        id: shiv_small_diya_left
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.258, y: 0.585463}
+        anchorMax: {x: 0.258, y: 0.585463}
+      - enableObject: 1
+        id: shiv_big_diya_right
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.9316461, y: 0.6776852}
+        anchorMax: {x: 0.9316461, y: 0.6776852}
+      - enableObject: 1
+        id: shiv_big_diya_left
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.06864609, y: 0.679}
+        anchorMax: {x: 0.06864609, y: 0.679}
+  - divinityLevel: 5
+    imageSet:
+      backgroundImage: {fileID: 21300000, guid: 40a742f2ab574d5468c84c5f5f3f4c6f, type: 3}
+      kalashImages: {fileID: 21300000, guid: f2aa1e5987c6b7a459af43a967b9478d, type: 3}
+      tableImages: {fileID: 21300000, guid: 6a9f50706c0fc4040a31f6a27d0b1223, type: 3}
+      objectTransforms:
+      - enableObject: 1
+        id: shiv_small_diya_right
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.732531, y: 0.605}
+        anchorMax: {x: 0.732531, y: 0.605}
+      - enableObject: 1
+        id: shiv_small_diya_left
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.2763539, y: 0.6032407}
+        anchorMax: {x: 0.2763539, y: 0.6032407}
+      - enableObject: 1
+        id: shiv_big_diya_right
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.9201034, y: 0.728}
+        anchorMax: {x: 0.9201034, y: 0.728}
+      - enableObject: 1
+        id: shiv_big_diya_left
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.01832407, y: 0.728}
+        anchorMax: {x: 0.01832407, y: 0.728}
+  - divinityLevel: 6
+    imageSet:
+      backgroundImage: {fileID: 21300000, guid: 4b2b89256c26bea40ab353f072cb0d6d, type: 3}
+      kalashImages: {fileID: 21300000, guid: da6d2e53c9acfc842aac1d8b1df35fd7, type: 3}
+      tableImages: {fileID: 21300000, guid: 9e9d4caec70f26d4e864a90251b13d97, type: 3}
+      objectTransforms:
+      - enableObject: 1
+        id: shiv_small_diya_right
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.713354, y: 0.5971229}
+        anchorMax: {x: 0.713354, y: 0.5971229}
+      - enableObject: 1
+        id: shiv_small_diya_left
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.2912922, y: 0.601}
+        anchorMax: {x: 0.2912922, y: 0.601}
+      - enableObject: 1
+        id: shiv_big_diya_right
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.9223241, y: 0.6878772}
+        anchorMax: {x: 0.9223241, y: 0.6878772}
+      - enableObject: 1
+        id: shiv_big_diya_left
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.04544136, y: 0.6878772}
+        anchorMax: {x: 0.04544136, y: 0.6878772}
+  - divinityLevel: 7
+    imageSet:
+      backgroundImage: {fileID: 21300000, guid: 4591af18a5322f549b25e97ad8844724, type: 3}
+      kalashImages: {fileID: 21300000, guid: 8d77c56768afbba4790675b431f16f41, type: 3}
+      tableImages: {fileID: 21300000, guid: 83b99d562d1f6ed4b9be9b26dfd44cef, type: 3}
+      objectTransforms:
+      - enableObject: 1
+        id: shiv_small_diya_right
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.7331151, y: 0.619}
+        anchorMax: {x: 0.7331151, y: 0.619}
+      - enableObject: 1
+        id: shiv_small_diya_left
+        position: {x: 0, y: 31, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.3038231, y: 0.619463}
+        anchorMax: {x: 0.3038231, y: 0.619463}
+      - enableObject: 1
+        id: shiv_big_diya_right
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.9416461, y: 0.675}
+        anchorMax: {x: 0.9416461, y: 0.675}
+      - enableObject: 1
+        id: shiv_big_diya_left
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.063, y: 0.675}
+        anchorMax: {x: 0.063, y: 0.675}
+  - divinityLevel: 8
+    imageSet:
+      backgroundImage: {fileID: 21300000, guid: f3299531620471444b25f17a455d4aa1, type: 3}
+      kalashImages: {fileID: 21300000, guid: 920cd5fedf34aab458d38b694c985a5e, type: 3}
+      tableImages: {fileID: 21300000, guid: a365eeb370da98e45bb75e1e7d53af06, type: 3}
+      objectTransforms:
+      - enableObject: 1
+        id: shiv_small_diya_right
+        position: {x: -3, y: 20, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.7, y: 0.7, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.7464691, y: 0.6350001}
+        anchorMax: {x: 0.7464691, y: 0.6350001}
+      - enableObject: 1
+        id: shiv_small_diya_left
+        position: {x: -3, y: 30, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 0.7, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.2964692, y: 0.6336112}
+        anchorMax: {x: 0.2964692, y: 0.6336112}
+      - enableObject: 1
+        id: shiv_big_diya_right
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.9450001, y: 0.6760001}
+        anchorMax: {x: 0.9450001, y: 0.6760001}
+      - enableObject: 1
+        id: shiv_big_diya_left
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.05388477, y: 0.677}
+        anchorMax: {x: 0.05388477, y: 0.677}
+  - divinityLevel: 9
+    imageSet:
+      backgroundImage: {fileID: 21300000, guid: 14516d0e821ec8041866df67861f3a03, type: 3}
+      kalashImages: {fileID: 21300000, guid: eff51556b8f4d014aae193dca696ae66, type: 3}
+      tableImages: {fileID: 21300000, guid: 85a525b69cd56044795755ce0fadb7e9, type: 3}
+      objectTransforms:
+      - enableObject: 1
+        id: shiv_small_diya_right
+        position: {x: 0, y: 30, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.7671152, y: 0.6850001}
+        anchorMax: {x: 0.7671152, y: 0.6850001}
+      - enableObject: 1
+        id: shiv_small_diya_left
+        position: {x: 0, y: 30, z: 0}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 1, y: 1, z: 1}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.2388231, y: 0.687}
+        anchorMax: {x: 0.2388231, y: 0.687}
+      - enableObject: 1
+        id: shiv_big_diya_right
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.9450001, y: 0.6760001}
+        anchorMax: {x: 0.9450001, y: 0.6760001}
+      - enableObject: 1
+        id: shiv_big_diya_left
+        position: {x: 0, y: 50, z: 5.443521}
+        rotation: {x: 0, y: 0, z: 0}
+        scale: {x: 0.6, y: 0.6, z: 0.75}
+        useLocalPosition: 1
+        useLocalRotation: 0
+        anchorMin: {x: 0.058, y: 0.6760001}
+        anchorMax: {x: 0.058, y: 0.6760001}

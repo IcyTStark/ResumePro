@@ -1,0 +1,291 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 165d578c2f84247c79efa7bb6266252e, type: 3}
+  m_Name: KarthikeyaUpgradeCostSO
+  m_EditorClassIdentifier: 
+  key: KarthikeyaUpgradeCostSO
+  experimentName: exp_karthikeya_upgrade_cost
+  variantName: var_karthikeya_upgrade_cost_default
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 1
+  defaultPunyaAwardedPerServe: 0
+  instanceConfigurations:
+  - instanceId: 0
+    instanceName: 
+    punyaAwardedPerServe: 0
+    defaultCapacity: 2
+    capacity:
+    - value: 3
+      punyaCost: 6803290
+    - value: 4
+      punyaCost: 13606580
+    - value: 5
+      punyaCost: 20409870
+    - value: 6
+      punyaCost: 6633825
+    - value: 7
+      punyaCost: 13267650
+    - value: 8
+      punyaCost: 19901475
+    - value: 9
+      punyaCost: 7466767
+    - value: 10
+      punyaCost: 14933533
+    - value: 11
+      punyaCost: 22400300
+    - value: 12
+      punyaCost: 11928105
+    - value: 13
+      punyaCost: 23856210
+    - value: 14
+      punyaCost: 35784315
+    - value: 15
+      punyaCost: 10497160
+    - value: 16
+      punyaCost: 20994320
+    - value: 17
+      punyaCost: 31491480
+    - value: 18
+      punyaCost: 10656435
+    - value: 19
+      punyaCost: 21312870
+    - value: 20
+      punyaCost: 31969305
+    - value: 21
+      punyaCost: 18856525
+    - value: 22
+      punyaCost: 37713050
+    - value: 23
+      punyaCost: 56569575
+    - value: 24
+      punyaCost: 18013820
+    - value: 25
+      punyaCost: 36027640
+    - value: 26
+      punyaCost: 54041460
+    - value: 27
+      punyaCost: 24742105
+    - value: 28
+      punyaCost: 49484210
+    - value: 29
+      punyaCost: 74226315
+    - value: 30
+      punyaCost: 32163927
+    - value: 31
+      punyaCost: 64327853
+    - value: 32
+      punyaCost: 96491780
+    defaultServeTime: 35
+    serveTime:
+    - value: 30
+      punyaCost: 1340649
+    - value: 29.5
+      punyaCost: 2681297
+    - value: 29
+      punyaCost: 4021946
+    - value: 28.5
+      punyaCost: 5362594
+    - value: 28
+      punyaCost: 6703243
+    - value: 27.5
+      punyaCost: 8043891
+    - value: 27
+      punyaCost: 1867322
+    - value: 26.5
+      punyaCost: 3734644
+    - value: 26
+      punyaCost: 5601966
+    - value: 25.5
+      punyaCost: 7469288
+    - value: 25
+      punyaCost: 9336610
+    - value: 24.5
+      punyaCost: 11203931
+    - value: 24
+      punyaCost: 2661013
+    - value: 23.5
+      punyaCost: 5322026
+    - value: 23
+      punyaCost: 7983039
+    - value: 22.5
+      punyaCost: 10644051
+    - value: 22
+      punyaCost: 13305064
+    - value: 21.5
+      punyaCost: 15966077
+    - value: 21
+      punyaCost: 3229943
+    - value: 20.5
+      punyaCost: 6459886
+    - value: 20
+      punyaCost: 9689829
+    - value: 19.5
+      punyaCost: 12919771
+    - value: 19
+      punyaCost: 16149714
+    - value: 18.5
+      punyaCost: 19379657
+    - value: 18
+      punyaCost: 3843573
+    - value: 17.5
+      punyaCost: 7687147
+    - value: 17
+      punyaCost: 11530720
+    - value: 16.5
+      punyaCost: 15374293
+    - value: 16
+      punyaCost: 19217867
+    - value: 15.5
+      punyaCost: 23061440
+    - value: 15
+      punyaCost: 2344899
+    - value: 14.5
+      punyaCost: 4689798
+    - value: 14
+      punyaCost: 7034697
+    - value: 13.5
+      punyaCost: 9379596
+    - value: 13
+      punyaCost: 11724495
+    - value: 12.5
+      punyaCost: 14069394
+    - value: 12
+      punyaCost: 4752145
+    - value: 11.5
+      punyaCost: 9504290
+    - value: 11
+      punyaCost: 14256436
+    - value: 10.5
+      punyaCost: 19008581
+    - value: 10
+      punyaCost: 23760726
+    - value: 9.8
+      punyaCost: 28512871
+    - value: 9.6
+      punyaCost: 5191552
+    - value: 9.4
+      punyaCost: 10383105
+    - value: 9.2
+      punyaCost: 15574657
+    - value: 9
+      punyaCost: 20766210
+    - value: 8.8
+      punyaCost: 25957762
+    - value: 8.6
+      punyaCost: 31149314
+    - value: 8.4
+      punyaCost: 6453021
+    - value: 8.2
+      punyaCost: 12906042
+    - value: 8
+      punyaCost: 19359063
+    - value: 7.6
+      punyaCost: 25812084
+    - value: 7.2
+      punyaCost: 32265105
+    - value: 6.8
+      punyaCost: 38718126
+    - value: 6.4
+      punyaCost: 4756473
+    - value: 6
+      punyaCost: 9512947
+    - value: 5.6
+      punyaCost: 14269420
+    - value: 5.2
+      punyaCost: 19025893
+    - value: 4.8
+      punyaCost: 23782367
+    - value: 4
+      punyaCost: 28538840
+    serveTimeCycles: 3
+    defaultVolunteers: 2
+    volunteers:
+    - value: 3
+      punyaCost: 8203163
+    - value: 4
+      punyaCost: 16406327
+    - value: 5
+      punyaCost: 24609490
+    - value: 6
+      punyaCost: 7022638
+    - value: 7
+      punyaCost: 14045277
+    - value: 8
+      punyaCost: 21067915
+    - value: 9
+      punyaCost: 7018607
+    - value: 10
+      punyaCost: 14037213
+    - value: 11
+      punyaCost: 21055820
+    - value: 12
+      punyaCost: 10194502
+    - value: 13
+      punyaCost: 20389003
+    - value: 14
+      punyaCost: 30583505
+    - value: 15
+      punyaCost: 890527
+    - value: 16
+      punyaCost: 1781053
+    - value: 17
+      punyaCost: 2671580
+    - value: 18
+      punyaCost: 18053643
+    - value: 19
+      punyaCost: 36107287
+    - value: 20
+      punyaCost: 54160930
+    - value: 21
+      punyaCost: 11531608
+    - value: 22
+      punyaCost: 23063217
+    - value: 23
+      punyaCost: 34594825
+    - value: 24
+      punyaCost: 14469467
+    - value: 25
+      punyaCost: 28938933
+    - value: 26
+      punyaCost: 43408400
+    - value: 27
+      punyaCost: 16557150
+    - value: 28
+      punyaCost: 33114300
+    - value: 29
+      punyaCost: 49671450
+    - value: 30
+      punyaCost: 35686163
+    - value: 31
+      punyaCost: 71372327
+    - value: 32
+      punyaCost: 107058490
+    defaultSpecialItem: 0
+    specialItem:
+    - value: 2
+      punyaCost: 19422920
+    - value: 4
+      punyaCost: 8231120
+    - value: 6
+      punyaCost: 28853130
+    - value: 8
+      punyaCost: 27128400
+    - value: 11
+      punyaCost: 74732700
+    - value: 14
+      punyaCost: 73158480
+    - value: 17
+      punyaCost: 14567780
+    - value: 20
+      punyaCost: 63002500
+  selectedInstanceForEditing: 1

@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5b3eb46ad1fc42cb924ce94388513f3, type: 3}
+  m_Name: FacilitySpawnMissionConfigSO
+  m_EditorClassIdentifier: 
+  key: FacilitySpawnMissionConfigSO
+  experimentName: exp_facility_spawn_config
+  variantName: var_facility_spawn_config
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  facilitySpawnMissionMappings:
+  - facilityTypes: 1
+    missionID: M012
+  - facilityTypes: 12
+    missionID: M011
+  - facilityTypes: 4
+    missionID: M004
+  - facilityTypes: 11
+    missionID: M007
+  - facilityTypes: 8
+    missionID: M049
+  - facilityTypes: 13
+    missionID: M016
+  - facilityTypes: 7
+    missionID: M057
+  - facilityTypes: 5
+    missionID: M032
+  - facilityTypes: 9
+    missionID: M077
+  - facilityTypes: 14
+    missionID: M034
+  showPreview: 0

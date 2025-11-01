@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a81d705b3c684c499d27b1772b15aed, type: 3}
+  m_Name: Dialogue3
+  m_EditorClassIdentifier: 
+  analyticEventName: ftue_3_dialog
+  _delay: 0.01
+  _waitForCompletion: 1
+  _localizedText: Upgrade_FTUE1
+  _narrationAudio: {fileID: 8300000, guid: 1d1ff865256e64f3897c2c6207b19a5f, type: 3}
+  _narrationHindiAudio: {fileID: 8300000, guid: 74da5062e610c4652bcaec57a97a7f64, type: 3}
+  _subtitlePanelId: SubtitlePanel
+  _characterImageID: CharacterGameObject
+  isThereHandAction: 0
+  isThereNextNarrationNode: 0
+  needBlackTint: 0
+  saadhuPose: {fileID: 21300000, guid: a78408734a3f9534d97b342b76577a4c, type: 3}
+  subtitlePanelParent: {fileID: 0}
+  isNonBlockingDialogue: 0
+  autoCloseWithVOTiming: 1
+  additionalCloseDelay: 2
+  showCelebration: 0

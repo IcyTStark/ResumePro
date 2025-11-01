@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5987400b1f13f44d9b02748ac7bfcf35, type: 3}
+  m_Name: WashAreaHideTooltipAction
+  m_EditorClassIdentifier: 
+  analyticEventName: 
+  _delay: 0
+  _waitForCompletion: 0
+  tooltipPanelId: WashAreaTooltipPanel
+  animateOut: 0
+  animationDuration: 0.2
+  animationEase: 26
+  tooltipHideSFX: TooltipHide

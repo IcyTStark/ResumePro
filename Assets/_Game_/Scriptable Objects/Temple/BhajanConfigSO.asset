@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6b6f5f712e7f487bbaf32ee5a3a273a, type: 3}
+  m_Name: BhajanConfigSO
+  m_EditorClassIdentifier: 
+  key: BhajanBoosterCofig
+  experimentName: exp_bhajan_booster_cofig_data
+  variantName: var_bhajan_booster_cofig_data_default
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  unlockLevel: 2
+  activeTimerInSeconds: 40
+  cooldownTimeInSeconds: 30
+  devoteeSpawnIntervalReductionPercentage: 50
+  punyaMultiplier: 2

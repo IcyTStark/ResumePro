@@ -1,0 +1,78 @@
+Divinity,Id,Name,TargetValue,isSpecialMission,SpecialMissionTitle,Description,SuccessDescription,rewardAmount
+0,M001,Setup Wash Area,1,FALSE,,,,0
+0,M002,Setup Shoe Locker,1,FALSE,,,,0
+1,M003,"Earn 10,000 Punya",10000,FALSE,,,,0
+1,M004,Build Prasad Counter,1,FALSE,,,,0
+1,M005,Serve 100 Devotees,100,FALSE,,,,0
+1,M006,Upgrade Shoe Locker1 to Level 2,2,FALSE,,,,0
+1,M007,Build Flower Shop,1,FALSE,,,,0
+1,M008,Upgrade Wash Area to level 2,2,FALSE,,,,0
+1,M009,"Earn 100,000 Punya",100000,FALSE,,,,0
+1,M010,Serve 150 Devotees,150,FALSE,,,,0
+2,M011,Build Shoe locker x2,1,FALSE,,,,0
+2,M012,Build Flower Shop x2,1,FALSE,,,,0
+2,M013,"Earn 25,000 Punya ",25000,FALSE,,,,0
+2,M014,Upgrade Wash Area to level 3,3,FALSE,,,,0
+2,M015,Serve 250 Devotees,250,FALSE,,,,0
+2,M016,Build Prasad Counter x2,20,FALSE,,,,0
+2,M017,Upgrade Prasad Counter1 to Level 2,2,FALSE,,,,0
+2,M018,Serve 250 Devotees,250,FALSE,,,,0
+2,M019,Upgrade Shoe Locker 1 to Level 3,5,FALSE,,,,0
+2,M020,"Earn 400,000 Punya",400000,FALSE,,,,0
+3,M021,Build Shoe Locker x 3,3,FALSE,,,,0
+3,M022,Perform Aarti 3 times,3,FALSE,,,,0
+3,M023,Serve 500 Devotees,500,TRUE,Special_Mission_1,Special_Mission_Text_1,Special_Mission_Completed_1,0
+3,M024,Upgrade Flowershop 1 to Level 3,3,FALSE,,,,0
+3,M025,"Earn 50,000 Punya",50000,FALSE,,,,0
+3,M026,Upgrade Flower Shop x2 to Level 2,2,FALSE,,,,0
+3,M027,Upgrade Shoe Locker x2 to Level 2,2,FALSE,,,,0
+3,M028,"Earn 50,000 Punya",50000,FALSE,,,,0
+3,M029,Upgrade Prasad Counterx1 to Level 2,5,FALSE,,,,0
+3,M030,Perform Aarti 5 times,5,FALSE,,,,0
+4,M031,Perform Aarti 7 times,7,FALSE,,,,0
+4,M032,Build Bhojnalya,1,FALSE,,,,0
+4,M033,"Earn 100,000 Punya",100000,FALSE,,,,0
+4,M034,Build Flower Shop x3,1,FALSE,,,,0
+4,M035,Add Bhakts,30,TRUE,Special_Mission_2,Special_Mission_Text_2,Special_Mission_Text_2,0
+4,M036,Upgrade Prasad Counter x1 to Level 3,3,FALSE,,,,0
+4,M037,Serve 800 Devotees,800,FALSE,,,,0
+4,M038,Upgrade Wash Area to Level 5,5,FALSE,,,,0
+4,M039,Upgrade Shoe Lockerx2 to level 3,50,FALSE,,,,0
+4,M040,Serve 1000 Devotees,1000,FALSE,,,,0
+4,M041,"Earn 100,000 Punya",100000,FALSE,,,,0
+5,M042,Perform Aarti 10 times,25,FALSE,,,,0
+5,M043,"Earn 250,000 Punya",250000,FALSE,,,,0
+5,M044,Complete 3 VIP Darshans,3,FALSE,,,,0
+5,M045,Serve 1000 Devotees,1000,FALSE,,,,0
+5,M046,Upgrade Prasad Counter x2 to Level 3,3,FALSE,,,,0
+5,M047,Upgrade Flower Shopx2 to Level 3,3,FALSE,,,,0
+5,M048,Complete 5 VIP Darshans,5,FALSE,,,,0
+5,M049,Setup Orphanage,1,TRUE,Special_Mission_3,Special_Mission_Text_3,Special_Mission_Completed_3,0
+5,M050,Upgrade Shoe Locker x3 to Level 3,3,FALSE,,,,0
+5,M051,"Earn 250,000 Punya",250000,FALSE,,,,0
+5,M052,Serve 1500 Devotees,1000,FALSE,,,,0
+6,M053,Perform Aarti 13 times,13,FALSE,,,,0
+6,M054,"Earn 250,000 Punya",250000,FALSE,,,,0
+6,M055,Build Prasad Counter 3,1,FALSE,,,,0
+6,M056,Serve 2000 Devotees,1000,FALSE,,,,0
+6,M057,Setup Satsang Area,1,TRUE,Special_Mission_4,Special_Mission_Text_4,Special_Mission_Completed_4,0
+6,M058,Upgrade Flower Shop x3 to Level 3,2,FALSE,,,,0
+6,M059,Upgrade Wash Area to Level 8,8,FALSE,,,,0
+6,M060,Complete 6 VIP Darshans,6,FALSE,,,,0
+6,M061,Perform Aarti 15 times,15,FALSE,,,,0
+6,M062,"Earn 250,000 Punya",250000,FALSE,,,,0
+6,M063,Serve 3000 Devotees,3000,FALSE,,,,0
+7,M064,Perform Aarti 17 times,17,FALSE,,,,0
+7,M065,"Earn 250,000 Punya",250000,FALSE,,,,0
+7,M066,Perform 2 Bhajans,2,FALSE,,,,0
+7,M067,Serve 4000 Devotees,4000,FALSE,,,,0
+7,M068,Upgrade Prasad Counter x3 to Level 3,3,FALSE,,,,0
+7,M069,Complete 10 VIP Darshans,10,FALSE,,,,0
+7,M070,Upgrade Bhojanalaya to Level 3,3,FALSE,,,,0
+7,M071,Add Bhakts,100,TRUE,Special_Mission_5,Special_Mission_Text_5,Special_Mission_Completed_5,0
+7,M072,Upgrade Wash Area to Level 10,10,FALSE,,,,0
+7,M073,Perform Aarti 20 times,20,FALSE,,,,0
+7,M074,Serve 5000 Devotees,5000,FALSE,,,,0
+7,M075,Perform 5 Bhajans,5,FALSE,,,,0
+7,M076,"Earn 250,000 Punya",250000,FALSE,,,,0
+8,M077,Setup Community School,1,TRUE,Special_Mission_6,Special_Mission_Text_6,Special_Mission_Completed_6,0

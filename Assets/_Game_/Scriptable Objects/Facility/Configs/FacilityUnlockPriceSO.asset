@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0879332a0aa2480087965cf6176bca0, type: 3}
+  m_Name: FacilityUnlockPriceSO
+  m_EditorClassIdentifier: 
+  key: FacilityUnlockPrice
+  experimentName: exp_facility_unlock_price
+  variantName: var_facility_unlock_price_default
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 1
+  facilityUnlockPrices:
+  - facilityType: 0
+    unlockPrice: 0000000000000000a8610000000000003057050000000000
+  - facilityType: 1
+    unlockPrice: 384a000000000000b8880000000000000073550000000000
+  - facilityType: 2
+    unlockPrice: 0000000000000000
+  - facilityType: 4
+    unlockPrice: 267301000000000050c3000000000000c00e160200000000
+  - facilityType: 5
+    unlockPrice: 4a0b070000000000
+  - facilityType: 7
+    unlockPrice: 60cc060000000000
+  - facilityType: 9
+    unlockPrice: 2d351b0000000000
+  - facilityType: 8
+    unlockPrice: 04ea020000000000
+  - facilityType: 12
+    unlockPrice: 90e2000000000000
+  - facilityType: 14
+    unlockPrice: 48be1b0000000000
+  - facilityType: 11
+    unlockPrice: 4e93020000000000
+  - facilityType: 15
+    unlockPrice: 8300020000000000
+  - facilityType: 16
+    unlockPrice: 8300020000000000
+  - facilityType: 13
+    unlockPrice: 5b96040000000000

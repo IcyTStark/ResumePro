@@ -1,0 +1,182 @@
+Key,English
+Public_Board_Title_1,Free meal distribution
+Public_Board_Title_2,Education for underprivileged children
+Public_Board_Title_3,Healthcare for the needy
+Public_Board_Title_4,Support for the elderly
+Public_Board_Title_5,Environment and reforestation
+Public_Board_Title_6,Orphan care and child welfare
+Public_Board_Charity_1,Ananda Aahar Foundation
+Public_Board_Charity_2,Vidhya Jyoti Trust
+Public_Board_Charity_3,Aarogyam Seva Mission
+Public_Board_Charity_4,Shanti Jeevan Ashram
+Public_Board_Charity_5,Prithvi Bandhan Society
+Public_Board_Charity_6,Nirmal Balak Bhav
+Public_Board_Text_1,Ananda Aahar Foundation is looking for a small donation to feed 100 homeless souls and spread joy! Watch an ad to donate towards their cause.
+Public_Board_Text_2,"Vidhya Jyoti Trust offers scholarships, runs free schools, and distributes educational materials to ensure that every child gets an equal chance to learn. Help them provide access to quality education for children from low-income families."
+Public_Board_Text_3,"Aarogyam Seva Mission needs a small donation to organize free health camps, provide medical aid, and support long-term treatments for critical illnesses. Help them out by watching an Ad!"
+Public_Board_Text_4,"Shanti Jeevan Ashram runs old-age homes, provides financial and emotional support to senior citizens, and helps abandoned elders live a life of dignity. They are seeking assistance to continue providing their services to the elderly."
+Public_Board_Text_5,"Prithvi Bandhan Society aims to create a sustainable future through community efforts. Dedicated to environmental preservation, Prithvi Bandhan Society is looking for donations to work on tree-planting drives, cleaning rivers, and raising awareness about climate change."
+Public_Board_Text_6,"Nirmal Balak Bhav is organizing a charity event to provide shelter, education, and holistic care for orphaned and abandoned children. Contribute to the event by watching an ad."
+Special_Mission_1,Blessings of the Devoted!
+Special_Mission_2,Beacon of Hope
+Special_Mission_3,Care for Orphans
+Special_Mission_4,Sanctuary of Faith
+Special_Mission_5,Divinity through Service
+Special_Mission_6,Knowledge and Devotion
+Special_Mission_Text_1,"As your temple begins to regain its former glory, more seekers arrive, yearning for Lord Shiva’s blessings."
+Special_Mission_Text_2,"Your temple has become a beacon of hope and faith. To aid those affected by the global disaster, gather bhakts within the temple and prepare them for the rescue mission."
+Special_Mission_Text_3,"The disaster has left many innocent children without a home. With Lord Shiva’s blessings, build an orphanage within the temple to provide them shelter, safety, and love."
+Special_Mission_Text_4,"To spread devotion and wisdom, establish a satsang area within the temple where devotees can gather to sing Lord Shiva’s praises. The satsang will enhance the divine energy of the temple, bringing the community closer to enlightenment."
+Special_Mission_Text_5,"As your temple flourishes, it needs dedicated hands to maintain its sanctity and serve the growing number of visitors. Recruit devotees to assist in temple duties—conducting aarti, distributing prasad, maintaining cleanliness, and organizing rituals."
+Special_Mission_Text_6,"Education is the foundation of a brighter future. Set up a community school within your temple, providing free education, values, and spiritual wisdom to orphans and underprivileged children."
+Special_Mission_Completed_1,"The temple echoes with chants as devotees find solace in Lord Shiva’s presence. Their faith strengthens, and the divine energy within the temple grows."
+Special_Mission_Completed_2,"With unwavering faith, your devotees have reached those in need, offering aid and hope amidst the chaos. Their devotion has become a guiding light in these dark times. Lord Shiva's blessings empower the temple, strengthening its divine purpose."
+Special_Mission_Completed_3,"The orphaned children have found a home and a family within the temple. Their smiles reflect the power of your devotion and service. With Lord Shiva’s grace, the temple has transformed into a symbol of love and rebirth."
+Special_Mission_Completed_4,"The satsang area now resonates with the voices of devotees, filling the temple with hymns and sacred teachings. Through worship and meditation, souls are finding peace and enlightenment."
+Special_Mission_Completed_5,"With the devoted workers now serving the temple, its sanctity and spiritual energy have flourished. The air resonates with the sound of aarti, devotees lovingly perform their duties, and the temple thrives like never before."
+Special_Mission_Completed_6,"The children now receive education and values, shaping a brighter future. The temple echoes with prayers and lessons, transforming it into more than just a place of worship—it has become a beacon of hope."
+Special_Mission_Objective_1,Serve {0} Devotees at the temple
+Special_Mission_Objective_2,Hire {0} Bhakts at the temple
+Special_Mission_Objective_3,Establish an Orphanage inside the temple
+Special_Mission_Objective_4,Establish a Satsang Area inside the temple
+Special_Mission_Objective_5,Hire {0} Bhakts
+Special_Mission_Objective_6,Establish a Public School inside the temple
+Mission_Punya,Earn {0} Punya
+Mission_Devotee,Serve {0} Devotees
+Mission_aarti,Perform Aarti {0} times
+Mission_VIP,Complete {0} VIP Darshans
+Mission_Bhajan,Perform {0} Bhajans
+Renovate_Mission_1,"Renovate Temple (Unlock Prasad Counter, Flower Shop)"
+Renovate_Mission_2,"Renovate Temple (Notice Board, Shoe Locker B, Flower Shop B, Prasad Counter B)"
+Renovate_Mission_3,"Renovate Temple (Unlock Aarti Booster, Shoe Locker C)"
+Renovate_Mission_4,"Renovate Temple (Flower Shop C, Bhojanalaya)"
+Renovate_Mission_5,"Renovate Temple (Unlock Orphanage, VIP Darshan)"
+Renovate_Mission_6,"Renovate Temple( Prasad Counter C, Satsang Area)"
+Renovate_Mission_7,Renovate Temple( Unlock Bhajan)
+Renovate_Mission_8,"Renovate Temple( Unlock Community School, Lord Shiva's Statue)"
+Mission_Wash_1,Setup Wash Area
+Mission_Wash_2,Upgrade Wash Area to level 2
+Mission_Wash_3,Upgrade Wash Area to level 3
+Mission_Wash_4,Upgrade Wash Area to Level 5
+Mission_Wash_5,Upgrade Wash Area to Level 8
+Mission_Wash_6,Upgrade Wash Area to Level 10
+Mission_Shoe_1,Setup Shoe Locker
+Mission_Shoe_2,Build Shoe locker B
+Mission_Shoe_3,Build Shoe Locker C
+Mission_Shoe_4,Upgrade Shoe Locker A to Level 2
+Mission_Shoe_5,Upgrade Shoe Locker A to Level 3
+Mission_Shoe_6,Upgrade Shoe Locker B to Level 2
+Mission_Shoe_7,Upgrade Shoe Locker B to level 3
+Mission_Shoe_8,Upgrade Shoe Locker C to Level 3
+Mission_Prasad_1,Build Prasad Counter
+Mission_Prasad_2,Build Prasad Counter B
+Mission_Prasad_3,Build Prasad Counter C
+Mission_Prasad_4,Upgrade Prasad Counter A to Level 2
+Mission_Prasad_5,Upgrade Prasad Counter A to Level 2
+Mission_Prasad_6,Upgrade Prasad Counter A to Level 3
+Mission_Prasad_7,Upgrade Prasad Counter B to Level 3
+Mission_Prasad_8,Upgrade Prasad Counter C to Level 3
+Mission_Flower_1,Build Flower Shop
+Mission_Flower_2,Build Flower Shop B
+Mission_Flower_3,Build Flower Shop C
+Mission_Flower_4,Upgrade Flowershop A to Level 3
+Mission_Flower_5,Upgrade Flower Shop B to Level 2
+Mission_Flower_6,Upgrade Flower Shop B to Level 3
+Mission_Flower_7,Upgrade Flower Shop C to Level 2
+Mission_Flower_8,Upgrade Flower Shop C to Level 3
+Mission_Bhojnalya_1,Build Bhojnalya
+Mission_Bhojnalya_2,Upgrade Bhojanalaya to Level 3
+Upgrade_Cost,Upgrade {0}
+Upgrade_Max,Max. Lvl
+Serve_title,Serve Time
+Capacity_title,Capacity
+Bhakts_title,Bhakts
+Serve_desc,Reduces the time taken to serve per visitor
+Capacity_desc,Increase Capacity to let more visitors in
+Bhakts_desc,Add Bakths to serve more visitors at a time
+Serve_up,{0} sec to {1} sec
+Capacity_up,Capacity: {0}
+Bhakt_up,Bhakt: {0}
+Level_level,Lvl.{0}
+Flowers_flowers,Flowers
+Flowers_desc,Add new flowers to earn more Punya
+Punya_up,Punya: {0}
+Prasad_Prasad,Prasads
+Prasad_desc,Add more prasad to earn more Punya
+Water_outlet,Water Outlet
+Water_desc,Add another water outlet of the facility and increases total capacity
+Food_item,Food item
+Food_desc,Add new food items to earn more Punya
+Aarti_title,Aarti
+VIP_title,VIP Darshan
+Bhajan_title,Bhajan
+Aarti_desc,Increase Punya gained by {0} for next {1} min
+VIP_des,Visitors take {0} less time to pray.
+Bhajan_desc,Increase the number of visitors to the temple.
+Temple_name,Placeholder Name
+Temple_desc,The holy shrine where deities rest devotees visit to pray.
+Renovation_button,Renovate Temple
+Renovation_ready,Temple is ready to be renovated and raise the divinity level!
+Renovation_ascend,Ascend
+Renovation_desc,"Renovate the temple to increase the divinity level, unlock new facilities and attract more visitors!"
+Renovation_renovate,Renovate
+Renovation_progress,Renovation in progress
+Renovation_Speed_UP,Speed Up {0}
+Renovation_completed,Renovation Completed!
+Renovation_Facilities,New Facilites:
+Shoe_name,Shoe Locker
+Shoe_desc,A place to store the footwear of the visitors.
+Prasad_name,Prasad Counter
+Prasad_desc,A place where visitors can have sweets from
+Flower_name,Flower Shop
+Flower_desc,A place where visitors can buy flowers from
+Bhoj_name,Bhojnalya
+Bhod_desc,A place where visitors are served meals
+Wash_name,Wash Area
+Wash_desc,A place where visitors can clean themeselves before entering the temple
+Unlock_Shoe_A,Unlock Shoe Locker A
+Unlock_Shoe_B,Unlock Shoe Locker B
+Unlock_Shoe_C,Unlock Shoe Locker C
+Unlock_Prasad_A,Unlock Prasad Counter A
+Unlock_Prasad_B,Unlock Prasad Counter B
+Unlock_Prasad_C,Unlock Prasad Counter C
+Unlock_Flower_A,Unlock Flower Shop A
+Unlock_Flower_B,Unlock Flower Shop B
+Unlock_Flower_C,Unlock Flower Shop C
+Unlock_Bhoj,Unlock Bhojnalya
+Unlock_Wash,Unlock Wash Area
+Offline_back,Welcome Back
+Offline_desc,The temple continues to serve devotees and visitors while you were away meditating!
+Offline_reward,Reward:
+Offline_continue,Continue
+Offline_ad,Earn x{0}
+Aarti_FTUE,Come Child! You have made it just in time. Lord Shiva’s Aarti is about to start. Jaye Bholenath!
+Player_Onboarding_Text1,"Om Namah Shivaye! Child, you have found refuge in the sacred temple of Lord Shiva. Here, under His divine protection, you shall rise to rebuild and restore His holy sanctuary."
+Player_Onboarding_Text2,"Lord Shiva has brought you here not just to seek guidance and hope, but to fulfill a greater purpose. This temple, this last beacon of hope, must grow into a sanctuary for all who remain."
+Player_Onboarding_Text3,"Your journey begins now—expand this holy ground, guide the lost, and shape a thriving community under the gaze of Lord Shiva. Through your devotion and leadership, this temple will become the beacon of a new era."
+Wash_outlet_text1,"Purity of body leads to purity of soul. Before entering Lord Shiva’s temple, devotees must cleanse themselves. Your first task is to build a wash area, where seekers can purify before offering their prayers."
+Wash_outlet_text2,"Well done, child! The wash area now stands, and devotees can cleanse themselves before seeking Lord Shiva’s blessings. Your service has earned you Punya—a reward for your devotion and effort."
+Shoe_Locker_Text1,Devotees need a safe place to leave their footwear before they enter Lord Shiva’s presence.
+Shoe_Locker_Text2,"Your next task is to build a shoe locker, ensuring every seeker can offer prayers without worry."
+Mandir_renovation_text1,"You have served well, child. The temple is ready for its first great transformation. Ascend to Divinity Level 1 and begin its renovation. With this, you become a true keeper of faith."
+Mandir_renovation_text2,"Child, you have brought the temple to new heights with your devotion and wisdom.  May your hands continue to build, and your heart remain steadfast in devotion. Go forth, and shape this sanctuary with wisdom and faith!"
+Settings_settings,Settings
+Settings_sounds,Sounds
+Settings_music,Music
+Settings_Vibrations,Vibrations
+Settings_Language,Language
+New_Request,New Request
+Remove_ads,Remove Ads!
+Remove_ads_desc,Support the temple by making a small donation.\nRemove advertisements to enjoy the game without any interruptions
+Ganesh_unlock,Unlock Ganesh Temple
+Ganesh_temple,Ganesh Temple
+Satsang_unlock,Unlock Satsang
+Satsang_satsang,Satsang
+School_unlock,Unlock School
+School_school,School
+Orphanage_unlock,Unlock Orphanage
+Orphanage_orphanage,Orphanage
+End_congrats,Congratulations
+End_desc,"Thank you for playing the Alpha version of the game. More Temples, idols and facilities are on their way. Follow us on Facebook or Join our Discord to know about the latest updates about Sanatan's Marg"
+End_discord,Join US
+End_fb,Follow us on Facebook

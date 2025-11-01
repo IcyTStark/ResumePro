@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b213c03805dd94391ba8b6039ec2ea2e, type: 3}
+  m_Name: DeityVisitMissionConfigSO
+  m_EditorClassIdentifier: 
+  key: DeityVisitMissionConfigSO
+  experimentName: exp_deity_visit_mission_config_so
+  variantName: var_deity_visit_mission_config_so
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  shivaVisitMissions:
+  - divinityLevel: 5
+    missionId: M0428
+  - divinityLevel: 9
+    missionId: M0429
+  - divinityLevel: 14
+    missionId: M0430
+  - divinityLevel: 20
+    missionId: M0431
+  ganeshVisitMissions:
+  - divinityLevel: 3
+    missionId: M0424
+  - divinityLevel: 7
+    missionId: M0425
+  - divinityLevel: 13
+    missionId: M0426
+  - divinityLevel: 18
+    missionId: M0427
+  karthikeyaVisitMissions:
+  - divinityLevel: 15
+    missionId: M0432
+  - divinityLevel: 19
+    missionId: M0433
+  showPreview: 0

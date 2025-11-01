@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69fc6a6fb92124b47927bf624db1ce94, type: 3}
+  m_Name: BhojanalayaPhaseConfig
+  m_EditorClassIdentifier: 
+  key: BhojanalayaPhaseConfig
+  experimentName: exp_bhojanalaya_phase_config_data
+  variantName: var_bhojanalaya_phase_config_data_default
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  processingPhaseInSeconds: 60
+  servingPhaseInSeconds: 60
+  cleaningPhaseInSeconds: 60

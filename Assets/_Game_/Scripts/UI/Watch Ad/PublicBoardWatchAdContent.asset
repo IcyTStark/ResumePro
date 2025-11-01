@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31713a325555044f69b202cc6def9550, type: 3}
+  m_Name: PublicBoardWatchAdContent
+  m_EditorClassIdentifier: 
+  key: 
+  experimentName: 
+  variantName: 
+  overrideDefaults: 1
+  isExperimentOn: 0
+  publicBoardAdContent:
+  - heading: Vidhya Jyoti Trust
+    headingLoca: Public_Board_Charity_2
+    description: Vidhya Jyoti Trust offers scholarships, runs free schools, and distributes
+      educational materials to ensure that every child gets an equal chance to learn.
+      Help them provide access to quality education for children from low-income
+      families
+    descriptionLoca: Public_Board_Text_2
+    image: {fileID: 21300000, guid: 9385f34175d2b4841bc6396fd6035e94, type: 3}
+    timeInSeconds: 60
+    reward: 50
+  - heading: Prithvi Bandhan Society
+    headingLoca: Public_Board_Charity_5
+    description: Prithvi Bandhan Society aims to create a sustainable future through
+      community efforts. Dedicated to environmental preservation, Prithvi Bandhan
+      Society is looking for donations to work on tree-planting drives, cleaning
+      rivers, and raising awareness about climate change.
+    descriptionLoca: Public_Board_Text_5
+    image: {fileID: 21300000, guid: fc920d32a4e427148bba3ca2d12fee1b, type: 3}
+    timeInSeconds: 60
+    reward: 50
+  - heading: Nirmal Balak Bhav
+    headingLoca: Public_Board_Charity_6
+    description: Nirmal Balak Bhav is organizing a charity event to provide shelter,
+      education, and holistic care for orphaned and abandoned children. Contribute
+      to the event by watching an ad.
+    descriptionLoca: Public_Board_Text_6
+    image: {fileID: 21300000, guid: 6ca13b0192ecfb845aaa889e19e80a09, type: 3}
+    timeInSeconds: 60
+    reward: 50
+  - heading: Ananda Aahar Foundation
+    headingLoca: Public_Board_Charity_1
+    description: ' Ananda Aahar Foundation is looking for a small donation to feed
+      100 homeless souls and spread joy! Watch an ad to donate towards their cause.'
+    descriptionLoca: Public_Board_Text_1
+    image: {fileID: 21300000, guid: f4ded93d8bb5e7d4cb9a5428e08a6a2c, type: 3}
+    timeInSeconds: 60
+    reward: 50
+  - heading: Aarogyam Seva Mission
+    headingLoca: Public_Board_Charity_3
+    description: Aarogyam Seva Mission needs a small donation to organize free health
+      camps, provide medical aid, and support long-term treatments for critical illnesses.
+      Help them out by watching an Ad!
+    descriptionLoca: Public_Board_Text_3
+    image: {fileID: 21300000, guid: 7e04addc442d2c54593012e8b3ab1766, type: 3}
+    timeInSeconds: 60
+    reward: 50
+  - heading: Support for the elderly
+    headingLoca: Public_Board_Charity_4
+    description: ' Shanti Jeevan Ashram runs old-age homes, provides financial and
+      emotional support to senior citizens, and helps abandoned elders live a life
+      of dignity. They are seeking assistance to continue providing their services
+      to the elderly.'
+    descriptionLoca: Public_Board_Text_4
+    image: {fileID: 21300000, guid: eebb92faddc11e94f843e880b17ca4f0, type: 3}
+    timeInSeconds: 60
+    reward: 50

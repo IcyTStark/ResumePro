@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b45e8a2ca638f428a90662fae1b65f61, type: 3}
+  m_Name: Step6_5
+  m_EditorClassIdentifier: 
+  _stepId: ftue6_5
+  _beforeActions:
+  - {fileID: 11400000, guid: 96a813c28c5c64f58977278e85fd42d3, type: 2}
+  - {fileID: 11400000, guid: 7401fd00b1062446389b61efee68496c, type: 2}
+  _duringActions:
+  - {fileID: 11400000, guid: a22f8e67f487c46dc910cccacc6e611c, type: 2}
+  - {fileID: 11400000, guid: 049e56ee15da644da835700c07bf1ffb, type: 2}
+  - {fileID: 11400000, guid: 4a0a6f2e3adde43a48fc64b524a368d7, type: 2}
+  _afterActions:
+  - {fileID: 11400000, guid: a58f840889ff045f5b2db01dd1ff9fd3, type: 2}
+  - {fileID: 11400000, guid: 73c5dc81ada48449992a2d27eed334c2, type: 2}

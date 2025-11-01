@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7660398518819836605
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1971251419856410605}
+  - component: {fileID: 8089733334496485268}
+  - component: {fileID: 217039127834383773}
+  m_Layer: 0
+  m_Name: TempleManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1971251419856410605
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7660398518819836605}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8089733334496485268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7660398518819836605}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34e7e9ce0237143d1b89af58273d8f3c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  aartiConfig: {fileID: 11400000, guid: f40ef143a62fb489ea7202b1f830765d, type: 2}
+  vipDarshanConfig: {fileID: 11400000, guid: 1d44c1369883e4f81b0b904106bad560, type: 2}
+  bhajanConfig: {fileID: 11400000, guid: 8fe53e6be3ff8484a8d76d4648c90fc0, type: 2}
+  shouldBypassDivityCheck: 0
+--- !u!114 &217039127834383773
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7660398518819836605}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23a5e62dffc01482eb80b3c37d74b091, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  templeUpgradeTimeConfig: {fileID: 11400000, guid: e03dca3431a0649d9a7a8f60525cb137, type: 2}
+  templeCurrentStatus: 0

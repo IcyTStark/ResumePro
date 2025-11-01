@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57abc4759fca24d8db93b13b03afa5af, type: 3}
+  m_Name: SatsangConfig
+  m_EditorClassIdentifier: 
+  key: SatsangConfig
+  experimentName: 
+  variantName: 
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 1
+  isEnabled: 1
+  songsCatalogURL: https://nukeboxmandir.s3.us-east-1.amazonaws.com/Mandir/SongServer/SatsangAudioPlayer/songs.json

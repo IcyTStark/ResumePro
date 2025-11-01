@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7a62e922774f4774be25baab2648a50, type: 3}
+  m_Name: DevoteeAppearanceConfig
+  m_EditorClassIdentifier: 
+  kidsSprites:
+    characterPrefabs:
+    - {fileID: 8108874743450297711, guid: ccdfb52b80739a14781769bb00b87e29, type: 3}
+    - {fileID: 243798049658883901, guid: 05d7deaa9be4f6548810e2cd00423432, type: 3}
+    - {fileID: 243798049658883901, guid: 019240e4489309b4ab59f85bec9dd972, type: 3}
+    - {fileID: 243798049658883901, guid: 3e70fc7afbbeca147809a5bf34e9f35d, type: 3}
+  youngAdultSprites:
+    characterPrefabs:
+    - {fileID: 8108874743450297711, guid: ccdfb52b80739a14781769bb00b87e29, type: 3}
+    - {fileID: 243798049658883901, guid: 05d7deaa9be4f6548810e2cd00423432, type: 3}
+    - {fileID: 243798049658883901, guid: 019240e4489309b4ab59f85bec9dd972, type: 3}
+    - {fileID: 243798049658883901, guid: 3e70fc7afbbeca147809a5bf34e9f35d, type: 3}
+  adultSprites:
+    characterPrefabs:
+    - {fileID: 8108874743450297711, guid: ccdfb52b80739a14781769bb00b87e29, type: 3}
+    - {fileID: 243798049658883901, guid: 05d7deaa9be4f6548810e2cd00423432, type: 3}
+    - {fileID: 243798049658883901, guid: 019240e4489309b4ab59f85bec9dd972, type: 3}
+    - {fileID: 243798049658883901, guid: 3e70fc7afbbeca147809a5bf34e9f35d, type: 3}

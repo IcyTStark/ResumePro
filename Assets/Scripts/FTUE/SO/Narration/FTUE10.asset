@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c726f2b9d4be466aa7ab505b052f641, type: 3}
+  m_Name: FTUE10
+  m_EditorClassIdentifier: 
+  line:
+    text: Child, you have brought the temple to new heights with your devotion and
+      wisdom.  May your hands continue to build, and your heart remain steadfast
+      in devotion. Go forth, and shape this sanctuary with wisdom and faith!
+    voiceOver: {fileID: 8300000, guid: 4815e9407a3924b7bbad6d1db2898dd9, type: 3}
+    delayAfter: 1

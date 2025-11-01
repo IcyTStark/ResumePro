@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25680cbfb66f7475fbe3928069abc8c7, type: 3}
+  m_Name: MiracleReminderConfig
+  m_EditorClassIdentifier: 
+  key: MiracleReminderConfigData
+  experimentName: exp_miracle_reminder_config_data
+  variantName: var_miracle_reminder_config_data_default
+  overrideDefaults: 1
+  isExperimentOn: 0
+  useLocalData: 0
+  unlockDivinityLevel: 1
+  triggerDelayDuration: 10
+  reminderActiveDuration: 10
+  reminderCooldownDuration: 10
+  pauseRemindersDuration: 10
+  priorityOrder: 000000000100000002000000
+  headerLocalizationKey: Now_Available
+  defaultHeaderText: Now Available!
+  enableDebugLogs: 1
+  skipInitialDelayInDebug: 1
+  enableAnalytics: 1
+  retryAdLoading: 1
+  adRetryDelay: 3
